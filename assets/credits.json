@@ -2957,12 +2957,6 @@
   "artist": "Unknown authorUnknown author",
   "credit": "http://www.culture.gouv.fr/GOUPIL/FILES/PHOTOGRAPHIE.html"
  },
- "assets/photos/plus/eiffel-telescope.jpg": {
-  "title": "File:Paris, Eiffelturm, Teleskop -- 2014 -- 1272.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Dietmar Rabich",
-  "credit": "Own work"
- },
  "assets/photos/decouvertes/concorde-1.jpg": {
   "title": "File:Concorde 1 94-9-5 kix (cropped).jpg",
   "license": "CC BY-SA 3.0",
@@ -3016,11 +3010,5 @@
   "license": "CC BY 2.0",
   "artist": "Jez Elliott from Bristol, UK",
   "credit": "Tour Eiffel"
- },
- "assets/photos/plus/eiffel-night-metro.jpg": {
-  "title": "File:Eiffel Tower Sparkling vew from the Metro (5987339110).jpg",
-  "license": "CC BY 2.0",
-  "artist": "Erik Drost",
-  "credit": "Eiffel Tower Sparkling vew from the Metro"
  }
 }
