@@ -114,7 +114,10 @@ const OTD_LINKS = {
   coelacanth:["cœlacanthe", "coelacanth", "Marjorie Courtenay-Latimer", "Latimeria"],
   lucy:["Australopithecus afarensis", "Donald Johanson", "australopithèque", "australopith"],
   neanderthal:["Néandertal", "Néandertalien", "Neanderthal", "Neandertal"],
-  toumai:["Toumaï", "Sahelanthropus", "Michel Brunet"]
+  toumai:["Toumaï", "Sahelanthropus", "Michel Brunet"],
+  eiffel:["tour Eiffel", "Eiffel Tower", "Gustave Eiffel"],
+  concorde:["Concorde"],
+  www:["World Wide Web", "Tim Berners-Lee"]
 };
 const otdRe = {};
 function otdMatches(ev){

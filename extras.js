@@ -58,7 +58,10 @@ const subOf = {
   coelacanth:2,
   lucy:4,
   neanderthal:4,
-  toumai:4
+  toumai:4,
+  eiffel:3,
+  concorde:5,
+  www:2
 };
 
 /* Phrase d'accueil de chaque page univers */
@@ -137,7 +140,10 @@ const timeline = {
   coelacanth:{y:1938},
   lucy:{y:1974},
   neanderthal:{y:1856},
-  toumai:{y:2001}
+  toumai:{y:2001},
+  eiffel:{y:1889},
+  concorde:{y:1969},
+  www:{y:1989}
 };
 
 /* Quiz : deux questions écrites par univers (+ questions photo générées automatiquement).
@@ -276,7 +282,13 @@ const quizBank = [
   {cat:"living",ref:"neanderthal",a:2,q:{"fr": "Quelle part d'ADN néandertalien portent les personnes d'origine non africaine ?", "en": "How much Neanderthal DNA do people of non-African origin carry?"},
    o:{"fr": ["Aucune", "Environ 50 %", "Environ 1 à 2 %", "Environ 25 %"], "en": ["None", "About 50%", "About 1 to 2%", "About 25%"]}},
   {cat:"living",ref:"toumai",a:3,q:{"fr": "Que signifie « Toumaï » en langue goran ?", "en": "What does \"Toumaï\" mean in the Goran language?"},
-   o:{"fr": ["Vieil homme", "Fils du désert", "Premier ancêtre", "Espoir de vie"], "en": ["Old man", "Son of the desert", "First ancestor", "Hope of life"]}}
+   o:{"fr": ["Vieil homme", "Fils du désert", "Premier ancêtre", "Espoir de vie"], "en": ["Old man", "Son of the desert", "First ancestor", "Hope of life"]}},
+  {cat:"arts",ref:"eiffel",a:2,q:{"fr": "Combien de temps a duré la construction de la tour Eiffel ?", "en": "How long did it take to build the Eiffel Tower?"},
+   o:{"fr": ["Six mois", "Dix ans", "Un peu plus de deux ans", "Cinq ans"], "en": ["Six months", "Ten years", "Just over two years", "Five years"]}},
+  {cat:"future",ref:"concorde",a:1,q:{"fr": "Combien de Concorde ont été construits ?", "en": "How many Concordes were built?"},
+   o:{"fr": ["4", "20", "120", "500"], "en": ["4", "20", "120", "500"]}},
+  {cat:"future",ref:"www",a:3,q:{"fr": "Quel premier message a été échangé sur ARPANET en 1969 ?", "en": "What was the first message exchanged on ARPANET in 1969?"},
+   o:{"fr": ["« HELLO »", "« TEST »", "« WWW »", "« LO »"], "en": ["\"HELLO\"", "\"TEST\"", "\"WWW\"", "\"LO\""]}}
 ];
 
 /* Textes de l'interface pour les nouvelles pages */
@@ -390,14 +402,16 @@ const places = [
   {id:"guatavita",lat:4.98,lon:-73.78,name:{"fr": "Lac de Guatavita (Colombie)", "en": "Lake Guatavita (Colombia)"},blurb:{"fr": "Le lac sacré des Muiscas, à l'origine de la légende de l'Eldorado.", "en": "The Muisca sacred lake where the legend of El Dorado began."},items:["eldorado"]},
   {id:"wurzburg",lat:49.79,lon:9.94,name:{"fr": "Würzburg (Allemagne)", "en": "Würzburg (Germany)"},blurb:{"fr": "Là où Röntgen a découvert les rayons X en 1895.", "en": "Where Röntgen discovered X-rays in 1895."},items:["xrays"]},
   {id:"pariscurie",lat:48.844,lon:2.344,name:{"fr": "Paris : Institut Curie et Panthéon", "en": "Paris: Curie Institute and Panthéon"},blurb:{"fr": "Là où les Curie ont découvert le polonium et le radium.", "en": "Where the Curies discovered polonium and radium."},items:["radioactivity"]},
-  {id:"cern",lat:46.234,lon:6.055,name:{"fr": "CERN (frontière franco-suisse)", "en": "CERN (French-Swiss border)"},blurb:{"fr": "Le grand anneau souterrain où le boson de Higgs a été découvert.", "en": "The great underground ring where the Higgs boson was discovered."},items:["higgs"]},
+  {id:"cern",lat:46.234,lon:6.055,name:{"fr": "CERN (frontière franco-suisse)", "en": "CERN (French-Swiss border)"},blurb:{"fr": "Le grand anneau souterrain où le boson de Higgs a été découvert.", "en": "The great underground ring where the Higgs boson was discovered."},items:["www","higgs"]},
   {id:"oldham",lat:53.54,lon:-2.12,name:{"fr": "Oldham (Angleterre)", "en": "Oldham (England)"},blurb:{"fr": "Là où est née Louise Brown, premier bébé conçu par FIV, en 1978.", "en": "Where Louise Brown, the first IVF baby, was born in 1978."},items:["ivf"]},
   {id:"baltimore",lat:39.3,lon:-76.59,name:{"fr": "Baltimore (États-Unis)", "en": "Baltimore (United States)"},blurb:{"fr": "L'hôpital Johns Hopkins, où sont nées les cellules HeLa en 1951.", "en": "Johns Hopkins Hospital, where HeLa cells were born in 1951."},items:["henrietta"]},
   {id:"cavendish",lat:43.38,lon:-72.61,name:{"fr": "Cavendish (Vermont, États-Unis)", "en": "Cavendish (Vermont, United States)"},blurb:{"fr": "Là où une barre de fer a traversé le crâne de Phineas Gage en 1848.", "en": "Where an iron rod passed through Phineas Gage's skull in 1848."},items:["phineas"]},
   {id:"comoros",lat:-11.7,lon:43.3,name:{"fr": "Comores", "en": "Comoros"},blurb:{"fr": "Les eaux profondes où vit la principale population de cœlacanthes.", "en": "The deep waters home to the main coelacanth population."},items:["coelacanth"]},
   {id:"hadar",lat:11.1,lon:40.6,name:{"fr": "Hadar (Afar, Éthiopie)", "en": "Hadar (Afar, Ethiopia)"},blurb:{"fr": "Le ravin où Lucy a été découverte en 1974.", "en": "The gully where Lucy was found in 1974."},items:["lucy"]},
   {id:"neandertal",lat:51.23,lon:6.95,name:{"fr": "Vallée de Neander (Allemagne)", "en": "Neander Valley (Germany)"},blurb:{"fr": "Là où l'homme de Néandertal a été reconnu pour la première fois, en 1856.", "en": "Where Neanderthal man was first recognised, in 1856."},items:["neanderthal"]},
-  {id:"djurab",lat:16.25,lon:17.5,name:{"fr": "Désert du Djourab (Tchad)", "en": "Djurab Desert (Chad)"},blurb:{"fr": "Là où le crâne de Toumaï a été découvert en 2001.", "en": "Where the Toumaï skull was found in 2001."},items:["toumai"]}
+  {id:"djurab",lat:16.25,lon:17.5,name:{"fr": "Désert du Djourab (Tchad)", "en": "Djurab Desert (Chad)"},blurb:{"fr": "Là où le crâne de Toumaï a été découvert en 2001.", "en": "Where the Toumaï skull was found in 2001."},items:["toumai"]},
+  {id:"toureiffel",lat:48.858,lon:2.2945,name:{"fr": "Tour Eiffel (Paris)", "en": "Eiffel Tower (Paris)"},blurb:{"fr": "Construite pour l'Exposition universelle de 1889 sur le Champ-de-Mars.", "en": "Built for the 1889 World's Fair on the Champ-de-Mars."},items:["eiffel"]},
+  {id:"toulouse",lat:43.63,lon:1.37,name:{"fr": "Toulouse (France)", "en": "Toulouse (France)"},blurb:{"fr": "Là où le Concorde a effectué son premier vol, le 2 mars 1969.", "en": "Where Concorde made its first flight, on 2 March 1969."},items:["concorde"]}
 ];
 
 Object.assign(uiPages.fr, {

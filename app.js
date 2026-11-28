@@ -982,7 +982,25 @@ const items = [
   desc:{"fr": "Un crâne découvert dans le désert du Djourab, parmi les plus anciens témoins de la lignée humaine.", "en": "A skull found in the Djurab Desert, among the oldest witnesses of the human lineage."},
   lead:{"fr": "Le 19 juillet 2001, un étudiant tchadien découvre dans les dunes du Djourab un crâne vieux d'environ 7 millions d'années. Il est baptisé Toumaï, « espoir de vie ».", "en": "On 19 July 2001 a Chadian student found in the Djurab dunes a skull about 7 million years old. It was named Toumaï, \"hope of life\"."},
   body:{"fr": "Sa découverte, loin de l'Afrique de l'Est, a remis en cause l'idée que l'humanité y était née. Mais marchait-il debout ? Le débat continue. Exemple : sa boîte crânienne mesurait environ 360 à 370 cm³, comme celle d'un chimpanzé.", "en": "Its discovery, far from East Africa, challenged the idea that humanity was born there. But did it walk upright? The debate goes on. Example: its braincase was about 360 to 370 cm³, like a chimpanzee's."},
-  facts:{"fr": ["Évolution humaine", "Fossiles", "Tchad"], "en": ["Human evolution", "Fossils", "Chad"]}}
+  facts:{"fr": ["Évolution humaine", "Fossiles", "Tchad"], "en": ["Human evolution", "Fossils", "Chad"]}},
+ {id:"eiffel",cat:"arts",min:7,art:"art-generic",gallery:["assets/photos/decouvertes/eiffel-1.jpg"],
+  title:{"fr": "La tour Eiffel, de la tour mal-aimée au symbole de Paris", "en": "The Eiffel Tower, from unloved tower to symbol of Paris"},
+  desc:{"fr": "Construite en deux ans pour 1889, critiquée par les artistes, sauvée par la radio.", "en": "Built in two years for 1889, criticised by artists, saved by radio."},
+  lead:{"fr": "Pour l'Exposition universelle de 1889, une tour de fer de 300 mètres s'élève à Paris. Des artistes la jugent « monstrueuse », et elle devait être démontée au bout de vingt ans.", "en": "For the 1889 World's Fair a 300-metre iron tower rose in Paris. Artists called it \"monstrous\", and it was supposed to be taken down after twenty years."},
+  body:{"fr": "Gustave Eiffel l'a sauvée en la rendant utile à la science et à la radio. Elle est devenue le symbole de Paris. Exemple : elle est faite de 18 038 pièces de fer assemblées par environ 2,5 millions de rivets.", "en": "Gustave Eiffel saved it by making it useful to science and radio. It became the symbol of Paris. Example: it is made of 18,038 iron parts joined by about 2.5 million rivets."},
+  facts:{"fr": ["Monuments", "Ingénierie", "Paris"], "en": ["Monuments", "Engineering", "Paris"]}},
+ {id:"concorde",cat:"future",min:7,art:"art-generic",gallery:["assets/photos/decouvertes/concorde-1.jpg"],
+  title:{"fr": "Le Concorde, l'avion qui volait plus vite que le son", "en": "Concorde, the airliner faster than sound"},
+  desc:{"fr": "Paris–New York en 3 h 30 : l'histoire du seul avion de ligne supersonique à avoir fait carrière.", "en": "Paris–New York in 3 hours 30: the story of the only supersonic airliner to have had a career."},
+  lead:{"fr": "Le 2 mars 1969, le Concorde décolle pour la première fois à Toulouse. Franco-britannique, il transportera des passagers à deux fois la vitesse du son pendant 27 ans.", "en": "On 2 March 1969 Concorde took off for the first time in Toulouse. Franco-British, it would carry passengers at twice the speed of sound for 27 years."},
+  body:{"fr": "Prouesse technique mais échec commercial, il n'a été construit qu'à 20 exemplaires. Après l'accident de Gonesse en 2000, il a été retiré en 2003. Exemple : en vol, la chaleur l'allongeait d'une vingtaine de centimètres.", "en": "A technical feat but a commercial failure, only 20 were built. After the Gonesse crash in 2000 it was retired in 2003. Example: in flight the heat made it some twenty centimetres longer."},
+  facts:{"fr": ["Aviation", "Vitesse", "Technologie"], "en": ["Aviation", "Speed", "Technology"]}},
+ {id:"www",cat:"future",min:7,art:"art-generic",gallery:["assets/photos/decouvertes/www-1.jpg"],
+  title:{"fr": "L'invention du World Wide Web", "en": "The invention of the World Wide Web"},
+  desc:{"fr": "Une note « vague mais passionnante » au CERN, et le Web est né, offert gratuitement au monde.", "en": "A \"vague but exciting\" note at CERN, and the Web was born, given freely to the world."},
+  lead:{"fr": "En 1989, au CERN, Tim Berners-Lee propose un système de documents reliés par des liens. Fin 1990, le premier site web est en ligne ; en 1993, le CERN offre la technologie au monde.", "en": "In 1989 at CERN Tim Berners-Lee proposed a system of documents connected by links. By the end of 1990 the first website was online; in 1993 CERN gave the technology to the world."},
+  body:{"fr": "Le Web repose sur trois inventions : HTML, les adresses URL et le protocole HTTP. Il n'est pas Internet, mais un service qui fonctionne dessus. Exemple : en 2024, environ 5,5 milliards de personnes utilisaient Internet.", "en": "The Web rests on three inventions: HTML, URL addresses and the HTTP protocol. It is not the Internet but a service running on it. Example: in 2024 about 5.5 billion people used the Internet."},
+  facts:{"fr": ["Informatique", "Internet", "CERN"], "en": ["Computing", "Internet", "CERN"]}}
 ];
 
 items.forEach(x=>{ if(x.gallery && x.gallery.length && !x.photo) x.photo = x.gallery[0]; });
