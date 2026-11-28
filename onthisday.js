@@ -100,7 +100,14 @@ const OTD_LINKS = {
   arthur:["roi Arthur", "King Arthur", "Excalibur", "Table ronde", "Round Table"],
   lochness:["Loch Ness", "Nessie"],
   eldorado:["Eldorado", "El Dorado", "Guatavita"],
-  pharaohcurse:["malédiction des pharaons", "curse of the pharaohs", "Lord Carnarvon"]
+  pharaohcurse:["malédiction des pharaons", "curse of the pharaohs", "Lord Carnarvon"],
+  xrays:["Röntgen", "rayons X", "X-rays", "radiographie", "radiography"],
+  radioactivity:["Marie Curie", "Pierre Curie", "Henri Becquerel", "radium", "polonium", "radioactivité", "radioactivity"],
+  higgs:["boson de Higgs", "Higgs boson", "Peter Higgs", "François Englert", "Grand collisionneur de hadrons", "Large Hadron Collider"],
+  schrodinger:["chat de Schrödinger", "Schrödinger's cat"],
+  twins:["paradoxe des jumeaux", "twin paradox", "Paul Langevin"],
+  grandfather:["paradoxe du grand-père", "grandfather paradox", "René Barjavel", "voyage dans le temps", "time travel"],
+  pinocchio:["Pinocchio", "Carlo Collodi"]
 };
 const otdRe = {};
 function otdMatches(ev){

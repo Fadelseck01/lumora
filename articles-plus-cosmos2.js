@@ -12,7 +12,7 @@ blackhole: {
   {h:"Hawking et les trous noirs qui s'évaporent", p:[
    "En 1974, le physicien britannique Stephen Hawking fait une découverte théorique surprenante. En combinant la relativité générale et la physique quantique, il montre qu'un trou noir n'est pas tout à fait noir : il émet un très faible rayonnement, aujourd'hui appelé rayonnement de Hawking. En le faisant, il perd lentement de la masse.",
    "Un trou noir finit donc, en théorie, par s'évaporer complètement. Mais pour un trou noir de la masse du Soleil, cela prendrait environ 10^67 ans, un nombre bien plus grand que l'âge actuel de l'Univers, qui est d'environ 13,8 milliards d'années. Aucun trou noir connu n'a donc encore eu le temps de disparaître, et ce rayonnement n'a jamais été mesuré.",
-   "Cette évaporation pose une énigme célèbre, le « paradoxe de l'information ». Si un trou noir disparaît, que deviennent les informations sur tout ce qui y est tombé ? La physique quantique affirme qu'elles ne peuvent pas être détruites. Hawking a changé d'avis plusieurs fois sur la question, et elle reste aujourd'hui l'un des grands problèmes ouverts de la physique théorique."
+   "Cette évaporation pose une énigme célèbre, le « paradoxe de l'information ». Si un trou noir disparaît, que deviennent les informations sur tout ce qui y est tombé ? La physique quantique affirme qu'elles ne peuvent pas être détruites. Cette énigme, qui a divisé les physiciens pendant des décennies, est racontée dans la section « Le paradoxe de l'information »."
   ]}
  ],
  en:[
@@ -24,7 +24,7 @@ blackhole: {
   {h:"Hawking and evaporating black holes", p:[
    "In 1974 the British physicist Stephen Hawking made a surprising theoretical discovery. Combining general relativity and quantum physics, he showed that a black hole is not completely black: it gives off a very faint radiation, now called Hawking radiation. In doing so it slowly loses mass.",
    "In theory, a black hole therefore eventually evaporates completely. But for a black hole of the Sun's mass this would take about 10^67 years, a number far larger than the current age of the Universe, about 13.8 billion years. No known black hole has yet had time to disappear, and this radiation has never been measured.",
-   "This evaporation raises a famous puzzle, the \"information paradox\". If a black hole vanishes, what happens to the information about everything that fell into it? Quantum physics says it cannot be destroyed. Hawking changed his mind several times on the question, and it remains one of the great open problems of theoretical physics."
+   "This evaporation raises a famous puzzle, the \"information paradox\". If a black hole vanishes, what happens to the information about everything that fell into it? Quantum physics says it cannot be destroyed. This puzzle, which divided physicists for decades, is told in the section \"The information paradox\"."
   ]}
  ]
 },

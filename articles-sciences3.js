@@ -54,12 +54,12 @@ quantum: {
     "Ce principe d'incertitude explique notamment pourquoi les électrons ne s'écrasent pas sur le noyau de l'atome. S'ils étaient trop proches, leur position serait très précise, et leur vitesse deviendrait donc très incertaine et très grande, ce qui les empêcherait d'y rester.",
     "Heisenberg a reçu le prix Nobel de physique en 1932, à seulement 31 ans. Avec Bohr, Born et d'autres, il a développé l'interprétation dite « de Copenhague », qui est restée pendant longtemps la façon la plus répandue de comprendre la physique quantique."
    ]},
-   {h:"Le chat de Schrödinger", p:[
-    "Selon la physique quantique, une particule peut se trouver dans une superposition de plusieurs états à la fois, par exemple à deux endroits en même temps, tant qu'on ne la mesure pas. Ce n'est qu'au moment de la mesure qu'elle semble « choisir » un état.",
-    "En 1935, Schrödinger imagine une expérience de pensée pour montrer à quel point cette idée paraît absurde à notre échelle. Un chat est enfermé dans une boîte avec un atome radioactif, un détecteur et un flacon de poison. Si l'atome se désintègre, le détecteur brise le flacon et le chat meurt.",
-    "Tant qu'on n'ouvre pas la boîte, l'atome est dans une superposition : désintégré et non désintégré. Le chat devrait donc être, lui aussi, à la fois mort et vivant. Bien sûr, aucun chat réel n'a jamais été utilisé : il s'agit seulement d'une expérience imaginaire.",
-    "Aujourd'hui, les physiciens expliquent que les objets de notre taille interagissent en permanence avec leur environnement, l'air, la lumière, la chaleur, ce qui détruit très rapidement les superpositions. Ce phénomène s'appelle la décohérence. Il explique pourquoi nous ne voyons jamais de chats à la fois morts et vivants.",
-    "Les chercheurs réussissent pourtant à créer des superpositions avec des objets de plus en plus gros : de grosses molécules, de minuscules cristaux, ou des circuits électriques supraconducteurs. Ces « chats de Schrödinger » de laboratoire sont au cœur des ordinateurs quantiques."
+   {h:"Le spin, une boussole quantique", p:[
+    "Selon la physique quantique, une particule peut se trouver dans une superposition de plusieurs états à la fois, tant qu'on ne la mesure pas. Le célèbre chat imaginé en 1935 par Erwin Schrödinger, à la fois mort et vivant dans sa boîte, illustre cette étrangeté : il a droit à sa propre découverte, « Le chat de Schrödinger ».",
+    "Une autre propriété quantique déroutante a été révélée en 1922 à Francfort, en Allemagne, par les physiciens Otto Stern et Walther Gerlach. Ils envoient un fin jet d'atomes d'argent entre les pôles d'un aimant spécialement conçu, puis recueillent les atomes sur une petite plaque de verre.",
+    "Selon la physique classique, les atomes, qui se comportent comme de minuscules aimants orientés au hasard, auraient dû former une tache allongée et continue. Mais les deux chercheurs observent tout autre chose : deux taches bien séparées, comme si chaque atome ne pouvait être orienté que de deux façons, vers le haut ou vers le bas.",
+    "Selon une anecdote racontée plus tard par Stern, le dépôt d'argent était d'abord presque invisible. C'est la fumée des cigares bon marché qu'il fumait qui l'aurait fait apparaître : le soufre contenu dans son haleine aurait noirci l'argent, révélant les deux traces. En 1925, deux jeunes physiciens néerlandais, George Uhlenbeck et Samuel Goudsmit, proposent d'expliquer ce comportement par une propriété nouvelle de l'électron : le spin.",
+    "Le spin agit comme une petite boussole intérieure, qui ne peut prendre que certaines valeurs bien précises. Il est aujourd'hui au cœur de nombreuses technologies. En 1988, le Français Albert Fert et l'Allemand Peter Grünberg découvrent que le spin des électrons peut modifier fortement la résistance électrique de couches de métal très fines. Cette découverte a permis de multiplier la capacité des disques durs, et leur a valu le prix Nobel de physique en 2007."
    ]},
    {h:"L'intrication, une action fantôme", p:[
     "La physique quantique prévoit aussi que deux particules peuvent être intriquées : elles forment alors un seul système, même lorsqu'elles sont séparées par une grande distance. Si l'on mesure l'une, on connaît instantanément le résultat de la mesure de l'autre.",
@@ -89,7 +89,7 @@ quantum: {
    ["2025","Année internationale de la science quantique"]
   ],
   didyou: [
-   "Le chat de Schrödinger n'a jamais existé : c'était une expérience imaginaire pour montrer l'étrangeté de la théorie.",
+   "La fumée d'un cigare aurait aidé à révéler en 1922 que les atomes se comportent comme des boussoles à deux positions.",
    "Sans l'effet tunnel, le Soleil ne pourrait pas briller.",
    "Des électrons envoyés un par un vers deux fentes finissent par dessiner des franges d'interférence, comme des vagues."
   ],
@@ -143,12 +143,12 @@ quantum: {
     "This uncertainty principle explains, among other things, why electrons do not crash into the atom's nucleus. If they were too close, their position would be very precise, so their speed would become very uncertain and very large, which would prevent them from staying there.",
     "Heisenberg received the Nobel Prize in Physics in 1932 at just 31. With Bohr, Born and others he developed the so-called \"Copenhagen interpretation\", which long remained the most widespread way of understanding quantum physics."
    ]},
-   {h:"Schrödinger's cat", p:[
-    "According to quantum physics, a particle can be in a superposition of several states at once, for example in two places at the same time, as long as it is not measured. Only at the moment of measurement does it seem to \"choose\" a state.",
-    "In 1935 Schrödinger devised a thought experiment to show how absurd this idea seems at our scale. A cat is shut in a box with a radioactive atom, a detector and a flask of poison. If the atom decays, the detector breaks the flask and the cat dies.",
-    "As long as the box is not opened, the atom is in a superposition: decayed and not decayed. So the cat should also be both dead and alive. Of course no real cat was ever used: it is purely an imaginary experiment.",
-    "Physicists now explain that objects of our size constantly interact with their surroundings, air, light, heat, which destroys superpositions very quickly. This phenomenon is called decoherence. It explains why we never see cats that are both dead and alive.",
-    "Yet researchers manage to create superpositions with ever larger objects: big molecules, tiny crystals or superconducting electrical circuits. These laboratory \"Schrödinger's cats\" are at the heart of quantum computers."
+   {h:"Spin, a quantum compass", p:[
+    "According to quantum physics, a particle can be in a superposition of several states at once as long as it is not measured. The famous cat imagined in 1935 by Erwin Schrödinger, both dead and alive in its box, illustrates this strangeness: it has its own discovery, \"Schrödinger's cat\".",
+    "Another baffling quantum property was revealed in 1922 in Frankfurt, Germany, by the physicists Otto Stern and Walther Gerlach. They sent a thin beam of silver atoms between the poles of a specially designed magnet and then collected the atoms on a small glass plate.",
+    "According to classical physics the atoms, which behave like tiny magnets pointing at random, should have formed a continuous elongated smear. But the two researchers saw something quite different: two clearly separate spots, as if each atom could only point in two ways, up or down.",
+    "According to an anecdote Stern told later, the silver deposit was at first almost invisible. It was the smoke of the cheap cigars he smoked that is said to have brought it out: the sulphur in his breath blackened the silver, revealing the two traces. In 1925 two young Dutch physicists, George Uhlenbeck and Samuel Goudsmit, proposed to explain this behaviour by a new property of the electron: spin.",
+    "Spin acts like a small inner compass that can take only certain precise values. Today it lies at the heart of many technologies. In 1988 the Frenchman Albert Fert and the German Peter Grünberg discovered that electron spin can strongly change the electrical resistance of very thin layers of metal. The discovery made it possible to multiply the capacity of hard drives and earned them the Nobel Prize in Physics in 2007."
    ]},
    {h:"Entanglement, a spooky action", p:[
     "Quantum physics also predicts that two particles can be entangled: they then form a single system, even when separated by a great distance. If you measure one, you instantly know the result of measuring the other.",
@@ -178,7 +178,7 @@ quantum: {
    ["2025","International Year of Quantum Science"]
   ],
   didyou: [
-   "Schrödinger's cat never existed: it was an imaginary experiment to show how strange the theory is.",
+   "Cigar smoke is said to have helped reveal in 1922 that atoms behave like compasses with only two positions.",
    "Without tunnelling, the Sun could not shine.",
    "Electrons sent one by one towards two slits gradually draw interference fringes, like waves."
   ],

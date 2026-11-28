@@ -44,7 +44,14 @@ const subOf = {
   arthur:5,
   lochness:5,
   eldorado:5,
-  pharaohcurse:3
+  pharaohcurse:3,
+  xrays:4,
+  radioactivity:3,
+  higgs:4,
+  schrodinger:0,
+  twins:5,
+  grandfather:5,
+  pinocchio:5
 };
 
 /* Phrase d'accueil de chaque page univers */
@@ -109,7 +116,14 @@ const timeline = {
   arthur:{y:500, l:{"fr": "Vers 500 (légende)", "en": "Around 500 (legend)"}},
   lochness:{y:1933},
   eldorado:{y:1536, l:{"fr": "XVIe – XVIIIe siècle", "en": "16th – 18th century"}},
-  pharaohcurse:{y:1923}
+  pharaohcurse:{y:1923},
+  xrays:{y:1895},
+  radioactivity:{y:1898},
+  higgs:{y:2012},
+  schrodinger:{y:1935},
+  twins:{y:1911},
+  grandfather:{y:1943},
+  pinocchio:{y:2001}
 };
 
 /* Quiz : deux questions écrites par univers (+ questions photo générées automatiquement).
@@ -220,7 +234,21 @@ const quizBank = [
   {cat:"myths",ref:"eldorado",a:1,q:{"fr": "Que désignait d'abord le mot « El Dorado » ?", "en": "What did the term \"El Dorado\" originally refer to?"},
    o:{"fr": ["Une ville", "Un homme couvert d'or", "Une montagne", "Une mine"], "en": ["A city", "A man covered in gold", "A mountain", "A mine"]}},
   {cat:"myths",ref:"pharaohcurse",a:2,q:{"fr": "Jusqu'à quelle année Howard Carter, qui a ouvert la tombe, a-t-il vécu ?", "en": "Until what year did Howard Carter, who opened the tomb, live?"},
-   o:{"fr": ["1923", "1924", "1939", "1925"], "en": ["1923", "1924", "1939", "1925"]}}
+   o:{"fr": ["1923", "1924", "1939", "1925"], "en": ["1923", "1924", "1939", "1925"]}},
+  {cat:"science",ref:"xrays",a:1,q:{"fr": "Pourquoi Röntgen a-t-il appelé ses rayons « X » ?", "en": "Why did Röntgen call his rays \"X\"?"},
+   o:{"fr": ["En hommage à un collègue", "Parce qu'il ignorait leur nature", "Parce qu'ils formaient une croix", "C'était le 10e rayon connu"], "en": ["In honour of a colleague", "Because he did not know what they were", "Because they formed a cross", "It was the 10th known ray"]}},
+  {cat:"science",ref:"radioactivity",a:2,q:{"fr": "D'où vient le nom du polonium ?", "en": "Where does the name polonium come from?"},
+   o:{"fr": ["Du pôle Nord", "D'un savant nommé Polon", "De la Pologne", "Du grec « polos »"], "en": ["The North Pole", "A scientist named Polon", "Poland", "The Greek \"polos\""]}},
+  {cat:"science",ref:"higgs",a:0,q:{"fr": "Quelle est la circonférence du Grand collisionneur de hadrons ?", "en": "What is the circumference of the Large Hadron Collider?"},
+   o:{"fr": ["27 km", "2,7 km", "270 km", "91 km"], "en": ["27 km", "2.7 km", "270 km", "91 km"]}},
+  {cat:"science",ref:"schrodinger",a:3,q:{"fr": "Que voulait montrer Schrödinger avec son chat ?", "en": "What did Schrödinger want to show with his cat?"},
+   o:{"fr": ["Qu'un chat peut être mort et vivant", "Que les chats voient dans le noir", "Que la radioactivité est inoffensive", "Que la théorie menait à une conclusion absurde"], "en": ["That a cat can be dead and alive", "That cats see in the dark", "That radioactivity is harmless", "That the theory led to an absurd conclusion"]}},
+  {cat:"science",ref:"twins",a:1,q:{"fr": "Une jumelle part vers Proxima à 80 % de la vitesse de la lumière et revient. Combien d'années de moins a-t-elle environ que son frère ?", "en": "A twin travels to Proxima at 80% of light speed and back. About how many years younger is she than her brother?"},
+   o:{"fr": ["Aucune", "Environ 4 ans", "Environ 10 ans", "Environ 100 ans"], "en": ["None", "About 4 years", "About 10 years", "About 100 years"]}},
+  {cat:"science",ref:"grandfather",a:2,q:{"fr": "Quel physicien a organisé une fête pour voyageurs du temps en envoyant les invitations après ?", "en": "Which physicist held a party for time travellers and sent the invitations afterwards?"},
+   o:{"fr": ["Albert Einstein", "Kip Thorne", "Stephen Hawking", "Kurt Gödel"], "en": ["Albert Einstein", "Kip Thorne", "Stephen Hawking", "Kurt Gödel"]}},
+  {cat:"science",ref:"pinocchio",a:0,q:{"fr": "Qui a imaginé le paradoxe de Pinocchio en 2001 ?", "en": "Who devised the Pinocchio paradox in 2001?"},
+   o:{"fr": ["Une écolière australienne de 11 ans", "Carlo Collodi", "Bertrand Russell", "Kurt Gödel"], "en": ["An 11-year-old Australian schoolgirl", "Carlo Collodi", "Bertrand Russell", "Kurt Gödel"]}}
 ];
 
 /* Textes de l'interface pour les nouvelles pages */
@@ -286,7 +314,7 @@ const places = [
   {id:"spain",lat:41.4,lon:2.2,name:{fr:"Espagne",en:"Spain"},blurb:{fr:"Une basilique inachevée à Barcelone.",en:"An unfinished basilica in Barcelona."},items:["sagrada"]},
   {id:"canaries",lat:28.1,lon:-17.2,name:{fr:"La Gomera (Canaries)",en:"La Gomera (Canaries)"},blurb:{fr:"Une île où l'on parle en sifflant.",en:"An island where people talk by whistling."},items:["silbo"]},
   {id:"azores",lat:38.5,lon:-28.4,name:{fr:"Açores",en:"Azores"},blurb:{fr:"Volcans et cratères au milieu de l'Atlantique.",en:"Volcanoes and craters in the middle of the Atlantic."},items:["pico","corvo"]},
-  {id:"italy",lat:42.3,lon:12.6,name:{fr:"Italie et Vatican",en:"Italy and Vatican City"},blurb:{fr:"Une ville figée, un empire tombé, le plus petit pays du monde et un lac des Dolomites.",en:"A frozen city, a fallen empire, the world's smallest country and a Dolomite lake."},items:["pompeii","rome476","vatican","federa"]},
+  {id:"italy",lat:42.3,lon:12.6,name:{fr:"Italie et Vatican",en:"Italy and Vatican City"},blurb:{fr:"Une ville figée, un empire tombé, le plus petit pays du monde et un lac des Dolomites.",en:"A frozen city, a fallen empire, the world's smallest country and a Dolomite lake."},items:["pinocchio","pompeii","rome476","vatican","federa"]},
   {id:"germany",lat:50.0,lon:8.3,name:{fr:"Allemagne",en:"Germany"},blurb:{fr:"L'atelier de Gutenberg à Mayence.",en:"Gutenberg's workshop in Mainz."},items:["printing"]},
   {id:"greece",lat:37.5,lon:23.5,name:{fr:"Grèce et Crète",en:"Greece and Crete"},blurb:{fr:"Gorgones, labyrinthe et Minotaure.",en:"Gorgons, a labyrinth and the Minotaur."},items:["medusa","minotaur"]},
   {id:"mali",lat:16.8,lon:-3.0,name:{fr:"Mali",en:"Mali"},blurb:{fr:"L'empire du roi le plus riche de l'histoire.",en:"The empire of history's richest king."},items:["soundiata","mansa"]},
@@ -331,7 +359,10 @@ const places = [
   {id:"troy",lat:39.96,lon:26.24,name:{"fr": "Troie (Turquie)", "en": "Troy (Turkey)"},blurb:{"fr": "La colline d'Hisarlik et ses neuf villes superposées.", "en": "The hill of Hisarlik and its nine stacked cities."},items:["troy"]},
   {id:"tintagel",lat:50.67,lon:-4.76,name:{"fr": "Tintagel (Cornouailles, Royaume-Uni)", "en": "Tintagel (Cornwall, United Kingdom)"},blurb:{"fr": "Le promontoire associé à la naissance du roi Arthur.", "en": "The headland associated with King Arthur's birth."},items:["arthur"]},
   {id:"lochness",lat:57.3,lon:-4.45,name:{"fr": "Loch Ness (Écosse)", "en": "Loch Ness (Scotland)"},blurb:{"fr": "Un lac sombre et profond, royaume de Nessie.", "en": "A dark, deep loch, the realm of Nessie."},items:["lochness"]},
-  {id:"guatavita",lat:4.98,lon:-73.78,name:{"fr": "Lac de Guatavita (Colombie)", "en": "Lake Guatavita (Colombia)"},blurb:{"fr": "Le lac sacré des Muiscas, à l'origine de la légende de l'Eldorado.", "en": "The Muisca sacred lake where the legend of El Dorado began."},items:["eldorado"]}
+  {id:"guatavita",lat:4.98,lon:-73.78,name:{"fr": "Lac de Guatavita (Colombie)", "en": "Lake Guatavita (Colombia)"},blurb:{"fr": "Le lac sacré des Muiscas, à l'origine de la légende de l'Eldorado.", "en": "The Muisca sacred lake where the legend of El Dorado began."},items:["eldorado"]},
+  {id:"wurzburg",lat:49.79,lon:9.94,name:{"fr": "Würzburg (Allemagne)", "en": "Würzburg (Germany)"},blurb:{"fr": "Là où Röntgen a découvert les rayons X en 1895.", "en": "Where Röntgen discovered X-rays in 1895."},items:["xrays"]},
+  {id:"pariscurie",lat:48.844,lon:2.344,name:{"fr": "Paris : Institut Curie et Panthéon", "en": "Paris: Curie Institute and Panthéon"},blurb:{"fr": "Là où les Curie ont découvert le polonium et le radium.", "en": "Where the Curies discovered polonium and radium."},items:["radioactivity"]},
+  {id:"cern",lat:46.234,lon:6.055,name:{"fr": "CERN (frontière franco-suisse)", "en": "CERN (French-Swiss border)"},blurb:{"fr": "Le grand anneau souterrain où le boson de Higgs a été découvert.", "en": "The great underground ring where the Higgs boson was discovered."},items:["higgs"]}
 ];
 
 Object.assign(uiPages.fr, {

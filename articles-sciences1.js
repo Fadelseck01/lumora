@@ -232,7 +232,7 @@ emc2: {
    {h:"De la lumière à la matière", p:[
     "L'équation fonctionne aussi dans l'autre sens : l'énergie peut se transformer en matière. Quand un rayon de lumière très énergétique, un rayon gamma, passe près d'un noyau atomique, il peut disparaître et donner naissance à deux particules : un électron et son jumeau d'antimatière, le positon.",
     "C'est ce que font chaque jour les grands accélérateurs de particules, comme le grand collisionneur du CERN, près de Genève. En faisant se percuter des protons à une vitesse proche de celle de la lumière, ils transforment l'énergie du choc en une multitude de particules nouvelles, parfois bien plus lourdes que les protons de départ.",
-    "C'est ainsi qu'a été découvert en 2012 le boson de Higgs, une particule environ 130 fois plus lourde qu'un proton. Elle n'existait pas avant la collision : elle a été créée à partir de l'énergie, avant de se désintégrer presque aussitôt.",
+    "C'est ainsi qu'a été découvert en 2012 le boson de Higgs : il n'existait pas avant la collision et a été créé à partir de l'énergie. Son histoire est racontée dans la découverte « Le boson de Higgs ».",
     "Quand une particule rencontre son antiparticule, c'est l'inverse : elles s'annihilent, et toute leur masse se transforme en énergie, sous forme de rayons gamma. C'est la conversion la plus complète possible de la matière en énergie."
    ]},
    {h:"E = mc² à l'hôpital", p:[
@@ -316,7 +316,7 @@ emc2: {
    {h:"From light to matter", p:[
     "The equation also works the other way: energy can turn into matter. When a very energetic ray of light, a gamma ray, passes near an atomic nucleus, it can vanish and give rise to two particles: an electron and its antimatter twin, the positron.",
     "This is what large particle accelerators do every day, such as CERN's Large Hadron Collider near Geneva. By smashing protons together at close to the speed of light, they turn the energy of the impact into a host of new particles, sometimes much heavier than the original protons.",
-    "This is how the Higgs boson was discovered in 2012, a particle about 130 times heavier than a proton. It did not exist before the collision: it was created from energy before decaying almost immediately.",
+    "This is how the Higgs boson was discovered in 2012: it did not exist before the collision and was created from energy. Its story is told in the discovery \"The Higgs boson\".",
     "When a particle meets its antiparticle the reverse happens: they annihilate and all their mass turns into energy, as gamma rays. This is the most complete possible conversion of matter into energy."
    ]},
    {h:"E = mc² in hospital", p:[
