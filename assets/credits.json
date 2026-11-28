@@ -2776,5 +2776,65 @@
   "license": "Public domain",
   "artist": "Unknown authorUnknown author",
   "credit": ""
+ },
+ "assets/photos/decouvertes/ivf-1.jpg": {
+  "title": "File:Bourn Hall Clinic.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Amy.waddell",
+  "credit": "Own work"
+ },
+ "assets/photos/plus/robert-edwards-2010.jpg": {
+  "title": "File:Robert Geoffrey Edwards (2010) (cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Susannny",
+  "credit": "This image has been extracted from another file"
+ },
+ "assets/photos/plus/icsi.jpg": {
+  "title": "File:ICSI intracytoplasmic sperm injection.png",
+  "license": "CC0",
+  "artist": "Dr Elena Kontogianni",
+  "credit": "https://pixabay.com/en/ivf-fertility-infertility-icsi-1514174/ archive copy at the Wayback Machine"
+ },
+ "assets/photos/plus/embryo-8cells.jpg": {
+  "title": "File:Embryo, 8 cells.jpg",
+  "license": "Public domain",
+  "artist": "ekem, Courtesy: RWJMS IVF Program",
+  "credit": ""
+ },
+ "assets/photos/decouvertes/henrietta-1.jpg": {
+  "title": "File:Henrietta Lacks statue, Bristol.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "14GTR",
+  "credit": "Own work"
+ },
+ "assets/photos/plus/lacks-house.jpg": {
+  "title": "File:Turner Station, Henrietta Lacks House (21591042212).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Preservation Maryland",
+  "credit": "Turner Sation, Henrietta Lacks House"
+ },
+ "assets/photos/plus/hela-nih.jpg": {
+  "title": "File:HeLa-II.jpg",
+  "license": "Public domain",
+  "artist": "National Institutes of Health (NIH)",
+  "credit": "National Institutes of Health (NIH)"
+ },
+ "assets/photos/decouvertes/phineas-1.jpg": {
+  "title": "File:The skull of Phineas Gage.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Jeremy Muhlich",
+  "credit": "originally posted to Flickr as The skull of Phineas Gage"
+ },
+ "assets/photos/plus/gage-connectivity.jpg": {
+  "title": "File:Simulated Connectivity Damage of Phineas Gage.png",
+  "license": "CC BY 2.5",
+  "artist": "Van Horn JD, Irimia A, Torgerson CM, Chambers MC, Kikinis R, et al.",
+  "credit": "Van Horn JD, Irimia A, Torgerson CM, Chambers MC, Kikinis R, et al. (2012) Mapping Connectivity Damage in the Case of Ph"
+ },
+ "assets/photos/plus/cajal-purkinje.jpg": {
+  "title": "File:PurkinjeCell.jpg",
+  "license": "Public domain",
+  "artist": "",
+  "credit": ""
  }
 }
