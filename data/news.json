@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T12:52:08Z",
- "checked": "2026-11-28T12:52:08Z",
+ "updated": "2026-11-28T19:46:52Z",
+ "checked": "2026-11-28T19:46:52Z",
  "sources": [
   {
    "id": "nasa",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 32
+   "new": 31
   },
   {
    "id": "who",
@@ -77,6 +77,96 @@
  ],
  "items": [
   {
+   "id": "0e3483613beb2045",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Scientists may have discovered the hidden root cause of allergies",
+   "summary": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an overactive immune system. When these cells cannot cope with environmental stresses, they may trigger the immune reactions associated with eczema, food allergies, and other allergic conditions.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+   "published": "2026-11-28T13:58:25Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": null,
+   "firstSeen": "2026-11-28T19:46:52Z"
+  },
+  {
+   "id": "9e20a2be2f9d0e8a",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+   "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+   "published": "2026-11-28T13:44:12Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": null,
+   "firstSeen": "2026-11-28T19:46:52Z"
+  },
+  {
+   "id": "356fb02882fb50b0",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "MIT scientists discover a hidden switch that helps colon cancer spread",
+   "summary": "Scientists have discovered a hidden biological pathway that allows colon cancer to spread and found that a high-fat diet can amplify its activity in mice. Blocking this pathway could offer a powerful new strategy for preventing potentially deadly metastasis.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261126063326.htm",
+   "published": "2026-11-28T13:20:15Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "cancer",
+   "firstSeen": "2026-11-28T19:46:52Z"
+  },
+  {
+   "id": "eb86f7fecac57a8e",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "New cancer drug tears down tumors’ walls and unleashes the immune system",
+   "summary": "A promising experimental drug breaks down the protective barriers that many deadly cancers use to hide from the immune system. In mice, it eliminated aggressive pancreatic tumors, prevented breast cancer from spreading, and made otherwise resistant tumors vulnerable to immunotherapy. The treatment also created lasting immune memory that protected animals against future tumors.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm",
+   "published": "2026-11-28T12:54:23Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "memory",
+   "firstSeen": "2026-11-28T19:46:52Z"
+  },
+  {
+   "id": "78e0cae0d9997d61",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Sleeping 9 hours a night after 50 may be a surprising warning sign",
+   "summary": "A large Finnish study suggests that how well and how long you sleep after age 50 may influence the length of your working career. Both severely disrupted sleep and sleeping nine or more hours a night were associated with spending less time in the workforce.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203617.htm",
+   "published": "2026-11-28T12:04:21Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "sleep",
+   "firstSeen": "2026-11-28T19:46:52Z"
+  },
+  {
+   "id": "baa60bba69b4f0db",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "New once-daily pill slashes “bad” cholesterol by up to 65%",
+   "summary": "A newly approved once-daily pill can slash \"bad\" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles. With relatively few side effects, enlicitide could open up new treatment possibilities for people struggling to control their cholesterol.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
+   "published": "2026-11-28T09:37:58Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": null,
+   "firstSeen": "2026-11-28T19:46:52Z"
+  },
+  {
    "id": "e894cdf832163dd8",
    "source": "mongabay",
    "sourceName": "Mongabay",
@@ -92,6 +182,21 @@
    "firstSeen": "2026-11-28T12:52:08Z"
   },
   {
+   "id": "da4ea7f6a15c37fb",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer",
+   "summary": "Scientists have linked two lesser-known “forever chemicals” to up to 2.5 times the odds of developing liver cancer. The findings reveal a potentially dangerous interaction between chemical exposure and a genetic susceptibility to fatty liver disease.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
+   "published": "2026-11-28T05:32:52Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "cancer",
+   "firstSeen": "2026-11-28T19:46:52Z"
+  },
+  {
    "id": "cb9d823fc488da65",
    "source": "nasa",
    "sourceName": "NASA",
@@ -105,6 +210,66 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-11-28T06:32:15Z"
+  },
+  {
+   "id": "8a58437467ccb07a",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+   "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "published": "2026-11-28T04:03:17Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": null,
+   "firstSeen": "2026-11-28T19:46:52Z"
+  },
+  {
+   "id": "2a90c2804881aed5",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "A single psychedelic dose may relieve depression in just 48 hours",
+   "summary": "A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The findings suggest a promising fast-acting alternative to traditional antidepressants, although questions remain about its long-term effectiveness and safety.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
+   "published": "2026-11-28T02:12:41Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": null,
+   "firstSeen": "2026-11-28T19:46:52Z"
+  },
+  {
+   "id": "8c87d0cafd31e33c",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+   "summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life first spread across the cosmos.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+   "published": "2026-11-28T01:30:16Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": "bigbang",
+   "firstSeen": "2026-11-28T19:46:52Z"
+  },
+  {
+   "id": "c2a92fe59f3c6628",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Your daily coffee may be changing your gut in surprising ways",
+   "summary": "New research suggests that drinking coffee regularly may change how the digestive system works in surprising ways. Frequent coffee drinkers had more diverse gut bacteria, higher acidity in the small intestine, and more contractions in the colon. These contractions could promote healthy digestion and help prevent constipation. Scientists hope the findings could eventually lead to natural ways of improving intestinal function.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
+   "published": "2026-11-28T00:28:25Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "penicillin",
+   "firstSeen": "2026-11-28T19:46:52Z"
   },
   {
    "id": "4f993592e01ba7b0",
@@ -827,21 +992,6 @@
    "firstSeen": "2026-11-26T11:25:28Z"
   },
   {
-   "id": "4b4841ea3c8985e6",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Scientists discover a surprising twist in how the body burns calories",
-   "summary": "Researchers have discovered that a drug can significantly increase the body's energy expenditure without clearly activating calorie-burning brown fat. The unexpected finding reveals a new challenge in developing obesity treatments that harness the body's natural fat-burning machinery.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261124055856.htm",
-   "published": "2026-11-25T23:37:49Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-11-26T11:25:28Z"
-  },
-  {
    "id": "0b84457f7deb26aa",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -1037,21 +1187,6 @@
    "firstSeen": "2026-11-25T17:17:43Z"
   },
   {
-   "id": "4f9bed7a361b388e",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Common sleep and anxiety drugs could be harming aging brains",
-   "summary": "Nearly one in three older adults with dementia or other cognitive disorders takes potentially harmful medications that can worsen brain function and increase the risk of hospitalization and premature death. Despite encouraging progress over the past decade, researchers warn that medication-related harm remains a major and potentially preventable threat to healthy aging.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261124055854.htm",
-   "published": "2026-11-25T11:13:47Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "sleep",
-   "firstSeen": "2026-11-25T17:17:43Z"
-  },
-  {
    "id": "a8ed761010c49486",
    "source": "esa",
    "sourceName": "ESA",
@@ -1065,21 +1200,6 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-11-26T02:08:11Z"
-  },
-  {
-   "id": "1a11b69c61dfd04d",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Peppermint oil significantly lowers blood pressure in just 20 days",
-   "summary": "Peppermint oil may have a surprisingly powerful effect on blood pressure. In a randomized study of 40 adults, researchers found that taking small doses twice daily for 20 days lowered systolic blood pressure by an average of 8.5 mmHg. Those receiving a placebo experienced no significant improvement. The discovery points to a promising, low-cost natural approach to managing mildly elevated blood pressure.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123231553.htm",
-   "published": "2026-11-25T10:53:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-11-25T17:17:43Z"
   },
   {
    "id": "8f5e714b16e173f4",
@@ -1109,36 +1229,6 @@
    "imageCredit": null,
    "universe": "science",
    "related": "absolutezero",
-   "firstSeen": "2026-11-25T17:17:43Z"
-  },
-  {
-   "id": "4087bb8db35808ed",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "A tiny injectable sensor could change how millions of people monitor blood sugar",
-   "summary": "Texas A&M researchers have discovered a way to dramatically reduce the cost of a key component in an experimental injectable glucose sensor without sacrificing performance. The technology uses fluorescent light to measure glucose levels from beneath the skin.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261125045256.htm",
-   "published": "2026-11-25T09:52:56Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "future",
-   "related": null,
-   "firstSeen": "2026-11-27T13:00:44Z"
-  },
-  {
-   "id": "9226f0797834804d",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
-   "summary": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain the intimate connection between memory, emotion, and thought. Their findings challenge the assumption that increasingly powerful computers could eventually develop human-like consciousness.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-   "published": "2026-11-25T09:30:54Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "future",
-   "related": "memory",
    "firstSeen": "2026-11-25T17:17:43Z"
   },
   {
@@ -1172,21 +1262,6 @@
    "firstSeen": "2026-11-25T08:14:52Z"
   },
   {
-   "id": "8a3840a9274ace9c",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Stanford scientists discover 3 hidden brain types behind ADHD and anxiety",
-   "summary": "An AI-powered analysis of thousands of children's brain scans has revealed three distinct brain types underlying ADHD and anxiety that do not neatly fit traditional diagnoses. These hidden biological patterns can appear before a diagnosis is made, potentially enabling earlier detection and more effective, personalized treatments.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
-   "published": "2026-11-25T04:11:59Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "brain",
-   "firstSeen": "2026-11-25T17:17:43Z"
-  },
-  {
    "id": "48e6eb0f71e2b879",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1215,36 +1290,6 @@
    "universe": "science",
    "related": "bigbang",
    "firstSeen": "2026-11-25T17:17:43Z"
-  },
-  {
-   "id": "4bd195cd2c6169e8",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Scientists discover a hidden gut defense that could prevent colon cancer",
-   "summary": "A common antibody in the gut may be a powerful natural defense against colon cancer, with researchers finding that mice lacking it developed more than twice as many tumors. Restoring the antibody eliminated the increased risk, revealing a promising new avenue for preventing cancer before it starts.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123005348.htm",
-   "published": "2026-11-25T01:09:43Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "cancer",
-   "firstSeen": "2026-11-25T17:17:43Z"
-  },
-  {
-   "id": "082cb587f7e85ce9",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "New nose drops restore youthful memory and fight Alzheimer’s in aging mice",
-   "summary": "A revolutionary new nasal treatment has restored youthful learning and memory performance in aging mice while preventing severe cognitive decline in mice with Alzheimer’s-like disease. Developed using technology similar to COVID-19 mRNA vaccines, the nose drops stimulate production of a brain-protecting protein that strengthens neurons and supports memory. Remarkably, the treatment preserved brain function without removing Alzheimer’s-associated plaques, suggesting a completely different way to combat cognitive decline.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123005337.htm",
-   "published": "2026-11-24T23:31:52Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "memory",
-   "firstSeen": "2026-11-24T23:50:44Z"
   },
   {
    "id": "f78eeb5c4dbcb404",
@@ -1517,21 +1562,6 @@
    "firstSeen": "2026-11-24T14:44:24Z"
   },
   {
-   "id": "4207b01bfb1de678",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Cannabis users develop psychosis years earlier, and the gap grows with age",
-   "summary": "A major analysis of 149 studies found that cannabis users develop psychosis an average of 2.5 years earlier than non-users, with the difference growing to more than six years among adults 30 and older. Researchers warn that cannabis-related psychiatric risks may accumulate over time, challenging the belief that using marijuana after adolescence is relatively safe.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123005346.htm",
-   "published": "2026-11-24T10:57:44Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-11-24T14:44:24Z"
-  },
-  {
    "id": "d9e86a5d1c27ada1",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1695,36 +1725,6 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-11-24T04:34:34Z"
-  },
-  {
-   "id": "478879921c051f12",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Two monster black holes from the dawn of time defy explanation",
-   "summary": "Astronomers have discovered the oldest known compact pair of quasars, powered by two enormous black holes that existed just 900 million years after the Big Bang. Weighing an astonishing 1.5 billion and 400 million times the mass of the Sun, these cosmic giants somehow grew to incredible sizes far earlier than current theories can explain.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261122060342.htm",
-   "published": "2026-11-23T11:21:06Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": "blackhole",
-   "firstSeen": "2026-11-24T03:19:40Z"
-  },
-  {
-   "id": "2e3dfe7e09d392c9",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
-   "summary": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and later escaped from deep within the planet's core. The discovery raises an astonishing possibility: Carbon essential to life may have traveled from space to Earth's depths before emerging through volcanoes billions of years later.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
-   "published": "2026-11-23T05:53:36Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-11-24T14:44:24Z"
   },
   {
    "id": "90aae4b26a82d24f",
