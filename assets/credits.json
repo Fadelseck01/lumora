@@ -3010,5 +3010,17 @@
   "license": "CC BY 2.0",
   "artist": "Jez Elliott from Bristol, UK",
   "credit": "Tour Eiffel"
+ },
+ "assets/photos/plus/eiffel-130ans.jpg": {
+  "title": "Photo fournie par Fadel — 130 ans de la tour Eiffel (2019)",
+  "license": "Droits réservés",
+  "artist": "",
+  "credit": "Autorisation gérée par le propriétaire du site"
+ },
+ "assets/photos/plus/eiffel-macao.jpg": {
+  "title": "Photo fournie par Fadel — réplique de la tour Eiffel, The Parisian Macao",
+  "license": "Droits réservés",
+  "artist": "",
+  "credit": "Autorisation gérée par le propriétaire du site"
  }
 }
