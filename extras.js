@@ -51,7 +51,10 @@ const subOf = {
   schrodinger:0,
   twins:5,
   grandfather:5,
-  pinocchio:5
+  pinocchio:5,
+  ivf:4,
+  henrietta:4,
+  phineas:0
 };
 
 /* Phrase d'accueil de chaque page univers */
@@ -123,7 +126,10 @@ const timeline = {
   schrodinger:{y:1935},
   twins:{y:1911},
   grandfather:{y:1943},
-  pinocchio:{y:2001}
+  pinocchio:{y:2001},
+  ivf:{y:1978},
+  henrietta:{y:1951},
+  phineas:{y:1848}
 };
 
 /* Quiz : deux questions écrites par univers (+ questions photo générées automatiquement).
@@ -248,7 +254,13 @@ const quizBank = [
   {cat:"science",ref:"grandfather",a:2,q:{"fr": "Quel physicien a organisé une fête pour voyageurs du temps en envoyant les invitations après ?", "en": "Which physicist held a party for time travellers and sent the invitations afterwards?"},
    o:{"fr": ["Albert Einstein", "Kip Thorne", "Stephen Hawking", "Kurt Gödel"], "en": ["Albert Einstein", "Kip Thorne", "Stephen Hawking", "Kurt Gödel"]}},
   {cat:"science",ref:"pinocchio",a:0,q:{"fr": "Qui a imaginé le paradoxe de Pinocchio en 2001 ?", "en": "Who devised the Pinocchio paradox in 2001?"},
-   o:{"fr": ["Une écolière australienne de 11 ans", "Carlo Collodi", "Bertrand Russell", "Kurt Gödel"], "en": ["An 11-year-old Australian schoolgirl", "Carlo Collodi", "Bertrand Russell", "Kurt Gödel"]}}
+   o:{"fr": ["Une écolière australienne de 11 ans", "Carlo Collodi", "Bertrand Russell", "Kurt Gödel"], "en": ["An 11-year-old Australian schoolgirl", "Carlo Collodi", "Bertrand Russell", "Kurt Gödel"]}},
+  {cat:"body",ref:"ivf",a:2,q:{"fr": "Que signifie « in vitro » ?", "en": "What does \"in vitro\" mean?"},
+   o:{"fr": ["Dans le ventre", "Dans le froid", "Dans le verre", "Dans la vie"], "en": ["In the womb", "In the cold", "In glass", "In life"]}},
+  {cat:"body",ref:"henrietta",a:1,q:{"fr": "D'où vient le nom des cellules HeLa ?", "en": "Where does the name of HeLa cells come from?"},
+   o:{"fr": ["D'un laboratoire suisse", "Des initiales d'Henrietta Lacks", "D'une déesse grecque", "Du mot « hélice »"], "en": ["A Swiss laboratory", "Henrietta Lacks's initials", "A Greek goddess", "The word \"helix\""]}},
+  {cat:"body",ref:"phineas",a:3,q:{"fr": "Quel métier Phineas Gage a-t-il exercé au Chili après son accident ?", "en": "What job did Phineas Gage do in Chile after his accident?"},
+   o:{"fr": ["Mineur", "Marin", "Forgeron", "Conducteur de diligence"], "en": ["Miner", "Sailor", "Blacksmith", "Stagecoach driver"]}}
 ];
 
 /* Textes de l'interface pour les nouvelles pages */
@@ -362,7 +374,10 @@ const places = [
   {id:"guatavita",lat:4.98,lon:-73.78,name:{"fr": "Lac de Guatavita (Colombie)", "en": "Lake Guatavita (Colombia)"},blurb:{"fr": "Le lac sacré des Muiscas, à l'origine de la légende de l'Eldorado.", "en": "The Muisca sacred lake where the legend of El Dorado began."},items:["eldorado"]},
   {id:"wurzburg",lat:49.79,lon:9.94,name:{"fr": "Würzburg (Allemagne)", "en": "Würzburg (Germany)"},blurb:{"fr": "Là où Röntgen a découvert les rayons X en 1895.", "en": "Where Röntgen discovered X-rays in 1895."},items:["xrays"]},
   {id:"pariscurie",lat:48.844,lon:2.344,name:{"fr": "Paris : Institut Curie et Panthéon", "en": "Paris: Curie Institute and Panthéon"},blurb:{"fr": "Là où les Curie ont découvert le polonium et le radium.", "en": "Where the Curies discovered polonium and radium."},items:["radioactivity"]},
-  {id:"cern",lat:46.234,lon:6.055,name:{"fr": "CERN (frontière franco-suisse)", "en": "CERN (French-Swiss border)"},blurb:{"fr": "Le grand anneau souterrain où le boson de Higgs a été découvert.", "en": "The great underground ring where the Higgs boson was discovered."},items:["higgs"]}
+  {id:"cern",lat:46.234,lon:6.055,name:{"fr": "CERN (frontière franco-suisse)", "en": "CERN (French-Swiss border)"},blurb:{"fr": "Le grand anneau souterrain où le boson de Higgs a été découvert.", "en": "The great underground ring where the Higgs boson was discovered."},items:["higgs"]},
+  {id:"oldham",lat:53.54,lon:-2.12,name:{"fr": "Oldham (Angleterre)", "en": "Oldham (England)"},blurb:{"fr": "Là où est née Louise Brown, premier bébé conçu par FIV, en 1978.", "en": "Where Louise Brown, the first IVF baby, was born in 1978."},items:["ivf"]},
+  {id:"baltimore",lat:39.3,lon:-76.59,name:{"fr": "Baltimore (États-Unis)", "en": "Baltimore (United States)"},blurb:{"fr": "L'hôpital Johns Hopkins, où sont nées les cellules HeLa en 1951.", "en": "Johns Hopkins Hospital, where HeLa cells were born in 1951."},items:["henrietta"]},
+  {id:"cavendish",lat:43.38,lon:-72.61,name:{"fr": "Cavendish (Vermont, États-Unis)", "en": "Cavendish (Vermont, United States)"},blurb:{"fr": "Là où une barre de fer a traversé le crâne de Phineas Gage en 1848.", "en": "Where an iron rod passed through Phineas Gage's skull in 1848."},items:["phineas"]}
 ];
 
 Object.assign(uiPages.fr, {

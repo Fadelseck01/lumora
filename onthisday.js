@@ -107,7 +107,10 @@ const OTD_LINKS = {
   schrodinger:["chat de Schrödinger", "Schrödinger's cat"],
   twins:["paradoxe des jumeaux", "twin paradox", "Paul Langevin"],
   grandfather:["paradoxe du grand-père", "grandfather paradox", "René Barjavel", "voyage dans le temps", "time travel"],
-  pinocchio:["Pinocchio", "Carlo Collodi"]
+  pinocchio:["Pinocchio", "Carlo Collodi"],
+  ivf:["Louise Brown", "fécondation in vitro", "in vitro fertilisation", "in vitro fertilization", "Patrick Steptoe", "Robert Edwards"],
+  henrietta:["Henrietta Lacks", "cellules HeLa", "HeLa cells"],
+  phineas:["Phineas Gage"]
 };
 const otdRe = {};
 function otdMatches(ev){
