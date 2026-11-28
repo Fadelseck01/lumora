@@ -54,7 +54,11 @@ const subOf = {
   pinocchio:5,
   ivf:4,
   henrietta:4,
-  phineas:0
+  phineas:0,
+  coelacanth:2,
+  lucy:4,
+  neanderthal:4,
+  toumai:4
 };
 
 /* Phrase d'accueil de chaque page univers */
@@ -129,7 +133,11 @@ const timeline = {
   pinocchio:{y:2001},
   ivf:{y:1978},
   henrietta:{y:1951},
-  phineas:{y:1848}
+  phineas:{y:1848},
+  coelacanth:{y:1938},
+  lucy:{y:1974},
+  neanderthal:{y:1856},
+  toumai:{y:2001}
 };
 
 /* Quiz : deux questions écrites par univers (+ questions photo générées automatiquement).
@@ -260,7 +268,15 @@ const quizBank = [
   {cat:"body",ref:"henrietta",a:1,q:{"fr": "D'où vient le nom des cellules HeLa ?", "en": "Where does the name of HeLa cells come from?"},
    o:{"fr": ["D'un laboratoire suisse", "Des initiales d'Henrietta Lacks", "D'une déesse grecque", "Du mot « hélice »"], "en": ["A Swiss laboratory", "Henrietta Lacks's initials", "A Greek goddess", "The word \"helix\""]}},
   {cat:"body",ref:"phineas",a:3,q:{"fr": "Quel métier Phineas Gage a-t-il exercé au Chili après son accident ?", "en": "What job did Phineas Gage do in Chile after his accident?"},
-   o:{"fr": ["Mineur", "Marin", "Forgeron", "Conducteur de diligence"], "en": ["Miner", "Sailor", "Blacksmith", "Stagecoach driver"]}}
+   o:{"fr": ["Mineur", "Marin", "Forgeron", "Conducteur de diligence"], "en": ["Miner", "Sailor", "Blacksmith", "Stagecoach driver"]}},
+  {cat:"living",ref:"coelacanth",a:0,q:{"fr": "Depuis quand croyait-on le cœlacanthe disparu avant 1938 ?", "en": "Since when was the coelacanth thought extinct before 1938?"},
+   o:{"fr": ["Environ 66 millions d'années", "Environ 10 000 ans", "Environ 1 million d'années", "Environ 500 ans"], "en": ["About 66 million years", "About 10,000 years", "About 1 million years", "About 500 years"]}},
+  {cat:"living",ref:"lucy",a:1,q:{"fr": "D'où vient le nom de Lucy ?", "en": "Where does Lucy's name come from?"},
+   o:{"fr": ["De la fille d'un chercheur", "D'une chanson des Beatles", "D'une reine d'Éthiopie", "Du nom d'un village"], "en": ["A researcher's daughter", "A Beatles song", "A queen of Ethiopia", "The name of a village"]}},
+  {cat:"living",ref:"neanderthal",a:2,q:{"fr": "Quelle part d'ADN néandertalien portent les personnes d'origine non africaine ?", "en": "How much Neanderthal DNA do people of non-African origin carry?"},
+   o:{"fr": ["Aucune", "Environ 50 %", "Environ 1 à 2 %", "Environ 25 %"], "en": ["None", "About 50%", "About 1 to 2%", "About 25%"]}},
+  {cat:"living",ref:"toumai",a:3,q:{"fr": "Que signifie « Toumaï » en langue goran ?", "en": "What does \"Toumaï\" mean in the Goran language?"},
+   o:{"fr": ["Vieil homme", "Fils du désert", "Premier ancêtre", "Espoir de vie"], "en": ["Old man", "Son of the desert", "First ancestor", "Hope of life"]}}
 ];
 
 /* Textes de l'interface pour les nouvelles pages */
@@ -377,7 +393,11 @@ const places = [
   {id:"cern",lat:46.234,lon:6.055,name:{"fr": "CERN (frontière franco-suisse)", "en": "CERN (French-Swiss border)"},blurb:{"fr": "Le grand anneau souterrain où le boson de Higgs a été découvert.", "en": "The great underground ring where the Higgs boson was discovered."},items:["higgs"]},
   {id:"oldham",lat:53.54,lon:-2.12,name:{"fr": "Oldham (Angleterre)", "en": "Oldham (England)"},blurb:{"fr": "Là où est née Louise Brown, premier bébé conçu par FIV, en 1978.", "en": "Where Louise Brown, the first IVF baby, was born in 1978."},items:["ivf"]},
   {id:"baltimore",lat:39.3,lon:-76.59,name:{"fr": "Baltimore (États-Unis)", "en": "Baltimore (United States)"},blurb:{"fr": "L'hôpital Johns Hopkins, où sont nées les cellules HeLa en 1951.", "en": "Johns Hopkins Hospital, where HeLa cells were born in 1951."},items:["henrietta"]},
-  {id:"cavendish",lat:43.38,lon:-72.61,name:{"fr": "Cavendish (Vermont, États-Unis)", "en": "Cavendish (Vermont, United States)"},blurb:{"fr": "Là où une barre de fer a traversé le crâne de Phineas Gage en 1848.", "en": "Where an iron rod passed through Phineas Gage's skull in 1848."},items:["phineas"]}
+  {id:"cavendish",lat:43.38,lon:-72.61,name:{"fr": "Cavendish (Vermont, États-Unis)", "en": "Cavendish (Vermont, United States)"},blurb:{"fr": "Là où une barre de fer a traversé le crâne de Phineas Gage en 1848.", "en": "Where an iron rod passed through Phineas Gage's skull in 1848."},items:["phineas"]},
+  {id:"comoros",lat:-11.7,lon:43.3,name:{"fr": "Comores", "en": "Comoros"},blurb:{"fr": "Les eaux profondes où vit la principale population de cœlacanthes.", "en": "The deep waters home to the main coelacanth population."},items:["coelacanth"]},
+  {id:"hadar",lat:11.1,lon:40.6,name:{"fr": "Hadar (Afar, Éthiopie)", "en": "Hadar (Afar, Ethiopia)"},blurb:{"fr": "Le ravin où Lucy a été découverte en 1974.", "en": "The gully where Lucy was found in 1974."},items:["lucy"]},
+  {id:"neandertal",lat:51.23,lon:6.95,name:{"fr": "Vallée de Neander (Allemagne)", "en": "Neander Valley (Germany)"},blurb:{"fr": "Là où l'homme de Néandertal a été reconnu pour la première fois, en 1856.", "en": "Where Neanderthal man was first recognised, in 1856."},items:["neanderthal"]},
+  {id:"djurab",lat:16.25,lon:17.5,name:{"fr": "Désert du Djourab (Tchad)", "en": "Djurab Desert (Chad)"},blurb:{"fr": "Là où le crâne de Toumaï a été découvert en 2001.", "en": "Where the Toumaï skull was found in 2001."},items:["toumai"]}
 ];
 
 Object.assign(uiPages.fr, {

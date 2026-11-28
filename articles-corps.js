@@ -482,7 +482,7 @@ genome: {
    ]},
    {h:"Ce que le génome change", p:[
     "Lire un génome coûtait des milliards de dollars en 2003 ; aujourd'hui, cela peut coûter quelques centaines de dollars et prendre quelques heures. Cette révolution permet de diagnostiquer des maladies génétiques rares, de choisir des traitements contre le cancer adaptés aux mutations d'une tumeur, ou de suivre l'évolution des virus pendant une épidémie.",
-    "Le génome raconte aussi notre histoire : deux humains partagent environ 99,9 % de leur ADN, et la comparaison des génomes a révélé que la plupart des humains actuels portent un peu d'ADN néandertalien. Ces progrès posent aussi des questions éthiques importantes sur la protection des données génétiques et la modification de l'ADN."
+    "Le génome raconte aussi notre histoire : deux humains partagent environ 99,9 % de leur ADN, et la comparaison des génomes a éclairé nos liens avec d'autres humains disparus. Ces progrès posent aussi des questions éthiques importantes sur la protection des données génétiques et la modification de l'ADN."
    ]}
   ],
   numbers: [
@@ -522,7 +522,7 @@ genome: {
    ]},
    {h:"What the genome changes", p:[
     "Reading a genome cost billions of dollars in 2003; today it can cost a few hundred dollars and take a few hours. This revolution helps diagnose rare genetic diseases, choose cancer treatments suited to a tumour's mutations, and track how viruses evolve during an epidemic.",
-    "The genome also tells our story: two humans share about 99.9% of their DNA, and comparing genomes revealed that most people today carry a little Neanderthal DNA. These advances also raise important ethical questions about protecting genetic data and editing DNA."
+    "The genome also tells our story: two humans share about 99.9% of their DNA, and comparing genomes has shed light on our links with other vanished humans. These advances also raise important ethical questions about protecting genetic data and editing DNA."
    ]}
   ],
   numbers: [

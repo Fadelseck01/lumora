@@ -110,7 +110,11 @@ const OTD_LINKS = {
   pinocchio:["Pinocchio", "Carlo Collodi"],
   ivf:["Louise Brown", "fécondation in vitro", "in vitro fertilisation", "in vitro fertilization", "Patrick Steptoe", "Robert Edwards"],
   henrietta:["Henrietta Lacks", "cellules HeLa", "HeLa cells"],
-  phineas:["Phineas Gage"]
+  phineas:["Phineas Gage"],
+  coelacanth:["cœlacanthe", "coelacanth", "Marjorie Courtenay-Latimer", "Latimeria"],
+  lucy:["Australopithecus afarensis", "Donald Johanson", "australopithèque", "australopith"],
+  neanderthal:["Néandertal", "Néandertalien", "Neanderthal", "Neandertal"],
+  toumai:["Toumaï", "Sahelanthropus", "Michel Brunet"]
 };
 const otdRe = {};
 function otdMatches(ev){

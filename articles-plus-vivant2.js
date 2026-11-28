@@ -64,7 +64,7 @@ evolution: {
   ]},
   {h:"Notre histoire écrite dans l'ADN", p:[
    "L'évolution concerne aussi notre espèce. Les plus anciens fossiles connus d'Homo sapiens ont été trouvés au Maroc, à Djebel Irhoud, et datent d'environ 300 000 ans. Les analyses génétiques confirment que notre espèce est née en Afrique, avant de se répandre sur tous les continents, à partir d'il y a environ 60 000 à 70 000 ans pour la plus grande vague de migrations.",
-   "En sortant d'Afrique, nos ancêtres ont rencontré d'autres humains, comme les Néandertaliens en Europe et en Asie, et les Dénisoviens en Asie. Ils ont eu des enfants ensemble : les personnes d'origine non africaine portent aujourd'hui environ 1 à 2 % d'ADN néandertalien. Le généticien suédois Svante Pääbo a reçu le prix Nobel de médecine 2022 pour avoir lu le génome de ces humains disparus.",
+   "En sortant d'Afrique, nos ancêtres ont rencontré d'autres humains, comme les Néandertaliens en Europe et en Asie, et les Dénisoviens en Asie. Ils ont eu des enfants ensemble, comme l'a révélé la lecture de l'ADN fossile : l'histoire de ces cousins est racontée dans la découverte « L'homme de Néandertal ».",
    "L'évolution humaine ne s'est pas arrêtée. Un exemple célèbre est la capacité à digérer le lait à l'âge adulte. Chez la plupart des mammifères, elle disparaît après le sevrage. Mais dans plusieurs populations d'éleveurs, en Europe, en Afrique de l'Est ou au Moyen-Orient, des mutations différentes, apparues indépendamment il y a quelques milliers d'années, ont permis aux adultes de continuer à boire du lait."
   ]},
   {h:"Ce que l'évolution n'est pas", p:[
@@ -86,7 +86,7 @@ evolution: {
   ]},
   {h:"Our history written in DNA", p:[
    "Evolution concerns our species too. The oldest known Homo sapiens fossils were found in Morocco, at Jebel Irhoud, and are about 300,000 years old. Genetic analyses confirm our species was born in Africa before spreading to every continent, with the largest wave of migration beginning some 60,000 to 70,000 years ago.",
-   "Leaving Africa, our ancestors met other humans, such as Neanderthals in Europe and Asia, and Denisovans in Asia. They had children together: people of non-African descent today carry about 1 to 2% Neanderthal DNA. The Swedish geneticist Svante Pääbo won the 2022 Nobel Prize in Medicine for reading the genomes of these vanished humans.",
+   "Leaving Africa, our ancestors met other humans, such as Neanderthals in Europe and Asia, and Denisovans in Asia. They had children together, as reading fossil DNA has revealed: the story of these cousins is told in the discovery \"Neanderthal man\".",
    "Human evolution has not stopped. A famous example is the ability to digest milk as adults. In most mammals it disappears after weaning. But in several herding populations, in Europe, East Africa and the Middle East, different mutations that arose independently a few thousand years ago allowed adults to keep drinking milk."
   ]},
   {h:"What evolution is not", p:[
