@@ -2932,5 +2932,89 @@
   "license": "CC BY-SA 3.0",
   "artist": "",
   "credit": ""
+ },
+ "assets/photos/decouvertes/eiffel-1.jpg": {
+  "title": "File:Tour Eiffel Wikimedia Commons.jpg",
+  "license": "Public domain",
+  "artist": "Benh LIEU SONG",
+  "credit": "Own work"
+ },
+ "assets/photos/plus/eiffel-construction-1888.jpg": {
+  "title": "File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
+  "license": "Public domain",
+  "artist": "Louis-Emile Durandelle",
+  "credit": "The Getty Center, Object 61770\n\n\n\n\n\nThis image was taken from the Getty Research Institute's Open Content Program, which"
+ },
+ "assets/photos/plus/gustave-eiffel-nadar.jpg": {
+  "title": "File:Gustave Eiffel 1888 Nadar (cropped).jpg",
+  "license": "Public domain",
+  "artist": "",
+  "credit": ""
+ },
+ "assets/photos/plus/expo-1889.jpg": {
+  "title": "File:Tour Eiffel exposition universelle 1889.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "credit": "http://www.culture.gouv.fr/GOUPIL/FILES/PHOTOGRAPHIE.html"
+ },
+ "assets/photos/plus/eiffel-telescope.jpg": {
+  "title": "File:Paris, Eiffelturm, Teleskop -- 2014 -- 1272.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dietmar Rabich",
+  "credit": "Own work"
+ },
+ "assets/photos/decouvertes/concorde-1.jpg": {
+  "title": "File:Concorde 1 94-9-5 kix (cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Spaceaero2",
+  "credit": "File:Concord 1 94-9-5 kix.jpg"
+ },
+ "assets/photos/plus/concorde-cockpit.jpg": {
+  "title": "File:Brooklands - Concorde - Cockpit - geograph.org.uk - 7121406.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Rob Farrow",
+  "credit": "Geograph Britain and Ireland"
+ },
+ "assets/photos/plus/concorde-intrepid.jpg": {
+  "title": "File:Intrepid Sea-Air-Space Museum, New York, USA -Concorde-13Nov2011.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Mike Durkin from Forest Hills, NY",
+  "credit": "IMG_9962\n\nUploaded by snowmanradio"
+ },
+ "assets/photos/plus/concorde-002.jpg": {
+  "title": "File:Fleet Air Arm Museum. RNAS Yeovilton. Somerset (8438784862).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Ian Kirk from Broadstone, Dorset, UK",
+  "credit": "Fleet Air Arm Museum. RNAS Yeovilton. Somerset\n\nUploaded by tm"
+ },
+ "assets/photos/decouvertes/www-1.jpg": {
+  "title": "File:First Web Server.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "User:Coolcaesar at en.wikipedia",
+  "credit": "Own work"
+ },
+ "assets/photos/plus/mosaic-browser.jpg": {
+  "title": "File:NCSA Mosaic Browser Screenshot.png",
+  "license": "CC0",
+  "artist": "Charles Severance",
+  "credit": "Screenshot"
+ },
+ "assets/photos/plus/arpanet-1977.jpg": {
+  "title": "File:Arpanet logical map, march 1977.png",
+  "license": "Public domain",
+  "artist": "ARPANET",
+  "credit": "The Computer History Museum ([1]), en:File:Arpnet-map-march-1977.png"
+ },
+ "assets/photos/plus/cailliau.jpg": {
+  "title": "File:Robert Cailliau On Desk.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "en:CERN",
+  "credit": "http://robert.cailliau.free.fr/ByLetter/M/Me/Photos/Large/OnDesk.jpeg"
+ },
+ "assets/photos/plus/berners-lee-2026.jpg": {
+  "title": "File:Sir Tim Berners- Lee.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Amy Martin Photography",
+  "credit": "Own work"
  }
 }
