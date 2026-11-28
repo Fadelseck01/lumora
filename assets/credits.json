@@ -3010,5 +3010,17 @@
   "license": "CC BY-SA 4.0",
   "artist": "Amy Martin Photography",
   "credit": "Own work"
+ },
+ "assets/photos/plus/eiffel-sparkle.jpg": {
+  "title": "File:Tour Eiffel (4276743685).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Jez Elliott from Bristol, UK",
+  "credit": "Tour Eiffel"
+ },
+ "assets/photos/plus/eiffel-night-metro.jpg": {
+  "title": "File:Eiffel Tower Sparkling vew from the Metro (5987339110).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Erik Drost",
+  "credit": "Eiffel Tower Sparkling vew from the Metro"
  }
 }
