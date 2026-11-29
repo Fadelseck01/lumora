@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T10:10:24Z",
- "checked": "2026-11-29T10:10:24Z",
+ "updated": "2026-11-29T14:19:11Z",
+ "checked": "2026-11-29T14:19:11Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "id": "nasa-iotd",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 36
+   "new": 34
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 29
+   "new": 32
   },
   {
    "id": "who",
@@ -76,6 +76,96 @@
   }
  ],
  "items": [
+  {
+   "id": "a929230c38f2f479",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+   "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+   "published": "2026-11-29T13:37:04Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": "evolution",
+   "firstSeen": "2026-11-29T14:19:11Z"
+  },
+  {
+   "id": "596c928c485620ea",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "A single injection could lubricate joints and fight osteoarthritis for weeks",
+   "summary": "Researchers at the University at Buffalo have developed an innovative injectable hydrogel that could transform the treatment of osteoarthritis by simultaneously lubricating damaged joints and delivering medication for weeks at a time. After a single injection, the liquid transforms into a slippery, semi-solid gel at body temperature, creating a reservoir that gradually releases therapeutic compounds directly into the joint.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+   "published": "2026-11-29T13:26:57Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": null,
+   "firstSeen": "2026-11-29T14:19:11Z"
+  },
+  {
+   "id": "b642ccb0d12be623",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+   "summary": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairment. Calming an overactive brain circuit restored cognitive flexibility and reduced the buildup of Alzheimer’s-related amyloid-beta.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+   "published": "2026-11-29T13:17:14Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "memory",
+   "firstSeen": "2026-11-29T14:19:11Z"
+  },
+  {
+   "id": "ddebd787d8d7117a",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+   "summary": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in exposed older ice. These frozen deposits could hold valuable records of dramatic Martian ice ages.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "published": "2026-11-29T12:55:28Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": "ingenuity",
+   "firstSeen": "2026-11-29T14:19:11Z"
+  },
+  {
+   "id": "696306cad3c820c7",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Black hole collisions may obey a surprisingly simple law of nature",
+   "summary": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+   "published": "2026-11-29T11:03:12Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": "blackhole",
+   "firstSeen": "2026-11-29T14:19:11Z"
+  },
+  {
+   "id": "ee86de2a480bdcbb",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+   "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differences still detectable a week later.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+   "published": "2026-11-29T09:13:43Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "brain",
+   "firstSeen": "2026-11-29T14:19:11Z"
+  },
   {
    "id": "0acca2852ce48a76",
    "source": "nasa",
@@ -857,51 +947,6 @@
    "firstSeen": "2026-11-27T03:10:28Z"
   },
   {
-   "id": "a9c09dec821c2f8b",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Common supplements rival antibiotics in treating severe gum disease",
-   "summary": "A combination of omega-3 and low-dose aspirin produced results comparable to antibiotics when used alongside standard treatment for severe gum disease, with benefits persisting long after supplementation ended. The surprising discovery could offer an alternative for some patients while reducing reliance on antibiotics.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261126033031.htm",
-   "published": "2026-11-26T11:43:30Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "penicillin",
-   "firstSeen": "2026-11-26T20:28:40Z"
-  },
-  {
-   "id": "700edacb0bba2c17",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Loneliness is making us sick, but we may be treating it all wrong",
-   "summary": "Loneliness can be surprisingly deadly, with previous research linking it to a roughly 30% increase in the risk of premature death. However, a new study warns that treating loneliness as a medical condition could distract from its deeper social causes. While healthcare professionals can offer support, lasting solutions may require rebuilding communities and fundamentally changing the way people live and work.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261124055906.htm",
-   "published": "2026-11-26T11:32:30Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-11-26T20:28:40Z"
-  },
-  {
-   "id": "45bf85215b6db00d",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "The surprising reason women seem better at multitasking than men",
-   "summary": "Men and women appear to be similarly capable of multitasking, but men are more than twice as likely to ignore conversation while juggling multiple activities. Researchers believe this unexpected difference may help explain why women are widely perceived as better multitaskers.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261125045306.htm",
-   "published": "2026-11-26T11:21:47Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-11-26T20:28:40Z"
-  },
-  {
    "id": "33bbc8519c05d0c5",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1573,51 +1618,6 @@
    "image": null,
    "imageCredit": null,
    "universe": "history",
-   "related": null,
-   "firstSeen": "2026-11-24T14:44:24Z"
-  },
-  {
-   "id": "f423ade633ad2c3a",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick",
-   "summary": "A 2,200-year-old Roman shipwreck has revealed sophisticated waterproofing techniques involving pine tar and beeswax. Microscopic pollen grains trapped in the ancient coatings are now helping scientists reconstruct where the vessel may have traveled and undergone repairs more than two millennia ago.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123232342.htm",
-   "published": "2026-11-24T11:09:06Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": "rome476",
-   "firstSeen": "2026-11-24T14:44:24Z"
-  },
-  {
-   "id": "d9e86a5d1c27ada1",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Ancient rocks from the Moon’s far side rewrite the Solar System’s violent past",
-   "summary": "Scientists studying ancient rocks from the Moon’s far side have uncovered surprising evidence that challenges decades of thinking about the Solar System’s violent past. Instead of a single catastrophic bombardment, asteroid impacts appear to have declined gradually over billions of years, revealing new clues about Earth's early evolution and the origins of life.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261121221136.htm",
-   "published": "2026-11-24T10:24:43Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": "evolution",
-   "firstSeen": "2026-11-24T14:44:24Z"
-  },
-  {
-   "id": "c871e71d73490f0f",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Earth's next ice age may have already begun. Global warming stopped it",
-   "summary": "Scientists have uncovered surprising evidence that Earth’s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 years ago, signaling the possible start of a new glacial period. But by the 1960s, rising temperatures had reversed that growth, causing the ice to shrink instead.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
-   "published": "2026-11-24T09:29:15Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
    "related": null,
    "firstSeen": "2026-11-24T14:44:24Z"
   },
