@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T19:46:52Z",
- "checked": "2026-11-28T19:46:52Z",
+ "updated": "2026-11-29T10:10:24Z",
+ "checked": "2026-11-29T10:10:24Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 1
   },
   {
    "id": "nasa-iotd",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 35
+   "new": 36
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 31
+   "new": 29
   },
   {
    "id": "who",
@@ -76,6 +76,81 @@
   }
  ],
  "items": [
+  {
+   "id": "0acca2852ce48a76",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+   "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+   "published": "2026-11-29T05:05:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=2048&h=2048&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-11-29T10:10:24Z"
+  },
+  {
+   "id": "d90eb4ed5db55591",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+   "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+   "published": "2026-11-29T04:15:58Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-11-29T10:10:24Z"
+  },
+  {
+   "id": "e7ac777eafabd8a1",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Blackbirds may recognize venomous snakes without ever encountering them",
+   "summary": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonvenomous gopher snakes but almost never physically struck rattlesnakes.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+   "published": "2026-11-29T03:18:11Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-11-29T10:10:24Z"
+  },
+  {
+   "id": "464fd8f43bdae316",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Why damaged nerves struggle to heal may come down to a single protein",
+   "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+   "published": "2026-11-29T00:58:19Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": null,
+   "firstSeen": "2026-11-29T10:10:24Z"
+  },
+  {
+   "id": "0dff212b46acb8df",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+   "summary": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+   "published": "2026-11-28T23:51:04Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "brain",
+   "firstSeen": "2026-11-29T10:10:24Z"
+  },
   {
    "id": "0e3483613beb2045",
    "source": "sciencedaily-health",
@@ -932,21 +1007,6 @@
    "firstSeen": "2026-11-26T11:25:28Z"
   },
   {
-   "id": "e206cf2f9bf00bdc",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Too much of this common nutrient could be accelerating blood vessel aging",
-   "summary": "Researchers have uncovered a kidney protein that may hold an important key to vascular aging and longevity. The protein helps prevent excess phosphate from accumulating in the blood and gradually turning flexible blood vessels rigid. In animal models, a deficiency accelerated blood vessel aging and significantly shortened lifespan, while reducing dietary phosphate helped lessen the damage.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261124055847.htm",
-   "published": "2026-11-26T03:53:48Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-11-26T20:28:40Z"
-  },
-  {
    "id": "91374f1def80d75f",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -974,21 +1034,6 @@
    "imageCredit": null,
    "universe": "cosmos",
    "related": "blackhole",
-   "firstSeen": "2026-11-26T11:25:28Z"
-  },
-  {
-   "id": "656ee7281f1c3d68",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "World’s largest trial of robotic knee replacement reveals surprising results",
-   "summary": "Robot-assisted knee replacement surgery offers greater surgical precision, but a landmark clinical trial has revealed a surprising limitation. Despite the advanced technology, patients experienced no meaningful improvements in pain, mobility, or recovery compared with conventional surgery after one year.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
-   "published": "2026-11-26T01:04:22Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
    "firstSeen": "2026-11-26T11:25:28Z"
   },
   {
@@ -1472,21 +1517,6 @@
    "firstSeen": "2026-11-24T19:06:54Z"
   },
   {
-   "id": "8d0e58502c37685c",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Webb Reveals New Details in Supernova Remnant",
-   "summary": "NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopeia A (Cas A) in this high-resolution, mid-infrared image released on Nov. 23, 2026. Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and will…",
-   "link": "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant/",
-   "published": "2026-11-24T16:51:27Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/cas-a-webb-miri.png?w=2048",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "bigbang",
-   "firstSeen": "2026-11-24T19:06:54Z"
-  },
-  {
    "id": "e3a9597f03c2c772",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -1607,21 +1637,6 @@
    "firstSeen": "2026-11-25T00:28:32Z"
   },
   {
-   "id": "b5b507248c53833d",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Earth’s ancient oceans may have fooled scientists about its oxygen history",
-   "summary": "Earth’s journey from an oxygen-starved world to a planet capable of supporting complex life may have unfolded very differently than scientists once believed. A new analysis suggests that oxygen accumulated in the atmosphere in three major stages, with the oceans taking millions or even hundreds of millions of years to catch up.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261122060340.htm",
-   "published": "2026-11-24T01:36:51Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": "ocean",
-   "firstSeen": "2026-11-24T14:44:24Z"
-  },
-  {
    "id": "da530abcb956443a",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -1710,21 +1725,6 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-11-25T00:28:32Z"
-  },
-  {
-   "id": "75275dfbd53082b2",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "A galactic shock wave could rewrite the map of the Milky Way",
-   "summary": "A surprising discovery suggests the Milky Way may be making stars in places where most galaxies cannot. Scientists found evidence that a massive rotating structure near the galactic center is creating powerful shock waves that trigger star formation rather than suppress it. Even more unexpectedly, part of the Norma spiral arm may not be a spiral arm at all, but a vast region where new stars are being born.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261122060329.htm",
-   "published": "2026-11-23T11:41:39Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-11-24T04:34:34Z"
   },
   {
    "id": "90aae4b26a82d24f",
