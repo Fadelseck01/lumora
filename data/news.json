@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T17:53:12Z",
- "checked": "2026-12-04T17:53:12Z",
+ "updated": "2026-12-05T00:51:05Z",
+ "checked": "2026-12-05T00:51:05Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 3
+   "new": 0
   },
   {
    "id": "nasa-iotd",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 29
+   "new": 28
   },
   {
    "id": "who",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 4
+   "new": 5
   },
   {
    "id": "mongabay",
@@ -76,6 +76,201 @@
   }
  ],
  "items": [
+  {
+   "id": "a172b45f950f8a6f",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "World Soil Day: Sustainability for the soil that sustains us",
+   "summary": "Every Dec. 5 World Soil Day is celebrated to “raise awareness of the key role of soils for food production, ecosystem services and human well-being, and to promote the sustainable management of soil resources,” according to the United Nations Food and Agriculture Organization.…",
+   "link": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
+   "published": "2026-12-05T00:06:38Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "059297f77e4eb506",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+   "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+   "published": "2026-12-04T23:09:11Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "science",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "baf74615294d23f1",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "One of the world’s largest insects is making an incredible comeback",
+   "summary": "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "published": "2026-12-04T22:35:33Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "ef0245634cb85478",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+   "summary": "BENGALURU, India (AP) — Interest in renewable energy is booming, despite failures at recent U.N. climate talks to encourage electrification and prompt the transition away from fossil fuels. Electricity from renewable energy technologies, especially wind and solar, has…",
+   "link": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+   "published": "2026-12-04T20:51:28Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "3e218c9794ed30c0",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "While Excavating the Site of a Future Wind Farm, Archaeologists in Germany Unearthed a Bronze Age Skeleton With an Arrowhead Embedded in His Ribs",
+   "summary": "The remains of a possible murder mystery were among several unusual discoveries at the excavation site in central Germany, including a rare \"antenna sword\" that may have belonged to a warrior and elaborate jewelry",
+   "link": "https://www.smithsonianmag.com/smart-news/while-excavating-the-future-site-of-a-wind-farm-archeologists-in-germany-unearthed-a-bronze-age-skeleton-with-an-arrowhead-embedded-in-his-ribs-180989985/",
+   "published": "2026-12-04T20:24:02Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "710869a656364394",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "A Nine-Word Telegram Reporting the Pearl Harbor Attack Has Been Discovered, 85 Years After the 'Date Which Will Live in Infamy'",
+   "summary": "Ahead of the attack's 85th anniversary, the National Archives has recovered the historic message, which arrived in Washington, D.C. on the afternoon of December 7, 1941",
+   "link": "https://www.smithsonianmag.com/smart-news/a-nine-word-telegram-reporting-the-pearl-harbor-attack-has-been-discovered-85-years-after-the-date-which-will-live-in-infamy-180989984/",
+   "published": "2026-12-04T20:17:40Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "79f95b32fd03a4ac",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "This Ancient City Was Once the Sculpture Capital of the Roman Empire. Archaeologists Excavating Its Ruins Just Discovered a Life-Size Statue of a Mysterious Woman",
+   "summary": "A dig in southwestern Turkey unearthed a marble sculpture that may depict a prominent aristocrat who lived in Perge during the second century C.E.",
+   "link": "https://www.smithsonianmag.com/smart-news/this-ancient-city-was-once-the-sculpture-capital-of-the-roman-empire-archaeologists-excavating-its-ruins-just-discovered-a-life-size-statue-of-a-mysterious-woman-180989989/",
+   "published": "2026-12-04T20:13:36Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": "rome476",
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "a7418aa566b83858",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
+   "summary": "Alexis Castro says he’s supposed to be happy about the new exploration prospects in Cobquecura, a 5,500-people coastal municipality in Chile’s Ñuble region. He is a mining technician, an unusual occupation in his hometown, where most residents work in farming, fishing or…",
+   "link": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
+   "published": "2026-12-04T20:12:49Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "2c444658eab9f6d9",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "After COP31, what if the most powerful climate action tool is people? (commentary)",
+   "summary": "We know climate change is happening, and that human activity is driving it. Yet, more than a decade after the world committed to limiting global warming to 1.5°Celsius, we are still falling short. The United Nations Environment Programme’s 2026 Emissions Gap Report highlights…",
+   "link": "https://news.mongabay.com/2026/12/after-cop31-what-if-the-most-powerful-climate-action-tool-is-people-commentary/",
+   "published": "2026-12-04T19:48:56Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "2d12538f4196495e",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction",
+   "summary": "The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A.",
+   "link": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/",
+   "published": "2026-12-04T18:58:41Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "7ac549db07653141",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+   "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+   "published": "2026-12-04T18:28:02Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "memory",
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "854037f53e0022ca",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "Forget Snowmen and Reindeer. These Surreal Victorian Christmas Cards Featured Killer Frogs, Dead Robins and Roasted Rats",
+   "summary": "A set of reprinted 19th-century card designs shows that in Victorian England, seasons greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today",
+   "link": "https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/",
+   "published": "2026-12-04T18:25:52Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
+  {
+   "id": "6321bf4050c268e3",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Scientists discover fish from the 1800s still swimming in an American river",
+   "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+   "published": "2026-12-04T17:53:21Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
+  },
   {
    "id": "0269810c04a0d6e5",
    "source": "nasa-iotd",
@@ -135,6 +330,21 @@
    "universe": "living",
    "related": null,
    "firstSeen": "2026-12-04T17:53:12Z"
+  },
+  {
+   "id": "e186c4d9e05bee08",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+   "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+   "published": "2026-12-04T16:48:15Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "memory",
+   "firstSeen": "2026-12-05T00:51:05Z"
   },
   {
    "id": "2e38a09dc329b64d",
@@ -276,7 +486,7 @@
    "source": "smithsonian",
    "sourceName": "Smithsonian",
    "lang": "en",
-   "title": "After His Death in 1492, Lorenzo de' Medici's Art Collection Was Scattered Across the World. This Florence Exhibition Is Bringing It Back Together for the First Time in Centuries",
+   "title": "After Lorenzo de' Medici's Death in 1492, His Art Collection Was Scattered Around the World. This Florence Exhibition Is Bringing It Back Together for the First Time in Centuries",
    "summary": "\"Magnifico 1492\" reunites more than 100 treasures—including an epic triptych divided between Paris, London and Florence—that once adorned the Medici palace, revealing how the family staged its home as a monument to banking wealth and political influence",
    "link": "https://www.smithsonianmag.com/smart-news/after-his-death-in-1492-lorenzo-de-medici-art-collection-was-scattered-across-the-world-this-florence-exhibition-is-bringing-it-back-together-for-the-first-time-in-centuries-180989980/",
    "published": "2026-12-04T13:10:00Z",
@@ -315,6 +525,21 @@
    "universe": "living",
    "related": null,
    "firstSeen": "2026-12-04T17:53:12Z"
+  },
+  {
+   "id": "29e8771219f51150",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "BepiColombo orbiters to separate on 9–10 December",
+   "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter…",
+   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+   "published": "2026-12-04T08:05:56Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-05T00:51:05Z"
   },
   {
    "id": "81bc99e15c77e730",
@@ -722,36 +947,6 @@
    "firstSeen": "2026-12-03T16:28:04Z"
   },
   {
-   "id": "e25b22cbe4aa6fac",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Spider-tailed vipers concealed by smugglers in sunflower seeds return to the wild in Iran",
-   "summary": "Ten spider-tailed horned vipers found hidden in packages of sunflower seeds at an Iranian airport have been safely reintroduced to the wild in western Iran’s semiarid Zagros Mountains. The snakes, which have been targeted by the illegal pet trade, were confiscated from wildlife…",
-   "link": "https://news.mongabay.com/short-article/2026/12/spider-tailed-vipers-concealed-by-smugglers-in-sunflower-seeds-return-to-the-wild-in-iran/",
-   "published": "2026-12-03T15:35:14Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-03T16:28:04Z"
-  },
-  {
-   "id": "b2edca90c693f273",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "El Salvador farmers seek solutions as historic drought takes its toll",
-   "summary": "EL OCOTE, El Salvador — Cap pulled low against the October sun, Antipaz Zavala picks his way down a steep, shrub-matted slope. He pauses for a moment to rest against a tall stick grasped in his right hand. “It’s all weeds,” he says. “Everything was lost.” Before him sprawls what…",
-   "link": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/",
-   "published": "2026-12-03T15:30:59Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": null,
-   "firstSeen": "2026-12-03T16:28:04Z"
-  },
-  {
    "id": "6bfd669f0ebf1f73",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -812,21 +1007,6 @@
    "firstSeen": "2026-12-03T16:28:04Z"
   },
   {
-   "id": "adf5fd2979e91d22",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Jaguarundi: Scientists race to protect a little-known Latin American wildcat",
-   "summary": "The jaguarundi (Herpailurus yagouaroundi) is one of Latin America’s least-studied felines. With an elegant body nearly twice the size of a domestic cat, small ears and a long tail, many people often compare it to an otter. Although its range stretches from northern Argentina to…",
-   "link": "https://news.mongabay.com/2026/12/jaguarundi-scientists-race-to-protect-a-little-known-latin-american-wildcat/",
-   "published": "2026-12-03T12:47:26Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-03T16:28:04Z"
-  },
-  {
    "id": "3d47f1a0c1043201",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -839,21 +1019,6 @@
    "imageCredit": null,
    "universe": "history",
    "related": "memory",
-   "firstSeen": "2026-12-03T16:28:04Z"
-  },
-  {
-   "id": "37166061f42328e6",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
-   "summary": "RIO DE JANEIRO, Brazil — “It fluked, it fluked!,” members of the crew shout while researcher Liliane Lodi chases the “perfect” tail photo of a humpback whale. She snaps some shots before the tail slips back below the waves. Then the crew resume watching for signs of humpbacks…",
-   "link": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
-   "published": "2026-12-03T11:47:29Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
    "firstSeen": "2026-12-03T16:28:04Z"
   },
   {
@@ -1187,21 +1352,6 @@
    "firstSeen": "2026-12-03T16:28:04Z"
   },
   {
-   "id": "a081b4584d56f3ef",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "New Analyses Further Fuel Debate Over Whether a Common Weedkiller Can Cause Cancer, Which EPA Previously Said Poses No Health Risks",
-   "summary": "Researchers and government agencies continue to disagree over whether glyphosate—one of the most common herbicides in the United States—should be considered a carcinogen. The EPA is currently reassessing its classification of the chemical",
-   "link": "https://www.smithsonianmag.com/smart-news/new-analyses-further-fuel-debate-over-whether-a-common-weedkiller-can-cause-cancer-which-epa-previously-said-poses-no-health-risks-180989965/",
-   "published": "2026-12-02T17:07:28Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "cancer",
-   "firstSeen": "2026-12-03T16:28:04Z"
-  },
-  {
    "id": "358f590de1b9c450",
    "source": "nasa",
    "sourceName": "NASA",
@@ -1214,51 +1364,6 @@
    "imageCredit": "NASA",
    "universe": "cosmos",
    "related": "rome476",
-   "firstSeen": "2026-12-03T16:28:04Z"
-  },
-  {
-   "id": "503492d4f9e7f5ea",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "The Ten Best Books About Travel of 2026",
-   "summary": "These top titles of the year remind us that journeys teach us about ourselves as much as the places we go",
-   "link": "https://www.smithsonianmag.com/travel/the-ten-best-books-about-travel-of-2026-180989915/",
-   "published": "2026-12-02T16:48:18Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": null,
-   "firstSeen": "2026-12-03T16:28:04Z"
-  },
-  {
-   "id": "b3979b2c761dc0bf",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Workers Digging Beneath the Streets of Rome Uncovered a Forgotten Ancient Library. Decades Later, It's Finally Open to the Public",
-   "summary": "The library was part of Trajan's Forum, a monumental complex inaugurated in 112 C.E. Its thousands of Greek scrolls were lost to time, but visitors can see the niches where they were once stored",
-   "link": "https://www.smithsonianmag.com/smart-news/workers-digging-beneath-the-streets-of-rome-uncovered-a-forgotten-ancient-library-decades-later-its-finally-open-to-the-public-180989968/",
-   "published": "2026-12-02T15:19:41Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": null,
-   "firstSeen": "2026-12-03T16:28:04Z"
-  },
-  {
-   "id": "9112a15fc99e625b",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Did Vermeer Actually Create These Two Paintings? One Expert Is Casting Serious Doubts on the Attribution",
-   "summary": "A Dutch-born art historian argues that \"The Love Letter\" and \"The Glass of Wine\" diverge from Vermeer's distinctive style. His findings could reduce the generally accepted extent of the Dutch Old Master's already tiny oeuvre",
-   "link": "https://www.smithsonianmag.com/smart-news/did-vermeer-actually-create-these-two-paintings-one-expert-is-casting-serious-doubts-on-the-attribution-180989963/",
-   "published": "2026-12-02T15:12:22Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": null,
    "firstSeen": "2026-12-03T16:28:04Z"
   },
   {
@@ -1442,21 +1547,6 @@
    "firstSeen": "2026-12-02T13:47:27Z"
   },
   {
-   "id": "3f59574f6ba9278d",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "This common treatment for achilles tendon pain is no better than a placebo",
-   "summary": "A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment after one year. Although corticosteroid injections provided some short-term relief, the benefits did not last.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
-   "published": "2026-12-02T03:55:12Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-12-02T13:47:27Z"
-  },
-  {
    "id": "0db703b01074fb07",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1469,36 +1559,6 @@
    "imageCredit": null,
    "universe": "cosmos",
    "related": null,
-   "firstSeen": "2026-12-02T13:47:27Z"
-  },
-  {
-   "id": "dc9109db7aabdba6",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Scientists create an “invisibility cloak” that could transform diabetes treatment",
-   "summary": "Scientists have developed an ultrathin “invisibility cloak” inspired by human egg cells that protects transplanted insulin-producing cells from immune attacks. The technology kept most treated diabetic mice diabetes-free for over 100 days without continuous immunosuppression, offering a promising new direction for diabetes treatment.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128014310.htm",
-   "published": "2026-12-02T02:02:51Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-12-02T13:47:27Z"
-  },
-  {
-   "id": "e1df41ba5fdb9e26",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Fourteen French Runners Allegedly Filmed a Promotional Video on a Hill Bearing an Ancient Geoglyph in Chile. Five Days Later, They Were Arrested",
-   "summary": "Ahead of a 310-mile desert relay race, the athletes allegedly walked and waved a flag on Cerro Unita, the protected hillside in the Atacama Desert where Giant of Tarapacá, a massive pre-Hispanic geoglyph, is located",
-   "link": "https://www.smithsonianmag.com/smart-news/fourteen-french-runners-allegedly-filmed-a-promotional-video-on-a-hill-bearing-an-ancient-geoglyph-in-chile-five-days-later-they-were-arrested-180989967/",
-   "published": "2026-12-01T20:31:29Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": "atacama",
    "firstSeen": "2026-12-02T13:47:27Z"
   },
   {
@@ -1667,51 +1727,6 @@
    "firstSeen": "2026-11-29T14:19:11Z"
   },
   {
-   "id": "d90eb4ed5db55591",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-   "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
-   "published": "2026-11-29T04:15:58Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-11-29T10:10:24Z"
-  },
-  {
-   "id": "e7ac777eafabd8a1",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Blackbirds may recognize venomous snakes without ever encountering them",
-   "summary": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonvenomous gopher snakes but almost never physically struck rattlesnakes.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
-   "published": "2026-11-29T03:18:11Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-11-29T10:10:24Z"
-  },
-  {
-   "id": "8a58437467ccb07a",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
-   "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-   "published": "2026-11-28T04:03:17Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": null,
-   "firstSeen": "2026-11-28T19:46:52Z"
-  },
-  {
    "id": "58f3e1af69f4da85",
    "source": "nasa-iotd",
    "sourceName": "NASA · Image du jour",
@@ -1860,21 +1875,6 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-11-25T00:28:32Z"
-  },
-  {
-   "id": "90aae4b26a82d24f",
-   "source": "nasa-iotd",
-   "sourceName": "NASA · Image du jour",
-   "lang": "en",
-   "title": "NASA's Curiosity Mars Rover Collects Samples",
-   "summary": "This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026.",
-   "link": "https://www.nasa.gov/image-detail/pia26804/",
-   "published": "2026-11-20T15:54:00Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/pia26804.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "ingenuity",
-   "firstSeen": "2026-11-24T03:48:02Z"
   }
  ]
 }
