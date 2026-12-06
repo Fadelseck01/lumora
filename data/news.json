@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T17:53:37Z",
- "checked": "2026-12-05T17:53:37Z",
+ "updated": "2026-12-06T07:12:53Z",
+ "checked": "2026-12-06T07:12:53Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 1
   },
   {
    "id": "nasa-iotd",
@@ -76,6 +76,21 @@
   }
  ],
  "items": [
+  {
+   "id": "3308a36f55259612",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+   "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along…",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "published": "2026-12-06T05:05:00Z",
+   "image": null,
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-06T07:12:53Z"
+  },
   {
    "id": "37f4fb6551849dbe",
    "source": "sciencedaily-health",
@@ -1469,21 +1484,6 @@
    "imageCredit": "NASA",
    "universe": "earth",
    "related": null,
-   "firstSeen": "2026-12-03T16:28:04Z"
-  },
-  {
-   "id": "358f590de1b9c450",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-   "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Isaacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The…",
-   "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
-   "published": "2026-12-02T17:04:56Z",
-   "image": null,
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "rome476",
    "firstSeen": "2026-12-03T16:28:04Z"
   },
   {
