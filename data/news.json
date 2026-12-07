@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T14:38:36Z",
- "checked": "2026-12-06T14:38:36Z",
+ "updated": "2026-12-07T04:09:47Z",
+ "checked": "2026-12-07T04:09:47Z",
  "sources": [
   {
    "id": "nasa",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 34
+   "new": 33
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 29
+   "new": 30
   },
   {
    "id": "who",
@@ -76,6 +76,21 @@
   }
  ],
  "items": [
+  {
+   "id": "19faa9eb365d43ce",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Myanmar mining pollution sparks protests and policy shifts in Thailand",
+   "summary": "MAE SAI, Thailand — In an effort to curb the flow of river pollution stemming from unregulated mining sites in Myanmar, the Thai government has announced a ban on the export of four chemicals used in rare earth mining. The ban declared on Dec.1 applies to 15 Thai districts…",
+   "link": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
+   "published": "2026-12-07T03:07:11Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": null,
+   "firstSeen": "2026-12-07T04:09:47Z"
+  },
   {
    "id": "6c8d8f380d5e8d64",
    "source": "sciencedaily-health",
@@ -1180,21 +1195,6 @@
    "summary": "Snow leopards remain vulnerable to extinction, according to an updated assessment from the IUCN Red List of Threatened Species released on Thursday. It’s the first time in a decade that the status of this charismatic big cat, which lives in the High Asian mountains and Eurasian…",
    "link": "https://news.mongabay.com/2026/12/snow-leopards-remain-vulnerable-to-extinction-experts-say/",
    "published": "2026-12-03T16:18:12Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-03T16:28:04Z"
-  },
-  {
-   "id": "52ca239bd6b59eda",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Young fur seals are attracted to fishing gear: A Namibian NGO is racing to save them from deadly entanglements",
-   "summary": "WALVIS BAY, Namibia — The Cape fur seal makes a break for the shore. It flaps and flops across the sand, revealing a gleaming band of debris fastened tightly around its neck. Damian Schrieber is in hot pursuit, sprinting to keep up with the muscular marine mammal. In a feat of…",
-   "link": "https://news.mongabay.com/2026/12/young-fur-seals-are-attracted-to-fishing-gear-a-namibian-ngo-is-racing-to-save-them-from-deadly-entanglements/",
-   "published": "2026-12-03T15:41:05Z",
    "image": null,
    "imageCredit": null,
    "universe": "living",
