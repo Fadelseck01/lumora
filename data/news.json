@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T22:24:23Z",
- "checked": "2026-12-10T22:24:23Z",
+ "updated": "2026-12-11T11:45:11Z",
+ "checked": "2026-12-11T11:45:11Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 5
+   "new": 3
   },
   {
    "id": "nasa-iotd",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 33
+   "new": 32
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 27
+   "new": 28
   },
   {
    "id": "who",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 8
+   "new": 0
   },
   {
    "id": "mongabay",
@@ -72,10 +72,220 @@
    "home": "https://news.mongabay.com",
    "ok": true,
    "found": 32,
-   "new": 16
+   "new": 12
   }
  ],
  "items": [
+  {
+   "id": "81fcc9771ebd85ca",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Heat from cities is spilling into protected forests worldwide",
+   "summary": "Cities are made up of materials that absorb and radiate heat, like concrete and asphalt, which can raise the average air temperature by several degrees relative to the surrounding area. Known as the urban heat island effect, this phenomenon can be deadly for residents…",
+   "link": "https://news.mongabay.com/2026/12/heat-from-cities-is-spilling-into-protected-forests-worldwide/",
+   "published": "2026-12-11T11:15:20Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "9552e0b639d831c2",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "As seas rise, climate funds fail to reach Pacific islanders seeking to relocate",
+   "summary": "Ursula Rakova has been to six U.N. climate summits. She skipped the seventh. As delegates flew to Antalya, Türkiye, in November for the 2026 U.N. climate conference, known as COP31, she stayed home in Bougainville, Papua New Guinea. A seat at the negotiating table would have…",
+   "link": "https://news.mongabay.com/2026/12/hit-by-rising-seas-a-pacific-island-community-is-left-stranded-by-lack-of-climate-funds/",
+   "published": "2026-12-11T07:00:30Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": null,
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "b1c1a289c9eaf7c4",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "International Mountain Day: Celebrating life in the world’s highest places",
+   "summary": "December 11 is International Mountain Day. Created by the Food and Agriculture Organization of the U.N., the day is intended to raise awareness about mountains, their importance to life, and the challenges they face. Mongabay has extensively covered these themes. These are just…",
+   "link": "https://news.mongabay.com/short-article/2026/12/international-mountain-day-celebrating-life-in-the-worlds-highest-places/",
+   "published": "2026-12-11T05:13:52Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "5c1f41bdfcb6e289",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Rare earth mining and conflict undermine red panda conservation in Myanmar",
+   "summary": "The rapid expansion of unregulated rare earth mining in Myanmar’s northern Kachin state is destroying the fragile habitats of endangered red pandas, report contributors Esther J. Jauman Naw and Emily Fishbein for Mongabay. In Myanmar, red pandas (Ailurus fulgens) are only found…",
+   "link": "https://news.mongabay.com/short-article/2026/12/rare-earth-mining-and-conflict-undermine-red-panda-conservation-in-myanmar/",
+   "published": "2026-12-11T05:09:24Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "d234cc7ceea55702",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
+   "summary": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+   "published": "2026-12-11T05:05:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=2000&h=1320&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "6448501698f9a013",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Twin Cyclones, Opposite Spin",
+   "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
+   "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+   "published": "2026-12-11T05:00:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=2048&h=1600&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "earth",
+   "related": "ocean",
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "ceec826ff7d99342",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Feared nearly extinct, rare patas monkeys spotted again in western Serengeti",
+   "summary": "Scientists in Tanzania have confirmed that southern patas monkeys are alive in the western Serengeti, following fears the critically endangered species was close to extinction in the region. No individual monkey had been spotted in the western Serengeti, the species’ last…",
+   "link": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
+   "published": "2026-12-11T04:58:15Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": "dodo",
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "be4df488f8da1c83",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status",
+   "summary": "A wildlife rescue center on Indonesia’s Bangka Island is opening a dedicated rehabilitation facility for a rare venomous primate, following research showing that the species still survives in the wild despite being listed as possibly extinct. The Alobi Wildlife Rescue Center…",
+   "link": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+   "published": "2026-12-11T03:44:57Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": "dodo",
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "5bb60ef2b90006ca",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Indonesia’s burned-out landscapes now face flood risks as wildfires make way for monsoon",
+   "summary": "JAKARTA — After months of devastating fires fueled by El Niño across much of Indonesia, officials are now bracing for flooding disasters as seasonal rains begin to inundate areas parched by prolonged drought. “Statistics for November over the past five years show that rainfall…",
+   "link": "https://news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon/",
+   "published": "2026-12-11T01:00:30Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": null,
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "862475ca1e412c13",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
+   "summary": "More than three decades after the 1991 eruption of Mount Pinatubo displaced Ayta communities in northern Philippines, resettled families say a solar project is cutting them off from the mountains where they rebuilt their lives, according to a grassroots environment and community…",
+   "link": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
+   "published": "2026-12-11T00:46:43Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "457ce07236d46c73",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Latin American communities bet on growing food without harming the soil",
+   "summary": "Thomás de Lara is a young farmer from the state of Rio Grande do Sul in southern Brazil. He inherited 1,100 hectares (about 2,700 acres) of Pampa grasslands that had been in his family for the last 60 years. There, they grazed livestock and grew rice, soybeans, and corn using…",
+   "link": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil/",
+   "published": "2026-12-11T00:05:58Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "d7d5f8dcac24fd3b",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+   "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These…",
+   "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+   "published": "2026-12-10T22:55:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=2048&h=1152&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "6b236e1ca2b5a9c0",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Red List assessment of plants reveals that many are threatened by conservation challenges",
+   "summary": "A new assessment of more than 1,500 plants for the IUCN Red List revealed that many species are threatened with conservation challenges including illegal harvesting and habitat destruction from agricultural expansion and mining. IUCN is the global wildlife conservation…",
+   "link": "https://news.mongabay.com/short-article/2026/12/red-list-assessment-of-plants-reveals-that-many-are-threatened-by-conservation-challenges/",
+   "published": "2026-12-10T22:44:15Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
+  {
+   "id": "7874f74bc18606cf",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Citizen mapping shows failure to enforce gas flaring ban in Ecuador",
+   "summary": "Leonela Moncayo has lived her entire life in the shadow of gas flares, a byproduct of the oil industry. “Imagine a kitchen burner that is 20 times bigger, with much worse heat, affecting you and the surrounding environment … by burning dangerous toxins,” says the 16-year-old…",
+   "link": "https://news.mongabay.com/2026/12/citizen-mapping-shows-failure-to-enforce-gas-flaring-ban-in-ecuador/",
+   "published": "2026-12-10T22:36:33Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-11T11:45:11Z"
+  },
   {
    "id": "6c60783a9d580e1e",
    "source": "smithsonian",
@@ -257,21 +467,6 @@
    "firstSeen": "2026-12-10T22:24:23Z"
   },
   {
-   "id": "36cf27e50182917f",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "DNA from soil and streams reveals how life rebounds in a restored rainforest",
-   "summary": "In El Silencio Nature Reserve in Colombia, rangers occasionally stumble upon a paw print freshly pressed into the damp rainforest floor, a rare sign of an elusive animal like a jaguar. On the luckiest days, they spot a big cat in action as it lopes through the trees. These…",
-   "link": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
-   "published": "2026-12-10T16:57:27Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": "genome",
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
    "id": "6009f4d4aef6f99c",
    "source": "nasa",
    "sourceName": "NASA",
@@ -347,21 +542,6 @@
    "firstSeen": "2026-12-10T22:24:23Z"
   },
   {
-   "id": "8203d9476d2d7f1d",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Malaysia touts palm oil-derived coolant that could help data centers cut water use",
-   "summary": "KUALA LUMPUR — As concerns grow over the vast amounts of water consumed by Malaysia’s expanding data center industry, an unlikely solution could emerge from one of the country’s most important agricultural commodities: palm oil. Researchers at the Malaysian Palm Oil Board…",
-   "link": "https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/",
-   "published": "2026-12-10T15:07:55Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
    "id": "6ec42781c35d515b",
    "source": "nasa",
    "sourceName": "NASA",
@@ -373,21 +553,6 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/november-2026-group-photo.jpg?w=1800",
    "imageCredit": "NASA",
    "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
-   "id": "2fa5289d57e9bba4",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "What ‘transition sovereignty’ means for Africa: Interview with sociologist Oludele Solaja",
-   "summary": "Africa is at the center of the global rush for critical minerals as energy transition is said to require increasing amounts of copper, cobalt, lithium and other mineral resources which are all found on the continent. China, the European Union, the United States and Russia are…",
-   "link": "https://news.mongabay.com/2026/12/what-transition-sovereignty-means-for-africa-interview-with-sociologist-oludele-solaja/",
-   "published": "2026-12-10T14:35:37Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
    "related": null,
    "firstSeen": "2026-12-10T22:24:23Z"
   },
@@ -404,21 +569,6 @@
    "imageCredit": null,
    "universe": "cosmos",
    "related": "life",
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
-   "id": "164a7456184bbfaf",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Costa Rican wildlife corridor provides safe passage for tapirs",
-   "summary": "The first time Sofía Pastor-Parajeles saw a Baird’s tapir, it was crossing a crop field on a tangerine farm — a surprising sight to the young ecologist. This farm and other human landscapes, she later realized, could provide safe passage for these and other threatened mammals…",
-   "link": "https://news.mongabay.com/2026/12/costa-rican-wildlife-corridor-provides-safe-passage-for-tapirs/",
-   "published": "2026-12-10T13:33:34Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
    "firstSeen": "2026-12-10T22:24:23Z"
   },
   {
@@ -557,36 +707,6 @@
    "firstSeen": "2026-12-10T22:24:23Z"
   },
   {
-   "id": "bc35422ec4c416f5",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "How Mongabay gathered data for its global project on voluntary isolated tribes",
-   "summary": "Method: This assessment gathered geospatial data and maps identifying areas with the confirmed presence of peoples living in voluntary isolation provided by national Indigenous organizations and experts in each country where they live (see source list below). ‘Confirmed’ refers…",
-   "link": "https://news.mongabay.com/2026/12/how-mongabay-gathered-data-for-its-global-project-on-voluntary-isolated-tribes/",
-   "published": "2026-12-10T07:00:59Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "peoples",
-   "related": null,
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
-   "id": "3f9aa88c4f413903",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Brazil’s Pataxó Indigenous people face continued violence as encroachment advances on their Bahia land",
-   "summary": "Clear-water beaches, resorts, inns and popular tourist destinations span the southern coast of the Brazilian state of Bahia, stretching between Prado, Cumuruxatiba and Porto Seguro municipalities. Known as the landing site of the first Portuguese caravels in 1500, the Costa do…",
-   "link": "https://news.mongabay.com/2026/12/brazils-pataxo-indigenous-people-face-continued-violence-as-encroachment-advances-on-their-bahia-land/",
-   "published": "2026-12-10T07:00:54Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "peoples",
-   "related": null,
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
    "id": "8a3bc62b4beeb509",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -600,36 +720,6 @@
    "universe": "living",
    "related": null,
    "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
-   "id": "958f8e63b38a3312",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "In Chile’s volcanic highlands, a tiny scorpion emerges as a new species",
-   "summary": "In a high-altitude volcanic region of the Chilean Andes, researchers have identified a new-to-science species of scorpion that’s currently known only from a small area. Like many other scorpions, the newly described species glows under ultraviolet light, which helped researchers…",
-   "link": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
-   "published": "2026-12-10T05:57:52Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
-   "id": "e052d3a5a96b9162",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Ghana could earn millions from verified reductions in deforestation",
-   "summary": "After demonstrating its progress in forest protection, Ghana has become the first African country to qualify for climate finance under an international scheme. The finance will flow through the LEAF Coalition, a partnership of governments and private companies that can now buy…",
-   "link": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
-   "published": "2026-12-10T05:15:52Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-10T05:38:44Z"
   },
   {
    "id": "3e6ada449d3ebcd9",
@@ -722,21 +812,6 @@
    "firstSeen": "2026-12-10T22:24:23Z"
   },
   {
-   "id": "b4c32127d05eb376",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "APP’s expanding pulp mill raises fears of more forest loss and fires in Indonesia",
-   "summary": "As Indonesia’s largest pulp producer prepares to expand its flagship mill in South Sumatra, environmental groups warn that rising demand for wood could put further pressure on natural forests and peatlands already vulnerable to fires. Asia Pulp and Paper (APP) is preparing to…",
-   "link": "https://news.mongabay.com/2026/12/apps-expanding-pulp-mill-raises-fears-of-more-forest-loss-and-fires-in-indonesia/",
-   "published": "2026-12-10T02:26:05Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-10T05:38:44Z"
-  },
-  {
    "id": "cd42c470f970c1bf",
    "source": "sciencedaily-health",
    "sourceName": "ScienceDaily",
@@ -762,21 +837,6 @@
    "published": "2026-12-09T23:16:19Z",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/science-activation-stories/2026/Teslin_Teaching_K_Water_Quality-Tori_Brannan.jpg?w=1024&h=1536&fit=clip",
    "imageCredit": "NASA",
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-10T05:38:44Z"
-  },
-  {
-   "id": "236010fceee4d808",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Burkina Faso withdraws from extractive industries transparency group",
-   "summary": "Burkina Faso, a Western African country, has withdrawn from the Extractive Industries Transparency Initiative (EITI), an international organization that promotes revenue transparency in the management of natural resources. “This decision is part of the ongoing institutional…",
-   "link": "https://news.mongabay.com/short-article/2026/12/burkina-faso-withdraws-from-extractive-industries-transparency-group/",
-   "published": "2026-12-09T23:07:19Z",
-   "image": null,
-   "imageCredit": null,
    "universe": "living",
    "related": null,
    "firstSeen": "2026-12-10T05:38:44Z"
@@ -823,21 +883,6 @@
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg?w=1920&h=1080&fit=clip",
    "imageCredit": "NASA",
    "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-10T05:38:44Z"
-  },
-  {
-   "id": "2e5128ff38f07e5a",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Dugongs could play a surprising role in boosting marine carbon storage",
-   "summary": "Dugongs glide through the warm, shallow waters of the Persian Gulf, steering their rotund bodies with smooth sweeps of their paddle-like flippers. Like their manatee cousins, they are often called sea cows and spend much of their days grazing in the seagrass meadows off the…",
-   "link": "https://news.mongabay.com/2026/12/dugongs-could-play-a-surprising-role-in-boosting-marine-carbon-storage/",
-   "published": "2026-12-09T20:37:08Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
    "related": null,
    "firstSeen": "2026-12-10T05:38:44Z"
   },
@@ -1247,21 +1292,6 @@
    "firstSeen": "2026-12-09T14:41:22Z"
   },
   {
-   "id": "809c20e3f6eadec8",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-   "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the…",
-   "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-   "published": "2026-12-09T02:03:37Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1920&h=1947&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-09T14:41:22Z"
-  },
-  {
    "id": "ed9138291be78a64",
    "source": "esa",
    "sourceName": "ESA",
@@ -1275,36 +1305,6 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-10T05:38:44Z"
-  },
-  {
-   "id": "4d1623d07404eba7",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-   "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special…",
-   "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-   "published": "2026-12-08T22:09:10Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg?w=2048",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-09T02:04:09Z"
-  },
-  {
-   "id": "370416f07cf0caf7",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "December 2026 Satellite Puzzler",
-   "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
-   "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-   "published": "2026-12-08T22:08:54Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=1439&h=1500&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-09T02:04:09Z"
   },
   {
    "id": "3c09738fd33c5d87",
