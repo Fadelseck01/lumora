@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T21:58:08Z",
- "checked": "2026-12-12T21:58:08Z",
+ "updated": "2026-12-13T09:33:43Z",
+ "checked": "2026-12-13T09:33:43Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 1
   },
   {
    "id": "nasa-iotd",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 33
+   "new": 34
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 26
+   "new": 23
   },
   {
    "id": "who",
@@ -76,6 +76,81 @@
   }
  ],
  "items": [
+  {
+   "id": "8221e6c908164f2f",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+   "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+   "published": "2026-12-13T08:11:11Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "science",
+   "related": null,
+   "firstSeen": "2026-12-13T09:33:43Z"
+  },
+  {
+   "id": "aca02b2cd98125da",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Creatine may help build muscle and strength even without exercise",
+   "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could help counter age-related muscle loss and support healthier weight loss.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+   "published": "2026-12-13T05:47:39Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": null,
+   "firstSeen": "2026-12-13T09:33:43Z"
+  },
+  {
+   "id": "48895e9bd38bc520",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+   "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+   "published": "2026-12-13T05:05:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-13T09:33:43Z"
+  },
+  {
+   "id": "41b5248342affc14",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+   "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+   "published": "2026-12-13T02:00:44Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "cancer",
+   "firstSeen": "2026-12-13T09:33:43Z"
+  },
+  {
+   "id": "4ab73114023f986a",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+   "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+   "published": "2026-12-13T00:55:40Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "cancer",
+   "firstSeen": "2026-12-13T09:33:43Z"
+  },
   {
    "id": "a11e72a5a7c154e4",
    "source": "sciencedaily-health",
@@ -1322,21 +1397,6 @@
    "firstSeen": "2026-12-10T22:24:23Z"
   },
   {
-   "id": "db697782e58344b7",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Tiny magnets implanted in muscles could make prosthetic hands feel real",
-   "summary": "Scientists have uncovered a surprising way the brain processes movement, revealing that it interprets muscle sensations as coordinated patterns rather than isolated signals. The discovery could help create prosthetic limbs that feel and move more naturally.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm",
-   "published": "2026-12-10T04:01:19Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "brain",
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
    "id": "96f60b594c63b207",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1352,36 +1412,6 @@
    "firstSeen": "2026-12-10T22:24:23Z"
   },
   {
-   "id": "19a460ba8dac4fbf",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Scientists discover a hidden switch that could shut down arthritis pain",
-   "summary": "Scientists have discovered that a protein responsible for sensing harmless warmth also acts as a powerful switch for chronic pain. Blocking this protein with a single injection completely reversed arthritis pain in mice for two days, revealing a promising new avenue for pain relief without suppressing the immune system.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209060255.htm",
-   "published": "2026-12-10T02:39:21Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
-   "id": "cd42c470f970c1bf",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-   "summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented in clinical trials and official safety documents. Fatigue was also surprisingly common, ranking as the second most frequently reported complaint.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-   "published": "2026-12-10T01:15:44Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
    "id": "1deff04533ae5c95",
    "source": "nasa",
    "sourceName": "NASA",
@@ -1393,21 +1423,6 @@
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/science-activation-stories/2026/Teslin_Teaching_K_Water_Quality-Tori_Brannan.jpg?w=1024&h=1536&fit=clip",
    "imageCredit": "NASA",
    "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-10T05:38:44Z"
-  },
-  {
-   "id": "92b5534ef01ce34a",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-   "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build…",
-   "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-   "published": "2026-12-09T21:58:09Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-10T05:38:44Z"
   },
@@ -1679,21 +1694,6 @@
    "imageCredit": null,
    "universe": "future",
    "related": null,
-   "firstSeen": "2026-12-08T16:32:12Z"
-  },
-  {
-   "id": "f7428314b5fd54be",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-   "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a human hair. The achievement pushes the boundaries of quantum physics and could help scientists finally determine whether gravity obeys quantum rules.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-   "published": "2026-12-08T00:42:14Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "science",
-   "related": "quantum",
    "firstSeen": "2026-12-08T16:32:12Z"
   },
   {
