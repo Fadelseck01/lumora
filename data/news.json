@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T09:33:43Z",
- "checked": "2026-12-13T09:33:43Z",
+ "updated": "2026-12-13T20:10:20Z",
+ "checked": "2026-12-13T20:10:20Z",
  "sources": [
   {
    "id": "nasa",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 34
+   "new": 32
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 23
+   "new": 26
   },
   {
    "id": "who",
@@ -77,19 +77,94 @@
  ],
  "items": [
   {
-   "id": "8221e6c908164f2f",
+   "id": "4965e00c215bd77a",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+   "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the…",
+   "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+   "published": "2026-12-13T16:59:26Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg?w=2048",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-13T20:10:20Z"
+  },
+  {
+   "id": "622cb4c269036f0c",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
+   "summary": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional monitoring and dietary guidance that could compromise patients’ long-term health.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
+   "published": "2026-12-13T13:25:51Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": null,
+   "firstSeen": "2026-12-13T20:10:20Z"
+  },
+  {
+   "id": "d9435b160c23d09a",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
    "lang": "en",
-   "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-   "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-   "published": "2026-12-13T08:11:11Z",
+   "title": "Time itself may have a tiny flaw that no clock can escape",
+   "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+   "published": "2026-12-13T13:13:20Z",
    "image": null,
    "imageCredit": null,
    "universe": "science",
+   "related": "quantum",
+   "firstSeen": "2026-12-13T20:10:20Z"
+  },
+  {
+   "id": "32cac11c6c97bb2f",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
+   "summary": "Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher. Scientists say rapidly expanding clean energy technologies could help reverse this trend and bring the world closer to a critical climate turning point.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+   "published": "2026-12-13T13:10:55Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
    "related": null,
-   "firstSeen": "2026-12-13T09:33:43Z"
+   "firstSeen": "2026-12-13T20:10:20Z"
+  },
+  {
+   "id": "1187cc5eb53df192",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+   "summary": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+   "published": "2026-12-13T12:28:40Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": "rome476",
+   "firstSeen": "2026-12-13T20:10:20Z"
+  },
+  {
+   "id": "37ea5d43a88716e9",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Astronomers discover a record-breaking pair of supermassive black holes",
+   "summary": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+   "published": "2026-12-13T12:14:08Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": "blackhole",
+   "firstSeen": "2026-12-13T20:10:20Z"
   },
   {
    "id": "aca02b2cd98125da",
@@ -103,6 +178,21 @@
    "image": null,
    "imageCredit": null,
    "universe": "body",
+   "related": null,
+   "firstSeen": "2026-12-13T09:33:43Z"
+  },
+  {
+   "id": "8221e6c908164f2f",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+   "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+   "published": "2026-12-13T05:47:04Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "science",
    "related": null,
    "firstSeen": "2026-12-13T09:33:43Z"
   },
@@ -1382,21 +1472,6 @@
    "firstSeen": "2026-12-10T22:24:23Z"
   },
   {
-   "id": "40eb74e37fef87ba",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "The next big weight-loss drug is already raising unexpected safety questions",
-   "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern of reported symptoms that differs from findings in clinical trials.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-   "published": "2026-12-10T04:49:17Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
    "id": "96f60b594c63b207",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1410,21 +1485,6 @@
    "universe": "earth",
    "related": "ocean",
    "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
-   "id": "1deff04533ae5c95",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-   "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school…",
-   "link": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-   "published": "2026-12-09T23:16:19Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/science-activation-stories/2026/Teslin_Teaching_K_Water_Quality-Tori_Brannan.jpg?w=1024&h=1536&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-10T05:38:44Z"
   },
   {
    "id": "b0d3c36b847ab4a1",
@@ -1622,51 +1682,6 @@
    "firstSeen": "2026-12-10T05:38:44Z"
   },
   {
-   "id": "a828fe881e216c46",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Saturn’s icy moon may be making alien life easier to find",
-   "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-   "published": "2026-12-08T13:42:23Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": "saturn",
-   "firstSeen": "2026-12-08T16:32:12Z"
-  },
-  {
-   "id": "ff99adc36b4a7071",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
-   "summary": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds across the solar system.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
-   "published": "2026-12-08T12:49:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": "ingenuity",
-   "firstSeen": "2026-12-08T16:32:12Z"
-  },
-  {
-   "id": "9e187bba8b9b3842",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
-   "summary": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could help reveal how precious elements are created and distributed throughout our galaxy.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
-   "published": "2026-12-08T12:19:50Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-08T16:32:12Z"
-  },
-  {
    "id": "e7cbc4cc74593122",
    "source": "esa",
    "sourceName": "ESA",
@@ -1679,21 +1694,6 @@
    "imageCredit": null,
    "universe": "cosmos",
    "related": "rome476",
-   "firstSeen": "2026-12-08T16:32:12Z"
-  },
-  {
-   "id": "f20750b616429a72",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-   "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-   "published": "2026-12-08T03:20:21Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "future",
-   "related": null,
    "firstSeen": "2026-12-08T16:32:12Z"
   },
   {
