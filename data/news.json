@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T17:30:46Z",
- "checked": "2026-12-16T17:30:46Z",
+ "updated": "2026-12-16T23:31:27Z",
+ "checked": "2026-12-16T23:31:27Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 4
+   "new": 2
   },
   {
    "id": "nasa-iotd",
@@ -16,7 +16,7 @@
    "home": "https://www.nasa.gov/image-of-the-day/",
    "ok": true,
    "found": 60,
-   "new": 50
+   "new": 49
   },
   {
    "id": "esa",
@@ -24,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 5
+   "new": 6
   },
   {
    "id": "esa-fr",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 32
+   "new": 33
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 27
+   "new": 26
   },
   {
    "id": "who",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 2
+   "new": 5
   },
   {
    "id": "mongabay",
@@ -76,6 +76,156 @@
   }
  ],
  "items": [
+  {
+   "id": "11ab1c64a3e90348",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Peru rebrands its Amazon Waterway project, but keeps controversial dredging",
+   "summary": "“The Peruvian state has an obligation to protect our nature, our water resources, our territories, our forests. However, it is running harmful projects,” said Javier Macedo, an apu, Indigenous leader, and president of the Federation of Native Communities of the Lower Ucayali…",
+   "link": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging/",
+   "published": "2026-12-16T22:22:26Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-16T23:31:27Z"
+  },
+  {
+   "id": "5261a6c74675aee6",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "These Five British Museums Saved 90 Rare Jurassic Fossils From Being Sold Overseas, Including Specimens Possibly Discovered by Pioneering Paleontologist Mary Anning",
+   "summary": "The trove was acquired by the Lyme Regis Museum and four partner institutions. It includes a partial skeleton of an ichthyosaur with a pterosaur inside its stomach, the skull of a juvenile plesiosaur and other rare finds from 200 million years ago",
+   "link": "https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/",
+   "published": "2026-12-16T22:01:01Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-16T23:31:27Z"
+  },
+  {
+   "id": "3eea6106caa96bb3",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+   "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images…",
+   "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+   "published": "2026-12-16T21:08:26Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&h=1246&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": "rome476",
+   "firstSeen": "2026-12-16T23:31:27Z"
+  },
+  {
+   "id": "122fe6b2ae4f3e03",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "A Startup Founder Used A.I. to Identify 500 Scientific Papers That May Have Relied on Made-Up Data—Including One by a Nobel Laureate",
+   "summary": "As the scientific community argues over the ethics of this whistleblowing approach, a researcher who shared the 2024 Nobel Prize in Chemistry is now scrambling to understand how randomly generated measurements ended up in his recent paper",
+   "link": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
+   "published": "2026-12-16T20:39:12Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "science",
+   "related": null,
+   "firstSeen": "2026-12-16T23:31:27Z"
+  },
+  {
+   "id": "d624ef0d96e7263f",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "For Centuries, a 'Ghost Inscription' at the Roman Colosseum Has Puzzled Historians. New Research Is Shedding Light on Its Lost Message",
+   "summary": "Using laser technology, researchers hypothesize that the message honored Domitian, an emperor whose reign of terror culminated in his assassination in 96 C.E. and erasure from public monuments",
+   "link": "https://www.smithsonianmag.com/smart-news/for-centuries-a-lost-ghost-inscription-at-the-roman-colosseum-has-puzzled-historians-new-research-is-shedding-light-on-its-lost-message-180990062/",
+   "published": "2026-12-16T20:05:59Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": "rome476",
+   "firstSeen": "2026-12-16T23:31:27Z"
+  },
+  {
+   "id": "fe037f2faded489e",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "In the words of Chief Raoni, defender of the Amazon, who has died",
+   "summary": "Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu River Basin in the 1950s, the Kayapó Indigenous leader had been a continuous advocate of…",
+   "link": "https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/",
+   "published": "2026-12-16T19:25:11Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-16T23:31:27Z"
+  },
+  {
+   "id": "4fd6789a4154a395",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "Watch a Black Seadevil Slurp Prey Into its Toothy Mouth in the First Known Footage of a Deep-Sea Anglerfish Feeding",
+   "summary": "The video of a female humpback anglerfish, also called a black seadevil, demonstrates that the predators use a technique known as \"gape-and-suck,\" in which they open their mouths wide to create negative pressure that pulls prey in",
+   "link": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
+   "published": "2026-12-16T19:15:00Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-16T23:31:27Z"
+  },
+  {
+   "id": "70e35e50741979ff",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+   "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in…",
+   "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+   "published": "2026-12-16T18:53:01Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&h=150&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-16T23:31:27Z"
+  },
+  {
+   "id": "ffbff3e708c397ed",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "Here's How This 'Immortal' Jellyfish Can Revert to a Younger Form, Theoretically Allowing It to Live Forever",
+   "summary": "Turritopsis dohrnii is smaller than your pinky fingernail, but it might hold the secrets to longevity. New research suggests the unusual creature can start its life over thanks to a few genetic quirks",
+   "link": "https://www.smithsonianmag.com/smart-news/heres-how-this-immortal-jellyfish-can-revert-to-a-younger-form-theoretically-allowing-it-to-live-forever-180990059/",
+   "published": "2026-12-16T18:05:47Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-16T23:31:27Z"
+  },
+  {
+   "id": "2e8278e44ee0be78",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Europe’s wildlife crosses borders. Conservation efforts need to do the same",
+   "summary": "CAMPOROSSO, Italy — Red deer roared through the night in Val Bartolo, an Alpine valley high above the village of Camporosso in northeastern Italy’s Val Canale. At least five or six stags called across the valley toward females in the meadow: It was the autumn rut. Their guttural…",
+   "link": "https://news.mongabay.com/2026/12/europes-wildlife-crosses-borders-conservation-efforts-need-to-do-the-same/",
+   "published": "2026-12-16T17:38:22Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-16T23:31:27Z"
+  },
   {
    "id": "e634c9c27e288cc8",
    "source": "mongabay",
@@ -707,36 +857,6 @@
    "firstSeen": "2026-12-16T06:27:06Z"
   },
   {
-   "id": "d804352602a786cb",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "New jaguar refuge in Brazil’s Pantanal closes major gap in habitat corridor",
-   "summary": "Brazil’s Mato Grosso state has created two new refuges for jaguars in the Pantanal wetlands. They fill the last gap in a 3.5-million-hectare (8.6-million-acre) protected corridor that crosses the border into Bolivia. The protected areas, decreed by Mato Grosso state Gov.…",
-   "link": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor/",
-   "published": "2026-12-15T18:21:37Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
-   "id": "45c3fc35bd4cfa90",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Indigenous leader Chief Raoni’s body transported to Amazon village for traditional burial",
-   "summary": "SAO PAULO (AP) — The body of Indigenous leader Raoni Metuktire was being transported Tuesday to his family’s Amazonian village for traditional funeral rites and burial, a day after he died at an estimated age of 94. Hundreds of supporters, community members and local officials…",
-   "link": "https://news.mongabay.com/short-article/2026/12/indigenous-leader-chief-raonis-body-transported-to-amazon-village-for-traditional-burial/",
-   "published": "2026-12-15T17:50:31Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "peoples",
-   "related": null,
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
    "id": "0311aa574c9713ff",
    "source": "nasa-iotd",
    "sourceName": "NASA · Image du jour",
@@ -794,21 +914,6 @@
    "imageCredit": null,
    "universe": "cosmos",
    "related": "ingenuity",
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
-   "id": "17bbe91c9a43e99e",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Jane Goodall’s legacy lives on in new grants through her foundation",
-   "summary": "Jane Goodall, one of the most famous and lauded conservationists of all time, died on Oct. 1, 2025, but her life’s work continues on. The Jane Goodall Legacy Foundation (JGLF), based in Geneva, has recently awarded grants to 10 projects around the world, totaling more than $1.5…",
-   "link": "https://news.mongabay.com/2026/12/jane-goodalls-legacy-lives-on-in-new-grants-through-her-foundation/",
-   "published": "2026-12-15T15:43:06Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
    "firstSeen": "2026-12-16T06:27:06Z"
   },
   {
@@ -1217,51 +1322,6 @@
    "firstSeen": "2026-12-15T12:58:50Z"
   },
   {
-   "id": "3fc5b2ba91c0f1f5",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "These Deep-Sea Snails Decorate Their Shells—and They're Very Picky About Their Accessories, Study Suggests",
-   "summary": "Carrier snails go to great lengths to choose which objects they embed in their shells, a process that can take up to ten hours. Different species also seem to sport different styles",
-   "link": "https://www.smithsonianmag.com/smart-news/these-deep-sea-snails-decorate-their-shells-and-theyre-very-picky-about-their-accessories-study-suggests-180990016/",
-   "published": "2026-12-14T16:13:29Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-15T12:58:50Z"
-  },
-  {
-   "id": "5bbb217389943d75",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Archaeologists Kept Finding Mysterious, Doughy Blobs in the Amazon. What They Thought Was Fungus Turned Out to Be Centuries-Old Loaves of Bread",
-   "summary": "New research confirms that Indigenous residents of the Amazon have a long and independent tradition of making bread out of ingredients like maize, palm fruit, peppers and cassava",
-   "link": "https://www.smithsonianmag.com/smart-news/archaeologists-kept-finding-mysterious-doughy-blobs-in-the-amazon-what-they-thought-was-fungus-turned-out-to-be-centuries-old-loaves-of-bread-180990042/",
-   "published": "2026-12-14T15:02:14Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": null,
-   "firstSeen": "2026-12-14T16:18:43Z"
-  },
-  {
-   "id": "3b65d84ca597e53d",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Shirley Jackson Wrote Some of the Most Disturbing, Beloved Tales of the 20th Century. The Only Recording of Her Voice That Still Exists Is a Reading of Two Chilling Short Stories",
-   "summary": "In 1960, the author taped her readings of “The Lottery,” her most famous piece of short fiction, and “The Daemon Lover.” The rare audio currently resides in the collection of Smithsonian Folkways Recordings",
-   "link": "https://www.smithsonianmag.com/smithsonian-institution/shirley-jackson-wrote-some-of-the-most-disturbing-beloved-tales-of-the-20th-century-the-only-recording-of-her-voice-that-still-exists-is-a-reading-of-two-chilling-short-stories-180990041/",
-   "published": "2026-12-14T14:45:01Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": null,
-   "firstSeen": "2026-12-14T16:18:43Z"
-  },
-  {
    "id": "9cc9f502a4d09ad4",
    "source": "nasa",
    "sourceName": "NASA",
@@ -1502,21 +1562,6 @@
    "firstSeen": "2026-12-14T16:18:43Z"
   },
   {
-   "id": "4965e00c215bd77a",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-   "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the…",
-   "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-   "published": "2026-12-13T16:59:26Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg?w=2048",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-13T20:10:20Z"
-  },
-  {
    "id": "622cb4c269036f0c",
    "source": "sciencedaily-health",
    "sourceName": "ScienceDaily",
@@ -1620,51 +1665,6 @@
    "universe": "science",
    "related": null,
    "firstSeen": "2026-12-13T09:33:43Z"
-  },
-  {
-   "id": "48895e9bd38bc520",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-   "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-   "published": "2026-12-13T05:05:00Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-13T09:33:43Z"
-  },
-  {
-   "id": "d0821b7ab41890d4",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan",
-   "summary": "The government put the system in place to protect both the pinniped and the public",
-   "link": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
-   "published": "2026-12-11T22:30:01Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": null,
-   "firstSeen": "2026-12-12T05:44:58Z"
-  },
-  {
-   "id": "57b7284fca0245e0",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Punch, the Lonely Monkey Who Clung to His Stuffed Animal Toy After Being Abandoned by His Mother, Has Died in Japan",
-   "summary": "Veterinarians are still determining the cause of death. But an examination of the 16-month-old Japanese macaque's feces earlier this week revealed he was suffering from balantidiasis, an intestinal parasitic infection",
-   "link": "https://www.smithsonianmag.com/smart-news/punch-the-lonely-monkey-who-clung-to-his-stuffed-animal-toy-after-being-abandoned-by-his-mother-has-died-in-japan-180990026/",
-   "published": "2026-12-11T21:53:29Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-12T05:44:58Z"
   },
   {
    "id": "6ea087800f4621e4",
