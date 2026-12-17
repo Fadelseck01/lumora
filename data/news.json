@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T23:31:27Z",
- "checked": "2026-12-16T23:31:27Z",
+ "updated": "2026-12-17T03:28:30Z",
+ "checked": "2026-12-17T03:28:30Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 2
+   "new": 1
   },
   {
    "id": "nasa-iotd",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 5
+   "new": 0
   },
   {
    "id": "mongabay",
@@ -76,6 +76,66 @@
   }
  ],
  "items": [
+  {
+   "id": "370d574720113409",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "The year in rainforests 2026",
+   "summary": "Figures released in 2026 offered some grounds for optimism about the state of the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s…",
+   "link": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/",
+   "published": "2026-12-17T03:07:19Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-17T03:28:30Z"
+  },
+  {
+   "id": "d678a82048704890",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "US government postpones deep-sea mining sale planned for the Northern Mariana Islands",
+   "summary": "A planned U.S. government lease sale to auction off rights to seabed resources in the waters surrounding the Commonwealth of the Northern Mariana Islands (CNMI) will not go ahead today, an official told Mongabay. In August, the newly established Marine Minerals Administration…",
+   "link": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/",
+   "published": "2026-12-16T23:40:41Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-17T03:28:30Z"
+  },
+  {
+   "id": "b277bcbfbaec5c70",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "How a one-man motorcycle ambulance helps save Karachi wildlife & strays: Interview with Syed Faisal",
+   "summary": "On a busy street in Karachi, the capital of Pakistan’s Sindh province, a stray cat darted into traffic and was struck by a passing vehicle. As cars sped past, the animal lay on the road, writhing in pain and gasping for breath. In the coastal megacity of more than 20 million…",
+   "link": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/",
+   "published": "2026-12-16T23:30:15Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-17T03:28:30Z"
+  },
+  {
+   "id": "a0926a337270f049",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+   "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of…",
+   "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+   "published": "2026-12-16T23:03:19Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&h=2048&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": "ingenuity",
+   "firstSeen": "2026-12-17T03:28:30Z"
+  },
   {
    "id": "11ab1c64a3e90348",
    "source": "mongabay",
@@ -782,36 +842,6 @@
    "firstSeen": "2026-12-16T06:27:06Z"
   },
   {
-   "id": "088d191b275a21bc",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Marmosets take turns when communicating, just like humans",
-   "summary": "Phee. Twitter. Trill. Chatter spills from the split of a forked algaroba tree in eastern Brazil in the mild dawn light as marmosets stir from their huddle. As the day begins, the monkeys call back and forth in patterns that might sound eerily familiar. Marmosets (Callithrix…",
-   "link": "https://news.mongabay.com/2026/12/marmosets-take-turns-when-communicating-just-like-humans/",
-   "published": "2026-12-15T20:18:43Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
-   "id": "666b810d59a9bd4f",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "New York governor rejects proposed ban on tropical rainforest wood for public projects",
-   "summary": "This story was produced in partnership with the Pulitzer Center’s Rainforest Investigations Network. As governments around the world face rising pressure to clean up their supply chains, Gov. Kathy Hochul in the U.S. state of New York rejected a bill on Monday night that would…",
-   "link": "https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/",
-   "published": "2026-12-15T19:48:02Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
    "id": "a6b2eff112083651",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -824,21 +854,6 @@
    "imageCredit": null,
    "universe": "arts",
    "related": "printing",
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
-   "id": "b96b21e2e0e9762f",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Could Antarctica one day sue polluters? Activists are laying the legal groundwork",
-   "summary": "Carola Rackete is an ecological and human rights activist, biologist, nautical officer, and former member of the European Parliament. She’s also a co-founder of the Antarctic Rights Initiative, which recently hosted the Antarctic Rights Festival in Cape Town, where members of…",
-   "link": "https://news.mongabay.com/podcast/2026/12/could-antarctica-one-day-sue-polluters-activists-are-laying-the-legal-groundwork/",
-   "published": "2026-12-15T19:00:41Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "peoples",
-   "related": null,
    "firstSeen": "2026-12-16T06:27:06Z"
   },
   {
@@ -1481,21 +1496,6 @@
    "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
    "published": "2026-12-14T05:05:00Z",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-14T16:18:43Z"
-  },
-  {
-   "id": "15b37a160d4dbd5e",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Record Heat in California’s Coastal Waters",
-   "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-   "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-   "published": "2026-12-14T05:01:00Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209.jpg?w=1439&h=1730&fit=clip",
    "imageCredit": "NASA",
    "universe": "cosmos",
    "related": null,
