@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T03:28:30Z",
- "checked": "2026-12-17T03:28:30Z",
+ "updated": "2026-12-17T10:26:20Z",
+ "checked": "2026-12-17T10:26:20Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 2
   },
   {
    "id": "nasa-iotd",
@@ -77,12 +77,72 @@
  ],
  "items": [
   {
+   "id": "f3e703b8e0b3f616",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
+   "summary": "Deaths and disappearance of adult female elephants in Sri Lanka’s Udawalawe National Park has triggered a major breakdown in elephant social networks there, according to a 12-year study, reports contributor Malaka Rodrigo for Mongabay. Researchers monitored 443 female Asian…",
+   "link": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/",
+   "published": "2026-12-17T05:24:27Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-17T10:26:20Z"
+  },
+  {
+   "id": "a424d72a9e6871ff",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+   "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+   "published": "2026-12-17T05:05:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&h=2048&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-17T10:26:20Z"
+  },
+  {
+   "id": "f6bcb487265c4abc",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Terra’s Parting Shot",
+   "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+   "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+   "published": "2026-12-17T05:00:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg",
+   "imageCredit": "NASA",
+   "universe": "earth",
+   "related": "ocean",
+   "firstSeen": "2026-12-17T10:26:20Z"
+  },
+  {
+   "id": "f68a9f8a524b80a7",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "In logged forests, leaving nature alone may be better for the birds, Borneo study shows",
+   "summary": "There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of techniques have been…",
+   "link": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
+   "published": "2026-12-17T03:30:52Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-17T10:26:20Z"
+  },
+  {
    "id": "370d574720113409",
    "source": "mongabay",
    "sourceName": "Mongabay",
    "lang": "en",
    "title": "The year in rainforests 2026",
-   "summary": "Figures released in 2026 offered some grounds for optimism about the state of the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s…",
+   "summary": "By one measure, 2026 brought some welcome news about the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s 2018–20 baseline period.…",
    "link": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/",
    "published": "2026-12-17T03:07:19Z",
    "image": null,
@@ -782,36 +842,6 @@
    "firstSeen": "2026-12-16T06:27:06Z"
   },
   {
-   "id": "381d91ae3df2cbe8",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "How three African countries tackle plastic waste: Focus on Nigeria, DRC and Sierra Leone",
-   "summary": "By 2050, there could be more plastic waste in the sea than fish. This is according to a 2016 report released by the World Economic Forum and the Ellen MacArthur Foundation. At that time, the ocean’s plastic waste was estimated to be around 19-23 million metric tons. Today, by…",
-   "link": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
-   "published": "2026-12-15T23:44:33Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": "ocean",
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
-   "id": "1e63fb3a4f0e1938",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "How illegal cattle from Colombia’s national parks reach international markets",
-   "summary": "Armed groups are laundering cattle raised illegally in the Colombian Amazon, including inside the Chiribiquete, Nukak and La Macarena protected areas, into legal supply chains, reveals a new investigation by Earth League International (ELI). Ranchers, auction houses, exporters…",
-   "link": "https://news.mongabay.com/2026/12/how-illegal-cattle-from-colombias-national-parks-reach-international-markets/",
-   "published": "2026-12-15T21:23:58Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
    "id": "a4b0d2b3237ebbb6",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -1337,21 +1367,6 @@
    "firstSeen": "2026-12-15T12:58:50Z"
   },
   {
-   "id": "9cc9f502a4d09ad4",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Data to Discovery Challenge",
-   "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-   "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-   "published": "2026-12-14T14:44:48Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg?w=2048",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "ingenuity",
-   "firstSeen": "2026-12-14T16:18:43Z"
-  },
-  {
    "id": "cf76073402c0ea9b",
    "source": "esa",
    "sourceName": "ESA",
@@ -1483,21 +1498,6 @@
    "image": null,
    "imageCredit": null,
    "universe": "body",
-   "related": null,
-   "firstSeen": "2026-12-14T16:18:43Z"
-  },
-  {
-   "id": "dbca27633f25e155",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-   "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
-   "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-   "published": "2026-12-14T05:05:00Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-14T16:18:43Z"
   },
