@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T16:52:49Z",
- "checked": "2026-12-17T16:52:49Z",
+ "updated": "2026-12-17T21:06:27Z",
+ "checked": "2026-12-17T21:06:27Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 2
   },
   {
    "id": "nasa-iotd",
@@ -16,7 +16,7 @@
    "home": "https://www.nasa.gov/image-of-the-day/",
    "ok": true,
    "found": 60,
-   "new": 49
+   "new": 50
   },
   {
    "id": "esa",
@@ -24,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 6
+   "new": 5
   },
   {
    "id": "esa-fr",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 33
+   "new": 35
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 30
+   "new": 28
   },
   {
    "id": "who",
@@ -76,6 +76,231 @@
   }
  ],
  "items": [
+  {
+   "id": "3eb4c881dcdb629e",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Australian researchers use environmental DNA to detect the massive yet hard-to-find cassowary",
+   "summary": "The southern cassowary looks like a living dinosaur. Standing at over five-and-a-half feet tall, this massive flightless bird has a flamboyant blue head splashed with orange, topped by a bony crest and framed by two dangling red wattles. Yet despite their size and conspicuous…",
+   "link": "https://news.mongabay.com/2026/12/australian-researchers-use-environmental-dna-to-detect-the-massive-yet-hard-to-find-cassowary/",
+   "published": "2026-12-17T20:45:01Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": "genome",
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "6bf0f6571403dc61",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "Two Supermassive Black Holes From the Early Cosmos Are Just 570 Light-Years Apart, Making Them the Closest Known Duo of Their Time",
+   "summary": "Described as a \"gift from the universe,\" the black hole pair—which existed merely two billion years after the Big Bang—can help researchers better understand how these mysterious objects grow",
+   "link": "https://www.smithsonianmag.com/smart-news/two-supermassive-black-holes-from-the-early-cosmos-are-just-570-light-years-apart-making-them-the-closest-known-duo-of-their-time-180990073/",
+   "published": "2026-12-17T19:51:32Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": "blackhole",
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "b4fd02d77100fa8f",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "At the American Revolution's 'Darkest Hour,' George Washington Wrote a Letter Revealing His Fears That the Army Was About to Unravel",
+   "summary": "The general scribbled the note in mid-December 1776, just weeks before he crossed the Delaware River and turned the tide of the war. The rarely seen document is now on display in Philadelphia",
+   "link": "https://www.smithsonianmag.com/smart-news/at-the-american-revolutions-darkest-hour-george-washington-wrote-a-letter-revealing-his-fears-that-the-army-was-about-to-unravel-180990069/",
+   "published": "2026-12-17T19:38:41Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "a998f36bd45dbed5",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Enough habitat remains for Southeast Asia’s leopards to make a comeback — if the snaring stops",
+   "summary": "Leopards have all but vanished from the forests of eastern Cambodia and southern Laos, killed off by hunters’ snares that also stripped the land of the large hoofed animals the cats depend on for food. Yet those forests still form the largest connected stretch of leopard habitat…",
+   "link": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
+   "published": "2026-12-17T19:35:43Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "227c3747d0a5ed1e",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Nearly half of the world’s critical minerals agreements are secret",
+   "summary": "Competition over critical minerals is becoming a “central feature of international relations” where many agreements between countries aren’t public, and lack concrete environmental safeguards, says a new analysis by the U.K.-based International Institute for Environment and…",
+   "link": "https://news.mongabay.com/short-article/2026/12/nearly-half-of-the-worlds-critical-minerals-agreements-are-secret/",
+   "published": "2026-12-17T19:14:48Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "7c78eda7862db4e8",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
+   "summary": "When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of tree loss. But after industry lobbying, the rules no longer include a key part of the business: retreaded tires used on buses…",
+   "link": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
+   "published": "2026-12-17T19:04:43Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "92493514fff77691",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
+   "summary": "Toxic chemicals in sewage sludge that farmers use as fertilizer have gotten into food. The extent of the problem is unclear, partly because federal regulators haven’t comprehensively measured the contamination or its health consequences. The pollutants are known as PFAS, or…",
+   "link": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/",
+   "published": "2026-12-17T18:31:10Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "70a9acb5774be486",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "The Euro Is Getting a Makeover. Soaring Birds and Winding Waterways Will Grace Europe's Redesigned Banknotes After a Years-Long Contest",
+   "summary": "The new designs, which also highlight the buildings of six key European institutions on the reverse, were overwhelming favorites in public votes. They will enter circulation in the early 2030s",
+   "link": "https://www.smithsonianmag.com/smart-news/the-euro-is-getting-a-makeover-soaring-birds-and-winding-waterways-will-grace-europes-redesigned-banknotes-after-a-years-long-contest-180990071/",
+   "published": "2026-12-17T18:13:38Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "b159a37977508c6b",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed",
+   "summary": "MUTENDA/CHAMBISHI, Zambia — Almost two years after the disastrous collapse of Chinese state-owned company Sino-Metals Leach’s tailings dams, the company and the Zambian government have begun relocating affected community members in a controversial resettlement scheme.…",
+   "link": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/",
+   "published": "2026-12-17T17:49:48Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "c0a5c65a77320123",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Advanced geographic knowledge can help us move toward sustainability, together (commentary)",
+   "summary": "We are living through an extraordinary paradox. Our knowledge and technological capabilities have never been greater, yet our ability to apply them collectively to the most serious challenges facing the planet remains inadequate. We possess enormous amounts of information, but…",
+   "link": "https://news.mongabay.com/2026/12/advanced-geographic-knowledge-can-help-us-move-toward-sustainability-together-commentary/",
+   "published": "2026-12-17T17:40:03Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "8b1f5192fddaff20",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "The FDA Approved a Controversial Blood Test Said to Detect More Than 50 Types of Cancer. Is It Actually Beneficial?",
+   "summary": "While proponents of the analysis say it can improve diagnosis of cancers that aren't regularly screened for, others worry that negative results could give patients a false sense of security, and positive results could lead to unnecessary additional testing and stress",
+   "link": "https://www.smithsonianmag.com/smart-news/the-fda-approved-a-controversial-blood-test-said-to-detect-more-than-50-types-of-cancer-is-it-actually-beneficial-180990065/",
+   "published": "2026-12-17T17:27:45Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "cancer",
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "25ef17f4cee9674d",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "A young activist from Nigeria brings the hidden toll of oil pollution to light",
+   "summary": "For Jethro Christopher, the fight against oil pollution begins with making the damage visible. Through Tech4Rural, the organization he founded, he is equipping young people and communities in the Niger Delta region in southern Nigeria with digital tools to document environmental…",
+   "link": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/",
+   "published": "2026-12-17T17:22:03Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "80795a4d961b2e4e",
+   "source": "nasa-iotd",
+   "sourceName": "NASA · Image du jour",
+   "lang": "en",
+   "title": "Northern Coalsack Nebula",
+   "summary": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope.",
+   "link": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+   "published": "2026-12-17T17:15:00Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "c2ad49231e8fe31a",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Northern Coalsack Nebula",
+   "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable…",
+   "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+   "published": "2026-12-17T17:13:58Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=2048",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
+  {
+   "id": "6647ef55655b9c53",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+   "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an…",
+   "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "published": "2026-12-17T16:52:46Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
+   "imageCredit": "NASA",
+   "universe": "arts",
+   "related": null,
+   "firstSeen": "2026-12-17T21:06:27Z"
+  },
   {
    "id": "0b1d703ecd909c58",
    "source": "smithsonian",
@@ -677,21 +902,6 @@
    "firstSeen": "2026-12-16T17:30:46Z"
   },
   {
-   "id": "fd672c6287eb0908",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Insects don’t have to be useful to be worth saving",
-   "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. In 2002, Belgian artist Jan Fabre found a use for some 1.4 million beetle wing cases. He used them to decorate the ceiling and chandelier of the…",
-   "link": "https://news.mongabay.com/short-article/2026/12/insects-dont-have-to-be-useful-to-be-worth-saving/",
-   "published": "2026-12-16T14:32:20Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T17:30:46Z"
-  },
-  {
    "id": "e027ca0fa94d7a1c",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -872,66 +1082,6 @@
    "firstSeen": "2026-12-16T17:30:46Z"
   },
   {
-   "id": "de8a0fe7b45a0148",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Scars on Caribbean manta rays reveal the limits of marine protection",
-   "summary": "One in 10 Caribbean manta rays identified in a 12-year study had telltale marks of injuries from fishing gear and vessel strikes, researchers have found. The researchers had originally planned to estimate the population of Atlantic manta rays (Mobula yarae) in the northwestern…",
-   "link": "https://news.mongabay.com/short-article/2026/12/scars-on-caribbean-manta-rays-reveal-the-limits-of-marine-protection/",
-   "published": "2026-12-16T10:31:53Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T17:30:46Z"
-  },
-  {
-   "id": "9cce51fedbffacf9",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Bangladesh plans new LNG terminals in world’s largest mangrove forest to address gas crisis",
-   "summary": "Bangladesh plans to install three more floating storage and regasification units (FSRUs), also known as liquefied natural gas terminals, on its coast, located at Payra, Mongla and Akram Point, by 2029. Two existing units at Maheshkhali, on the country’s eastern coast, currently…",
-   "link": "https://news.mongabay.com/2026/12/bangladesh-plans-new-power-plants-in-worlds-largest-mangrove-forest-to-address-gas-crisis/",
-   "published": "2026-12-16T09:33:27Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T17:30:46Z"
-  },
-  {
-   "id": "b3c6a178e4fc05a5",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "How to teach a macaw to fly free",
-   "summary": "Traditional parrot reintroductions often fail because captive birds lack survival skills. In Brazil, researchers are testing a new approach: free-flight training at an early age to build navigation and foraging skills and predator awareness. The first cohort showed 100% survival…",
-   "link": "https://news.mongabay.com/short-article/2026/12/how-to-teach-a-macaw-to-fly-free/",
-   "published": "2026-12-16T09:25:26Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T17:30:46Z"
-  },
-  {
-   "id": "e825adc7b4fc0f06",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
-   "summary": "AMEYA, Ethiopia — In 2022, Elifnesh Alemu and her husband were drinking coffee at home in Seri, a small village near Chebra town in southwestern Ethiopia, when shouts outside broke the quiet of the night. Elephants had entered the village. Fearing for their crops, the couple…",
-   "link": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
-   "published": "2026-12-16T07:00:52Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T17:30:46Z"
-  },
-  {
    "id": "1280a99062ae4b6d",
    "source": "nasa",
    "sourceName": "NASA",
@@ -977,21 +1127,6 @@
    "firstSeen": "2026-12-16T06:27:06Z"
   },
   {
-   "id": "18508f4aa822c30f",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Hong Kong turns traditional shrimp ponds into smart wetlands to curb flooding",
-   "summary": "HONG KONG — In September 2025, Super Typhoon Ragasa, one of the strongest storms that ever hit the city, brought the Asian financial hub to a halt for more than 42 hours, toppled more than 1,200 trees, and caused landslides and flooding in urban and rural areas. Luckily, Mai Po…",
-   "link": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
-   "published": "2026-12-16T03:50:49Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": null,
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
    "id": "aca6f42cda024e6d",
    "source": "sciencedaily-health",
    "sourceName": "ScienceDaily",
@@ -1005,36 +1140,6 @@
    "universe": "body",
    "related": "brain",
    "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
-   "id": "30331d8b52eec721",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
-   "summary": "NADI, Fiji — Amplified by long-term ocean warming, the impacts of the strongest El Niño since modern records began in 1950 are being felt across the Pacific Islands, where drought is drying up rivers, wildfires are burning through upland forests, and wildlife and agriculture are…",
-   "link": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
-   "published": "2026-12-16T01:46:14Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": "ocean",
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
-   "id": "27b5baa5982a4f9f",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Where Vietnam lost its last rhino, tourism offers a new path to conservation",
-   "summary": "When villagers found her, she had long been dead. Her flesh had rotted away, leaving only scattered bones and a mutilated skull. Her horn — the reason for her slaughter — had been hacked off, likely ground into powder and sold as a bogus remedy for everything from cancer to…",
-   "link": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/",
-   "published": "2026-12-16T01:30:50Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": "cancer",
-   "firstSeen": "2026-12-16T17:30:46Z"
   },
   {
    "id": "54cc80fcf1b60774",
@@ -1247,36 +1352,6 @@
    "firstSeen": "2026-12-16T06:27:06Z"
   },
   {
-   "id": "b984af796de336ce",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Archaeologists Are Unearthing a Massive 1,000-Year-Old Cathedral in Sudan That May Have Been a Medieval Seat of Christian Power Along the Nile",
-   "summary": "After a nearly three-year hiatus imposed by Sudan's civil war, researchers have resumed their excavations of the Great Church of Jesus. Their most recent dig uncovered a large staircase that allowed them to access the cathedral's original floor level for the first time",
-   "link": "https://www.smithsonianmag.com/smart-news/archaeologists-are-unearthing-a-massive-1000-year-old-cathedral-in-sudan-a-medieval-seat-of-christian-power-along-the-nile-180990052/",
-   "published": "2026-12-15T13:15:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": "sagrada",
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
-   "id": "3361ae81abef241a",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "As A.I. Races Through Famous Unsolved Math Problems, Young Researchers Worry They'll Be Sacrificed to the Spectacle",
-   "summary": "Artificial intelligence has shattered business as usual in math. Early career researchers are trying to find their footing in this changing world. But will there be a place for them?",
-   "link": "https://www.smithsonianmag.com/science-nature/as-ai-races-through-famous-unsolved-math-problems-young-researchers-worry-theyll-be-sacrificed-to-the-spectacle-180990038/",
-   "published": "2026-12-15T13:00:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "science",
-   "related": "ai",
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
    "id": "78760fa9c9f9e38c",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1290,21 +1365,6 @@
    "universe": "living",
    "related": null,
    "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
-   "id": "567c40916165573d",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "During Prohibition, the U.S. Government Laced Industrial Alcohol With Toxic Chemicals. Around 10,000 Americans Died From Drinking the Poisoned Booze",
-   "summary": "The denaturing process was designed to discourage bootleggers from selling alcohol that wasn't meant for human consumption. But many illicit manufacturers simply passed the tainted liquid off as drinkable liquor",
-   "link": "https://www.smithsonianmag.com/history/during-prohibition-the-us-government-laced-industrial-alcohol-with-toxic-chemicals-around-10000-americans-died-from-drinking-the-poisoned-booze-180989991/",
-   "published": "2026-12-15T12:45:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": null,
-   "firstSeen": "2026-12-15T12:58:50Z"
   },
   {
    "id": "d5e370baf8ec20c3",
@@ -1472,36 +1532,6 @@
    "firstSeen": "2026-12-15T12:58:50Z"
   },
   {
-   "id": "390fd8b0184a6b39",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Invites Media to Boeing’s Starliner Launch",
-   "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The…",
-   "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-   "published": "2026-12-14T21:57:22Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg?w=2048",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-15T12:58:50Z"
-  },
-  {
-   "id": "34e0cdcab69185eb",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "After 20 Years of Work, the Fourth and Largest Guggenheim Museum Opens Its Doors in Abu Dhabi",
-   "summary": "The contemporary art museum designed by architect Frank Gehry, who died last year, showcases more than 1,300 artworks across 28 galleries. Like the other Guggenheims, the building itself is a work of art",
-   "link": "https://www.smithsonianmag.com/smart-news/after-20-years-of-work-the-fourth-and-largest-guggenheim-museum-opens-its-doors-in-abu-dhabi-180990048/",
-   "published": "2026-12-14T21:19:06Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "arts",
-   "related": null,
-   "firstSeen": "2026-12-15T12:58:50Z"
-  },
-  {
    "id": "10413ddc3884f4b4",
    "source": "nasa-iotd",
    "sourceName": "NASA · Image du jour",
@@ -1511,21 +1541,6 @@
    "link": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
    "published": "2026-12-14T19:09:00Z",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "ocean",
-   "firstSeen": "2026-12-15T12:58:50Z"
-  },
-  {
-   "id": "7cc44b529646052c",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Cyclones Spinning in Opposite Directions",
-   "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while…",
-   "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-   "published": "2026-12-14T19:08:48Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg?w=2048",
    "imageCredit": "NASA",
    "universe": "cosmos",
    "related": "ocean",
@@ -1860,21 +1875,6 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-05T00:51:05Z"
-  },
-  {
-   "id": "11cb51e6d9554d55",
-   "source": "nasa-iotd",
-   "sourceName": "NASA · Image du jour",
-   "lang": "en",
-   "title": "Astronaut Installs IROSA",
-   "summary": "In 2026, two additional International Space Station Roll-Out Solar Arrays (IROSAs) were deployed, increasing power for research and operations by more than 160kW.",
-   "link": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
-   "published": "2026-12-03T15:41:00Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-03T16:28:04Z"
   }
  ]
 }
