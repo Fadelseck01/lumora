@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T17:50:38Z",
- "checked": "2026-12-18T17:50:38Z",
+ "updated": "2026-12-18T21:50:55Z",
+ "checked": "2026-12-18T21:50:55Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 10
+   "new": 3
   },
   {
    "id": "nasa-iotd",
@@ -16,7 +16,7 @@
    "home": "https://www.nasa.gov/image-of-the-day/",
    "ok": true,
    "found": 60,
-   "new": 50
+   "new": 49
   },
   {
    "id": "esa",
@@ -24,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 6
+   "new": 7
   },
   {
    "id": "esa-fr",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 35
+   "new": 33
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 26
+   "new": 28
   },
   {
    "id": "who",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 7
+   "new": 2
   },
   {
    "id": "mongabay",
@@ -76,6 +76,111 @@
   }
  ],
  "items": [
+  {
+   "id": "fddc35b526a485d4",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
+   "summary": "PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those picture-perfect trees grown on farms. A byproduct of forest thinning, some of these…",
+   "link": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
+   "published": "2026-12-18T21:16:42Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-18T21:50:55Z"
+  },
+  {
+   "id": "315dd6517a3ea9db",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods",
+   "summary": "Peru declared a nationwide health emergency on Dec. 13 as a dengue outbreak spread throughout the nation. Neighboring Ecuador declared an emergency on the same day amid rising dengue cases and infrastructure damage following deadly floods. As of Dec. 14. Peru has recorded nearly…",
+   "link": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
+   "published": "2026-12-18T21:14:22Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "upheavals",
+   "related": null,
+   "firstSeen": "2026-12-18T21:50:55Z"
+  },
+  {
+   "id": "49192e3bcbb29d97",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+   "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid…",
+   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "published": "2026-12-18T20:21:49Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-18T21:50:55Z"
+  },
+  {
+   "id": "15cadd77d02ddddf",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
+   "summary": "Hundreds of thousands of Eskimo curlews once flew the skies above North, Central and South America. But the last confirmed one was spotted in 1963 when it was accidentally shot in Barbados",
+   "link": "https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/",
+   "published": "2026-12-18T19:36:48Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": "dodo",
+   "firstSeen": "2026-12-18T21:50:55Z"
+  },
+  {
+   "id": "51ed0d5ecf9abf42",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Takes Quantum Communications to Skies",
+   "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in…",
+   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+   "published": "2026-12-18T19:22:10Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048",
+   "imageCredit": "NASA",
+   "universe": "science",
+   "related": "quantum",
+   "firstSeen": "2026-12-18T21:50:55Z"
+  },
+  {
+   "id": "1f02a1628720d29e",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
+   "summary": "The blockbuster game will be preserved among 25,000 other video game-related items, as well as archival works by the likes of Colette, Hugo, Mozart and Proust",
+   "link": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+   "published": "2026-12-18T18:52:32Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-18T21:50:55Z"
+  },
+  {
+   "id": "1253816052f70867",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
+   "summary": "In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lighthouse sits atop an eroding cliff; huge warehouses with missing roof panels squat at the sea’s edge; embankments collapse; and…",
+   "link": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
+   "published": "2026-12-18T18:11:18Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-18T21:50:55Z"
+  },
   {
    "id": "e9b47711a1b06073",
    "source": "smithsonian",
@@ -135,6 +240,21 @@
    "universe": "living",
    "related": null,
    "firstSeen": "2026-12-18T17:50:38Z"
+  },
+  {
+   "id": "ed5c71733373834a",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer…",
+   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "published": "2026-12-18T16:56:28Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&h=2048&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": "saturn",
+   "firstSeen": "2026-12-18T21:50:55Z"
   },
   {
    "id": "0c5d16367c1d9a30",
@@ -872,36 +992,6 @@
    "firstSeen": "2026-12-17T21:06:27Z"
   },
   {
-   "id": "7c78eda7862db4e8",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
-   "summary": "When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of tree loss. But after industry lobbying, the rules no longer include a key part of the business: retreaded tires used on buses…",
-   "link": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
-   "published": "2026-12-17T19:04:43Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-17T21:06:27Z"
-  },
-  {
-   "id": "92493514fff77691",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
-   "summary": "Toxic chemicals in sewage sludge that farmers use as fertilizer have gotten into food. The extent of the problem is unclear, partly because federal regulators haven’t comprehensively measured the contamination or its health consequences. The pollutants are known as PFAS, or…",
-   "link": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/",
-   "published": "2026-12-17T18:31:10Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-12-17T21:06:27Z"
-  },
-  {
    "id": "70a9acb5774be486",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -910,21 +1000,6 @@
    "summary": "The new designs, which also highlight the buildings of six key European institutions on the reverse, were overwhelming favorites in public votes. They will enter circulation in the early 2030s",
    "link": "https://www.smithsonianmag.com/smart-news/the-euro-is-getting-a-makeover-soaring-birds-and-winding-waterways-will-grace-europes-redesigned-banknotes-after-a-years-long-contest-180990071/",
    "published": "2026-12-17T18:13:38Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-17T21:06:27Z"
-  },
-  {
-   "id": "b159a37977508c6b",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed",
-   "summary": "MUTENDA/CHAMBISHI, Zambia — Almost two years after the disastrous collapse of Chinese state-owned company Sino-Metals Leach’s tailings dams, the company and the Zambian government have begun relocating affected community members in a controversial resettlement scheme.…",
-   "link": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/",
-   "published": "2026-12-17T17:49:48Z",
    "image": null,
    "imageCredit": null,
    "universe": "living",
@@ -1187,36 +1262,6 @@
    "firstSeen": "2026-12-17T16:52:49Z"
   },
   {
-   "id": "a424d72a9e6871ff",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-   "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-   "published": "2026-12-17T05:05:00Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&h=2048&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-17T10:26:20Z"
-  },
-  {
-   "id": "f6bcb487265c4abc",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Terra’s Parting Shot",
-   "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-   "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-   "published": "2026-12-17T05:00:00Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg",
-   "imageCredit": "NASA",
-   "universe": "earth",
-   "related": "ocean",
-   "firstSeen": "2026-12-17T10:26:20Z"
-  },
-  {
    "id": "92179a827a0ff2cb",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1247,21 +1292,6 @@
    "firstSeen": "2026-12-17T16:52:49Z"
   },
   {
-   "id": "a0926a337270f049",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-   "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of…",
-   "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-   "published": "2026-12-16T23:03:19Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&h=2048&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "ingenuity",
-   "firstSeen": "2026-12-17T03:28:30Z"
-  },
-  {
    "id": "5261a6c74675aee6",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -1288,36 +1318,6 @@
    "image": null,
    "imageCredit": null,
    "universe": "science",
-   "related": null,
-   "firstSeen": "2026-12-16T23:31:27Z"
-  },
-  {
-   "id": "d624ef0d96e7263f",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "For Centuries, a 'Ghost Inscription' at the Roman Colosseum Has Puzzled Historians. New Research Is Shedding Light on Its Lost Message",
-   "summary": "Using laser technology, researchers hypothesize that the message honored Domitian, an emperor whose reign of terror culminated in his assassination in 96 C.E. and erasure from public monuments",
-   "link": "https://www.smithsonianmag.com/smart-news/for-centuries-a-lost-ghost-inscription-at-the-roman-colosseum-has-puzzled-historians-new-research-is-shedding-light-on-its-lost-message-180990062/",
-   "published": "2026-12-16T20:05:59Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": "rome476",
-   "firstSeen": "2026-12-16T23:31:27Z"
-  },
-  {
-   "id": "4fd6789a4154a395",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Watch a Black Seadevil Slurp Prey Into its Toothy Mouth in the First Known Footage of a Deep-Sea Anglerfish Feeding",
-   "summary": "The video of a female humpback anglerfish, also called a black seadevil, demonstrates that the predators use a technique known as \"gape-and-suck,\" in which they open their mouths wide to create negative pressure that pulls prey in",
-   "link": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
-   "published": "2026-12-16T19:15:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
    "related": null,
    "firstSeen": "2026-12-16T23:31:27Z"
   },
