@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T21:06:27Z",
- "checked": "2026-12-17T21:06:27Z",
+ "updated": "2026-12-18T00:27:14Z",
+ "checked": "2026-12-18T00:27:14Z",
  "sources": [
   {
    "id": "nasa",
@@ -24,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 5
+   "new": 6
   },
   {
    "id": "esa-fr",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 4
+   "new": 1
   },
   {
    "id": "mongabay",
@@ -76,6 +76,66 @@
   }
  ],
  "items": [
+  {
+   "id": "196fbe7aa7a358bb",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+   "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base…",
+   "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+   "published": "2026-12-17T23:11:51Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg?w=1936",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-18T00:27:14Z"
+  },
+  {
+   "id": "3e236c799acb1bce",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "For Decades, Modern Wars Prevented Researchers From Learning More About This Bloody, 3,000-Year-Old Babylonian Epic Poem. They’ve Now Recovered 120 Lost Lines and a Plot Twist for the Ages",
+   "summary": "Drawing largely from four clay tablets excavated decades ago in Iraq, researchers used a vast A.I.-assisted database of Babylonian tablets to help piece together missing fragments of the \"Erra Epic.\" About 90 percent of the poem is now legible",
+   "link": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/",
+   "published": "2026-12-17T22:51:51Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "upheavals",
+   "related": null,
+   "firstSeen": "2026-12-18T00:27:14Z"
+  },
+  {
+   "id": "d2b58a3fd55d7cd5",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Brazilian authorities arrest German citizen with more than 900 live ants at airport",
+   "summary": "On Dec. 15, 2026, Brazil’s Federal Police announced they arrested a German citizen attempting to board a flight from Brazil to Germany with 949 ant nests with queens of native species. The ant nests are estimated to be worth some 900,000 reais ($156,200). Authorities were…",
+   "link": "https://news.mongabay.com/short-article/2026/12/brazilian-authorities-arrest-german-citizen-with-more-than-900-live-ants-at-airport/",
+   "published": "2026-12-17T22:30:07Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-18T00:27:14Z"
+  },
+  {
+   "id": "a24f077cf66c231d",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+   "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year…",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "published": "2026-12-17T22:05:52Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": "ingenuity",
+   "firstSeen": "2026-12-18T00:27:14Z"
+  },
   {
    "id": "3eb4c881dcdb629e",
    "source": "mongabay",
@@ -842,21 +902,6 @@
    "firstSeen": "2026-12-16T17:30:46Z"
   },
   {
-   "id": "bc7c8864bdb2cea9",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "To protect vulnerable wildlife during El Niño, ecologists must think like weather forecasters (commentary)",
-   "summary": "Two years ago, mantled howler monkeys began to drop from the trees in the Mexican state of Tabasco. Temperatures soared above 40° Celsius (104° Fahrenheit) for days as El Niño scorched the region. Infant monkeys clung to their dead mothers, gazing up with shiny-black…",
-   "link": "https://news.mongabay.com/2026/12/to-protect-vulnerable-wildlife-during-el-nino-ecologists-must-think-like-weather-forecasters-commentary/",
-   "published": "2026-12-16T17:09:48Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T17:30:46Z"
-  },
-  {
    "id": "462101fd6d40ae39",
    "source": "nasa-iotd",
    "sourceName": "NASA · Image du jour",
@@ -1307,21 +1352,6 @@
    "firstSeen": "2026-12-16T06:27:06Z"
   },
   {
-   "id": "72448e3c0611e64b",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Anthropic's A.I. Helped an Astrophysicist Identify a New Dwarf Planet Candidate in Our Solar System by Scouring Public Data",
-   "summary": "Artificial intelligence seems to be dominating the field of theoretical mathematics. Now, it's entering new areas of science, making discoveries easier and more accessible, but also worrying experts about the future of their fields",
-   "link": "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/",
-   "published": "2026-12-15T14:00:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": "ai",
-   "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
    "id": "7a06db8692108711",
    "source": "nasa",
    "sourceName": "NASA",
@@ -1440,36 +1470,6 @@
    "universe": "body",
    "related": "memory",
    "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
-   "id": "ea1335ae3ae2ad4f",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-   "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
-   "published": "2026-12-15T05:05:00Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg?w=2048&h=2048&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-15T12:58:50Z"
-  },
-  {
-   "id": "aa0a6f1e0a6a1473",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Many Shades of Lake Magadi",
-   "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-   "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-   "published": "2026-12-15T05:01:00Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-15T12:58:50Z"
   },
   {
    "id": "9e857ab641c0ec2e",
