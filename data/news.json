@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T00:27:14Z",
- "checked": "2026-12-18T00:27:14Z",
+ "updated": "2026-12-18T05:49:38Z",
+ "checked": "2026-12-18T05:49:38Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 2
+   "new": 0
   },
   {
    "id": "nasa-iotd",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "id": "mongabay",
@@ -76,6 +76,66 @@
   }
  ],
  "items": [
+  {
+   "id": "7fb4b4c7064b0b5c",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Why are tropical insects being ignored by science?",
+   "summary": "Roughly 80% of all insect species inhabit the tropics, yet global research, funding and conservation efforts remain overwhelmingly concentrated in temperate regions. In a recent study, researchers have identified why tropical insects remain poorly understood, reports Mongabay’s…",
+   "link": "https://news.mongabay.com/short-article/2026/12/why-are-tropical-insects-being-ignored-by-science/",
+   "published": "2026-12-18T04:07:17Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-18T05:49:38Z"
+  },
+  {
+   "id": "1b0fe8bf88a68f03",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
+   "summary": "JAKARTA — Indonesia’s Supreme Court has ordered three pulpwood companies to protect and restore peatlands in their South Sumatra concessions — a landmark ruling that holds them strictly liable for environmental damage caused by fires and recognizes their contribution to losses…",
+   "link": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
+   "published": "2026-12-18T04:03:28Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-18T05:49:38Z"
+  },
+  {
+   "id": "32039eec8f1be84a",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
+   "summary": "Bangladesh is home to the world’s largest refugee settlement; hundreds of thousands of ethnic Rohingya people from Myanmar have settled there. Mongabay contributor Ata Ullah for reports that Rohingya families are reviving ancestral farming techniques to rehabilitate hillsides…",
+   "link": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/",
+   "published": "2026-12-18T03:56:54Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-18T05:49:38Z"
+  },
+  {
+   "id": "4d4323725da09548",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Mesoamerican Reef hits record low as coral cover falls by nearly half",
+   "summary": "The Mesoamerican Reef stretches more than a thousand kilometers along the Caribbean coast from Mexico to Belize, Guatemala and Honduras. It’s the largest barrier reef system in the Western Hemisphere and a crucial ecosystem for marine life and local communities. However, the…",
+   "link": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
+   "published": "2026-12-18T01:59:57Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-18T05:49:38Z"
+  },
   {
    "id": "196fbe7aa7a358bb",
    "source": "nasa",
@@ -737,21 +797,6 @@
    "firstSeen": "2026-12-17T03:28:30Z"
   },
   {
-   "id": "11ab1c64a3e90348",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Peru rebrands its Amazon Waterway project, but keeps controversial dredging",
-   "summary": "“The Peruvian state has an obligation to protect our nature, our water resources, our territories, our forests. However, it is running harmful projects,” said Javier Macedo, an apu, Indigenous leader, and president of the Federation of Native Communities of the Lower Ucayali…",
-   "link": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging/",
-   "published": "2026-12-16T22:22:26Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T23:31:27Z"
-  },
-  {
    "id": "5261a6c74675aee6",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -812,21 +857,6 @@
    "firstSeen": "2026-12-16T23:31:27Z"
   },
   {
-   "id": "fe037f2faded489e",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "In the words of Chief Raoni, defender of the Amazon, who has died",
-   "summary": "Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu River Basin in the 1950s, the Kayapó Indigenous leader had been a continuous advocate of…",
-   "link": "https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/",
-   "published": "2026-12-16T19:25:11Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T23:31:27Z"
-  },
-  {
    "id": "4fd6789a4154a395",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -870,36 +900,6 @@
    "universe": "history",
    "related": null,
    "firstSeen": "2026-12-16T23:31:27Z"
-  },
-  {
-   "id": "2e8278e44ee0be78",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Europe’s wildlife crosses borders. Conservation efforts need to do the same",
-   "summary": "CAMPOROSSO, Italy — Red deer roared through the night in Val Bartolo, an Alpine valley high above the village of Camporosso in northeastern Italy’s Val Canale. At least five or six stags called across the valley toward females in the meadow: It was the autumn rut. Their guttural…",
-   "link": "https://news.mongabay.com/2026/12/europes-wildlife-crosses-borders-conservation-efforts-need-to-do-the-same/",
-   "published": "2026-12-16T17:38:22Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-16T23:31:27Z"
-  },
-  {
-   "id": "e634c9c27e288cc8",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "In the arid Mojave Desert, a decades-long groundwater plan raises fears for some and hope for others",
-   "summary": "In Southern California’s arid Mojave Desert, a controversial groundwater pumping project finds new momentum. For decades, Cadiz Inc. has been trying to pump and export groundwater from a desert aquifer, saying it would provide a reliable water source to underserved communities…",
-   "link": "https://news.mongabay.com/short-article/2026/12/in-the-arid-mojave-desert-a-decades-long-groundwater-plan-raises-fears-for-some-and-hope-for-others/",
-   "published": "2026-12-16T17:23:13Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": "atacama",
-   "firstSeen": "2026-12-16T17:30:46Z"
   },
   {
    "id": "462101fd6d40ae39",
