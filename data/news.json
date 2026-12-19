@@ -1,22 +1,20 @@
 {
- "updated": "2026-12-18T21:50:55Z",
- "checked": "2026-12-18T21:50:55Z",
+ "updated": "2026-12-19T01:09:45Z",
+ "checked": "2026-12-19T01:09:45Z",
  "sources": [
   {
    "id": "nasa",
    "name": "NASA",
    "home": "https://www.nasa.gov",
-   "ok": true,
-   "found": 10,
-   "new": 3
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.nasa.gov/news-release/feed/"
   },
   {
    "id": "nasa-iotd",
    "name": "NASA · Image du jour",
    "home": "https://www.nasa.gov/image-of-the-day/",
-   "ok": true,
-   "found": 60,
-   "new": 49
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.nasa.gov/feeds/iotd-feed/"
   },
   {
    "id": "esa",
@@ -64,7 +62,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 2
+   "new": 1
   },
   {
    "id": "mongabay",
@@ -76,6 +74,21 @@
   }
  ],
  "items": [
+  {
+   "id": "926fbc1248b1e015",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
+   "summary": "Set to open its first gallery in late 2027, the Yuge Yugeen Bharat National Museum will surpass the Louvre and the British Museum in display space, drawing its collection of roughly 1.8 million artifacts from across the country",
+   "link": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
+   "published": "2026-12-18T21:53:20Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "arts",
+   "related": null,
+   "firstSeen": "2026-12-19T01:09:45Z"
+  },
   {
    "id": "fddc35b526a485d4",
    "source": "mongabay",
@@ -542,6 +555,21 @@
    "firstSeen": "2026-12-18T17:50:38Z"
   },
   {
+   "id": "e724e6ec5c6f39a5",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Evidence stacks up: Webb details some of first stars to form",
+   "summary": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence…",
+   "link": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "published": "2026-12-18T13:00:00Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": "bigbang",
+   "firstSeen": "2026-12-19T01:09:45Z"
+  },
+  {
    "id": "bb05b56bdcd6d8ca",
    "source": "sciencedaily-health",
    "sourceName": "ScienceDaily",
@@ -840,6 +868,21 @@
    "universe": "living",
    "related": null,
    "firstSeen": "2026-12-18T05:49:38Z"
+  },
+  {
+   "id": "45b69a4fee86945f",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+   "summary": "The launch of MetOp-SG-B1, scheduled on 18 December aboard Ariane 6 from Europe’s Spaceport in French Guiana, has been postponed. The new launch date will be announced shortly.",
+   "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+   "published": "2026-12-18T01:00:00Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-14T16:18:43Z"
   },
   {
    "id": "373974405aa2219f",
@@ -1307,21 +1350,6 @@
    "firstSeen": "2026-12-16T23:31:27Z"
   },
   {
-   "id": "122fe6b2ae4f3e03",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "A Startup Founder Used A.I. to Identify 500 Scientific Papers That May Have Relied on Made-Up Data—Including One by a Nobel Laureate",
-   "summary": "As the scientific community argues over the ethics of this whistleblowing approach, a researcher who shared the 2024 Nobel Prize in Chemistry is now scrambling to understand how randomly generated measurements ended up in his recent paper",
-   "link": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
-   "published": "2026-12-16T20:39:12Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "science",
-   "related": null,
-   "firstSeen": "2026-12-16T23:31:27Z"
-  },
-  {
    "id": "462101fd6d40ae39",
    "source": "nasa-iotd",
    "sourceName": "NASA · Image du jour",
@@ -1712,21 +1740,6 @@
    "firstSeen": "2026-12-14T16:18:43Z"
   },
   {
-   "id": "45b69a4fee86945f",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-   "summary": "Watch the MetOp-SG-B1 launch live on 18 December, with coverage beginning at 01:10 CET.",
-   "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-   "published": "2026-12-14T09:45:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-14T16:18:43Z"
-  },
-  {
    "id": "6ea087800f4621e4",
    "source": "nasa-iotd",
    "sourceName": "NASA · Image du jour",
@@ -1860,21 +1873,6 @@
    "universe": "cosmos",
    "related": "rome476",
    "firstSeen": "2026-12-08T04:57:31Z"
-  },
-  {
-   "id": "0269810c04a0d6e5",
-   "source": "nasa-iotd",
-   "sourceName": "NASA · Image du jour",
-   "lang": "en",
-   "title": "Artemis III Crew Inspects Orion",
-   "summary": "The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.",
-   "link": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
-   "published": "2026-12-04T17:21:00Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-04T17:53:12Z"
   }
  ]
 }
