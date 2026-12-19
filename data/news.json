@@ -1,20 +1,22 @@
 {
- "updated": "2026-12-19T01:09:45Z",
- "checked": "2026-12-19T01:09:45Z",
+ "updated": "2026-12-19T06:53:14Z",
+ "checked": "2026-12-19T06:53:14Z",
  "sources": [
   {
    "id": "nasa",
    "name": "NASA",
    "home": "https://www.nasa.gov",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://www.nasa.gov/news-release/feed/"
+   "ok": true,
+   "found": 10,
+   "new": 3
   },
   {
    "id": "nasa-iotd",
    "name": "NASA · Image du jour",
    "home": "https://www.nasa.gov/image-of-the-day/",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://www.nasa.gov/feeds/iotd-feed/"
+   "ok": true,
+   "found": 60,
+   "new": 50
   },
   {
    "id": "esa",
@@ -22,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 7
+   "new": 6
   },
   {
    "id": "esa-fr",
@@ -46,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 28
+   "new": 29
   },
   {
    "id": "who",
@@ -62,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "id": "mongabay",
@@ -74,6 +76,81 @@
   }
  ],
  "items": [
+  {
+   "id": "74ab0f7bf73cd26d",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+   "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "published": "2026-12-19T05:05:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-19T06:53:14Z"
+  },
+  {
+   "id": "a04ae13b838eae03",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+   "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+   "published": "2026-12-19T04:11:40Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-19T06:53:14Z"
+  },
+  {
+   "id": "5e09d106f59b0190",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor…",
+   "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+   "published": "2026-12-19T03:21:02Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-19T06:53:14Z"
+  },
+  {
+   "id": "f6aa6395ef2782d8",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+   "summary": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+   "published": "2026-12-19T02:35:19Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": "ocean",
+   "firstSeen": "2026-12-19T06:53:14Z"
+  },
+  {
+   "id": "ad3cfad87fc2ff49",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+   "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research…",
+   "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "published": "2026-12-18T23:22:21Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048",
+   "imageCredit": "NASA",
+   "universe": "future",
+   "related": null,
+   "firstSeen": "2026-12-19T06:53:14Z"
+  },
   {
    "id": "926fbc1248b1e015",
    "source": "smithsonian",
@@ -945,21 +1022,6 @@
    "firstSeen": "2026-12-18T00:27:14Z"
   },
   {
-   "id": "a24f077cf66c231d",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-   "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year…",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-   "published": "2026-12-17T22:05:52Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "ingenuity",
-   "firstSeen": "2026-12-18T00:27:14Z"
-  },
-  {
    "id": "3eb4c881dcdb629e",
    "source": "mongabay",
    "sourceName": "Mongabay",
@@ -1076,36 +1138,6 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
    "imageCredit": "NASA",
    "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-17T21:06:27Z"
-  },
-  {
-   "id": "c2ad49231e8fe31a",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Northern Coalsack Nebula",
-   "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable…",
-   "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-   "published": "2026-12-17T17:13:58Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=2048",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-17T21:06:27Z"
-  },
-  {
-   "id": "6647ef55655b9c53",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-   "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an…",
-   "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-   "published": "2026-12-17T16:52:46Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
-   "imageCredit": "NASA",
-   "universe": "arts",
    "related": null,
    "firstSeen": "2026-12-17T21:06:27Z"
   },
@@ -1663,36 +1695,6 @@
    "universe": "body",
    "related": "memory",
    "firstSeen": "2026-12-16T06:27:06Z"
-  },
-  {
-   "id": "9e857ab641c0ec2e",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "One of the biggest assumptions about dark matter may be wrong",
-   "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
-   "published": "2026-12-15T04:26:28Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "science",
-   "related": "blackhole",
-   "firstSeen": "2026-12-15T12:58:50Z"
-  },
-  {
-   "id": "9fba0a342f7a26d8",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
-   "summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-   "published": "2026-12-15T03:49:38Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": null,
-   "firstSeen": "2026-12-15T12:58:50Z"
   },
   {
    "id": "828c2919936c2ad7",
