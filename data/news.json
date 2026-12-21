@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T08:40:55Z",
- "checked": "2026-12-20T08:40:55Z",
+ "updated": "2026-12-21T01:57:55Z",
+ "checked": "2026-12-21T01:57:55Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "id": "nasa-iotd",
@@ -76,6 +76,21 @@
   }
  ],
  "items": [
+  {
+   "id": "60a7c2cba1c2382d",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "In memoriam: 94 lives devoted to nature",
+   "summary": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Delma Olvera, Marcilene Liana Guajajara, and Filip Damen. Some…",
+   "link": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
+   "published": "2026-12-21T01:36:55Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-21T01:57:55Z"
+  },
   {
    "id": "eea94a2c58bfe461",
    "source": "nasa",
@@ -1078,21 +1093,6 @@
    "image": null,
    "imageCredit": null,
    "universe": "history",
-   "related": null,
-   "firstSeen": "2026-12-17T21:06:27Z"
-  },
-  {
-   "id": "a998f36bd45dbed5",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Enough habitat remains for Southeast Asia’s leopards to make a comeback — if the snaring stops",
-   "summary": "Leopards have all but vanished from the forests of eastern Cambodia and southern Laos, killed off by hunters’ snares that also stripped the land of the large hoofed animals the cats depend on for food. Yet those forests still form the largest connected stretch of leopard habitat…",
-   "link": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
-   "published": "2026-12-17T19:35:43Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
    "related": null,
    "firstSeen": "2026-12-17T21:06:27Z"
   },
