@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T15:45:25Z",
- "checked": "2026-12-22T15:45:25Z",
+ "updated": "2026-12-22T21:23:19Z",
+ "checked": "2026-12-22T21:23:19Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 2
   },
   {
    "id": "nasa-iotd",
@@ -16,7 +16,7 @@
    "home": "https://www.nasa.gov/image-of-the-day/",
    "ok": true,
    "found": 60,
-   "new": 50
+   "new": 52
   },
   {
    "id": "esa",
@@ -24,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 6
+   "new": 4
   },
   {
    "id": "esa-fr",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 36
+   "new": 34
   },
   {
    "id": "sciencedaily-health",
@@ -48,15 +48,14 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 29
+   "new": 31
   },
   {
    "id": "who",
    "name": "OMS / WHO",
    "home": "https://www.who.int/news",
-   "ok": true,
-   "found": 83,
-   "new": 83
+   "ok": false,
+   "error": "500 Server Error: Internal Server Error for url: https://www.who.int/rss-feeds/news-english.xml"
   },
   {
    "id": "smithsonian",
@@ -64,7 +63,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 3
+   "new": 5
   },
   {
    "id": "mongabay",
@@ -76,6 +75,201 @@
   }
  ],
  "items": [
+  {
+   "id": "3ff48b420f86d28c",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns",
+   "summary": "Beyond fighting outbreaks, units build resilient communities in an increasingly flammable rainforest.",
+   "link": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/",
+   "published": "2026-12-22T21:15:13Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "abb45cfb54bd065e",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "What’s in a name? For little-known kelp forests, the chance at protection",
+   "summary": "Swati Thiyagarajan and Craig Foster are two of the filmmakers behind the Oscar-winning documentary feature My Octopus Teacher, which won for Best Documentary Feature at the 93rd Academy Awards in 2020. Their organization, the Sea Change Project, has been documenting the…",
+   "link": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
+   "published": "2026-12-22T21:08:05Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": "octopus",
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "dcea84c0cc3c3892",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
+   "summary": "The tombs discovered in Saqqara belong to one of the 19th-Dynasty pharaoh's wives and his son, prince Khaemwaset, who is considered to be the world's first Egyptologist for his work restoring older royal monuments",
+   "link": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+   "published": "2026-12-22T20:55:36Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": "khufu",
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "672bfcba4e547a4e",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and…",
+   "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "published": "2026-12-22T20:29:55Z",
+   "image": "https://images-assets.nasa.gov/image/NHQ20260401_admin_0013/NHQ20260401_admin_0013~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": "ingenuity",
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "80da02b3a38ba149",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "Scientists Invent a Technique That Pulls Planet-Warming Carbon Dioxide Out of the Air and Repurposes It Into Recyclable Plastic",
+   "summary": "Researchers created a special substance that, within seconds of being exposed to room-temperature carbon dioxide, can turn into plastic. The resulting material is held together with strong but reversible molecular bonds, so it can be broken down and remade relatively easily",
+   "link": "https://www.smithsonianmag.com/smart-news/scientists-invent-a-technique-that-pull-planet-warming-carbon-dioxide-out-of-the-air-and-repurposes-it-into-make-recyclable-plastic-180990099/",
+   "published": "2026-12-22T19:53:27Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "332ec61876d01ad7",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "As He Ascended to the Presidency, John F. Kennedy Carried This Crocodile Hermès Briefcase Everywhere. His 'Constant Companion' Could Fetch Over $2 Million at Auction",
+   "summary": "The briefcase is thought to have been bought for Kennedy in the 1930s by his father, who served as ambassador to the United Kingdom. For decades, it held the young politician's speeches, memos and confidential documents",
+   "link": "https://www.smithsonianmag.com/smart-news/as-he-ascended-to-the-presidency-john-f-kennedy-carried-this-crocodile-hermes-briefcase-everywhere-his-constant-companion-could-fetch-over-2-million-at-auction-180990101/",
+   "published": "2026-12-22T19:18:36Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "b116be9160ea7ff8",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
+   "summary": "At least 140 youthful warriors-in-waiting turned up for the seventh edition of the Maasai Olympics, with a resolve to eschew the tradition of killing lions to mark their ascent to manhood — and to instead protect the threatened cats. The conservation tournament was held in…",
+   "link": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+   "published": "2026-12-22T18:34:59Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "45ef6c60ffeaff38",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "The Ten Most Significant Science Stories of 2026",
+   "summary": "From intense weather wrought by a “super El Niño” to a rare new species of wild cat, these were some of the moments that shaped the year in health, research, exploration and discovery",
+   "link": "https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/",
+   "published": "2026-12-22T17:00:00Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "1f7493821340d4e6",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "New Discoveries in Dentistry, Violence and Species Interbreeding Are Among 2026’s Biggest Stories in Human Evolution",
+   "summary": "Two scientists from the Smithsonian’s National Museum of Natural History look back on the year in human anthropology",
+   "link": "https://www.smithsonianmag.com/smithsonian-institution/new-discoveries-in-dentistry-violence-and-species-interbreeding-are-among-2026s-biggest-stories-in-human-evolution-180990094/",
+   "published": "2026-12-22T16:07:24Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": "evolution",
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "9282095f6fa48401",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Papua’s ‘noken mothers’ fear loss of customary forests could threaten cultural heritage",
+   "summary": "SOUTH SORONG, Indonesia — Devianti Sesa has long moved freely through the forests of her Nafswa community’s customary territory in the Teminabuan area of Southwest Papua province, in eastern Indonesia. But the 37-year-old worries that could change amid tension between state…",
+   "link": "https://news.mongabay.com/2026/12/papuas-noken-mothers-fear-loss-of-customary-forests-could-threaten-cultural-heritage/",
+   "published": "2026-12-22T16:01:53Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "a63d4eb1452004d2",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Space Out in the Large Magellanic Cloud",
+   "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a…",
+   "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "published": "2026-12-22T15:57:10Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg?w=2048",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": "rome476",
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "4e0405e7b4787de1",
+   "source": "nasa-iotd",
+   "sourceName": "NASA · Image du jour",
+   "lang": "en",
+   "title": "Space Out in the Large Magellanic Cloud",
+   "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way.",
+   "link": "https://www.nasa.gov/image-detail/lmc-bar/",
+   "published": "2026-12-22T15:57:00Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": "rome476",
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "e3ab6c93355d6000",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
+   "summary": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing. The Pawna River is an upstream tributary of the Mula River, which then joins the Mutha River to form…",
+   "link": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
+   "published": "2026-12-22T15:47:44Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": null,
+   "firstSeen": "2026-12-22T21:23:19Z"
+  },
   {
    "id": "5b236d5999326827",
    "source": "sciencedaily-health",
@@ -472,7 +666,7 @@
    "sourceName": "Smithsonian",
    "lang": "en",
    "title": "Meet Roger, a 35-Year-Old Chimpanzee Who Just Made History After Becoming the First of His Species to Receive a Pacemaker",
-   "summary": "Earlier this year, experts diagnosed the alpha male chimp with a complete heart block, which can cause cardiac arrest. Now, thanks to medical innovations and a groundbreaking procedure, Roger is back to running the show among his family group at a Florida sanctuary",
+   "summary": "This year, experts diagnosed the alpha male chimp with a complete heart block, which can cause cardiac arrest. Now, thanks to medical innovations and a groundbreaking procedure, Roger is back to running the show among his family group at a Florida sanctuary",
    "link": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/",
    "published": "2026-12-21T20:11:54Z",
    "image": null,
@@ -917,21 +1111,6 @@
    "firstSeen": "2026-12-21T08:44:03Z"
   },
   {
-   "id": "396ce43e31dfa2c1",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Taiwan’s ‘Forest Grandma,’ 83, runs for office to save an urban woodland",
-   "summary": "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office to save a 154-hectare (380-acre) urban forest from destruction, reports contributor Aylin Ho for Mongabay. Chiang Huang-nu, locally known as “Forest Grandma,” has for decades…",
-   "link": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
-   "published": "2026-12-21T05:41:16Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-21T08:44:03Z"
-  },
-  {
    "id": "ac9e7a33566758ca",
    "source": "nasa",
    "sourceName": "NASA",
@@ -960,21 +1139,6 @@
    "universe": "science",
    "related": null,
    "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "60a7c2cba1c2382d",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "In memoriam: 94 lives devoted to nature",
-   "summary": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Marcilene Liana Guajajara, Mona Khalil, and Filip Damen. Some…",
-   "link": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
-   "published": "2026-12-21T01:36:55Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-21T01:57:55Z"
   },
   {
    "id": "69df7d966233271d",
@@ -1187,21 +1351,6 @@
    "firstSeen": "2026-12-21T18:50:07Z"
   },
   {
-   "id": "6c8a3d6f3a47b40b",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "When the Amazon is your aquarium",
-   "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often overlooked in the…",
-   "link": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
-   "published": "2026-12-19T09:56:31Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": null,
-   "firstSeen": "2026-12-19T13:05:19Z"
-  },
-  {
    "id": "74ab0f7bf73cd26d",
    "source": "nasa",
    "sourceName": "NASA",
@@ -1292,36 +1441,6 @@
    "firstSeen": "2026-12-19T01:09:45Z"
   },
   {
-   "id": "fddc35b526a485d4",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
-   "summary": "PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those picture-perfect trees grown on farms. A byproduct of forest thinning, some of these…",
-   "link": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
-   "published": "2026-12-18T21:16:42Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-18T21:50:55Z"
-  },
-  {
-   "id": "315dd6517a3ea9db",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods",
-   "summary": "Peru declared a nationwide health emergency on Dec. 13 as a dengue outbreak spread throughout the nation. Neighboring Ecuador declared an emergency on the same day amid rising dengue cases and infrastructure damage following deadly floods. As of Dec. 14. Peru has recorded nearly…",
-   "link": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
-   "published": "2026-12-18T21:14:22Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "upheavals",
-   "related": null,
-   "firstSeen": "2026-12-18T21:50:55Z"
-  },
-  {
    "id": "49192e3bcbb29d97",
    "source": "nasa",
    "sourceName": "NASA",
@@ -1382,21 +1501,6 @@
    "firstSeen": "2026-12-18T21:50:55Z"
   },
   {
-   "id": "e9b47711a1b06073",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Cut Marks on Neanderthal Bones Hinted to Scientists That Our Extinct Cousins Practiced Cannibalism. Was That Interpretation Wrong?",
-   "summary": "Researchers found major differences between cut marks on Neanderthal and reindeer bones, suggesting the ancient humans may have defleshed their dead as a cultural practice, rather than for nutritional purposes",
-   "link": "https://www.smithsonianmag.com/smart-news/cut-marks-on-neanderthal-bones-hinted-to-scientists-that-our-extinct-cousins-practiced-cannibalism-was-that-interpretation-wrong-180990074/",
-   "published": "2026-12-18T17:35:54Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": "dodo",
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
    "id": "721a690e87ab88e0",
    "source": "nasa",
    "sourceName": "NASA",
@@ -1423,96 +1527,6 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
    "imageCredit": "NASA",
    "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
-   "id": "b699acce577ce330",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "This Magnificent Ankylosaurus Skull Is Among the Most Complete Ever Discovered. It Could Be Key to Revealing Some of the Armored Dinosaur’s Secrets",
-   "summary": "Now on display at the Smithsonian’s National Museum of Natural History, the fossil is only the fourth of its kind to be found. The museum is using 3D modeling of the skull to uncover its mysteries",
-   "link": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
-   "published": "2026-12-18T17:00:03Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
-   "id": "ed5c71733373834a",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer…",
-   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "published": "2026-12-18T16:56:28Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&h=2048&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "saturn",
-   "firstSeen": "2026-12-18T21:50:55Z"
-  },
-  {
-   "id": "f2024043651c4fbe",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "EIC: Earth Science Technology Office",
-   "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities…",
-   "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-   "published": "2026-12-18T16:00:00Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&h=150&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "future",
-   "related": null,
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
-   "id": "1e6d34320d33752c",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Naked Mole-Rats Just Got Weirder. The Wrinkly, Hairless Critters Can Breathe Partly Through Their Skin Throughout Their Lives",
-   "summary": "Skin breathing is rare in mammals, especially in adults, in which the form of respiration typically accounts for less than 1 percent of gas exchange. Naked mole-rats seem to defy scientists' understanding of mammalian physiology",
-   "link": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/",
-   "published": "2026-12-18T15:00:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": null,
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
-   "id": "4fcb847bdfdb046e",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "The Massive Sandworms From 'Dune' Aren't Real. But Here's How Some of Earth's Actual Animals Became Giants",
-   "summary": "The terrifying fictional worms are about 14 times longer than the biggest blue whales, the heftiest creatures ever to roam our planet. If the invertebrates were real, they’d probably collapse in on themselves",
-   "link": "https://www.smithsonianmag.com/science-nature/the-massive-sandworms-from-dune-arent-real-but-heres-how-some-of-earths-actual-animals-became-giants-180990072/",
-   "published": "2026-12-18T15:00:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
-   "id": "b32c8e16e36b42f0",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Researchers Went Looking for a Lost Air Force Jet at the Bottom of Lake Superior. They Found a 145-Year-Old Shipwreck Instead",
-   "summary": "While searching for an F-101 Voodoo Air Force jet that crashed into Lake Superior in 1962, researchers came across the wreck of the \"Tom Boy,\" a 50-foot-long wooden schooner that slipped beneath the waves in 1880",
-   "link": "https://www.smithsonianmag.com/smart-news/researchers-went-looking-for-a-lost-air-force-jet-at-the-bottom-of-lake-superior-they-stumbled-on-a-145-year-old-shipwreck-instead-180990076/",
-   "published": "2026-12-18T13:25:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
    "related": null,
    "firstSeen": "2026-12-18T17:50:38Z"
   },
@@ -1857,21 +1871,6 @@
    "published": "2026-12-10T16:13:00Z",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
    "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
-   "id": "776e1f2f5246e282",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-   "summary": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO)…",
-   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-   "published": "2026-12-10T09:40:00Z",
-   "image": null,
-   "imageCredit": null,
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-10T22:24:23Z"
