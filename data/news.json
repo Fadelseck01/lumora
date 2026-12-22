@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T07:54:21Z",
- "checked": "2026-12-22T07:54:21Z",
+ "updated": "2026-12-22T15:45:25Z",
+ "checked": "2026-12-22T15:45:25Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "id": "nasa-iotd",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 30
+   "new": 29
   },
   {
    "id": "who",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 3
   },
   {
    "id": "mongabay",
@@ -76,6 +76,186 @@
   }
  ],
  "items": [
+  {
+   "id": "5b236d5999326827",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+   "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+   "published": "2026-12-22T15:37:12Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "memory",
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
+   "id": "2994defe80188ca4",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same",
+   "summary": "HOBART, Australia — October marks the transition from winter to summer across southern Australia. In Tasmania, Australia’s island state, another seasonal marker is observed each year: the return of the migratory swift parrot, the world’s fastest parrot and one of its most…",
+   "link": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
+   "published": "2026-12-22T15:08:59Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
+   "id": "7c7074b9e473d1f9",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "Rudolph the Red-Nosed Reindeer Isn't That Far-Fetched. White-Tailed Deer Seem to Glow at Twilight—but Humans Typically Can't See It",
+   "summary": "The crepuscular creatures tend to be most active when it's relatively dark outside. But even in the dim light, the animals may stand out to one another, new research suggests",
+   "link": "https://www.smithsonianmag.com/smart-news/rudolph-the-red-nosed-reindeer-isnt-that-far-fetched-white-tailed-deer-seem-to-glow-at-twilight-but-humans-typically-cant-see-it-180990093/",
+   "published": "2026-12-22T15:00:00Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
+   "id": "518b52d197ee2da5",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+   "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+   "published": "2026-12-22T13:59:40Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
+   "id": "6d20f588dc87cd12",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections. They've Screened More Than 25,000 Items So Far",
+   "summary": "Tarlie and Stan have been trained to detect pheromones emitted by the larvae of carpet beetles and webbing clothes moths, which feed on protein-rich materials like wool, fur, feathers, silk, leather and taxidermy animals",
+   "link": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
+   "published": "2026-12-22T13:10:00Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
+   "id": "9cbfdf17dbf26058",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
+   "summary": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two black holes merge, unevenly emitted gravitational waves can propel the resulting black hole at speeds of several million kilometers per hour, potentially sending it swinging through its galaxy like a giant cosmic pendulum.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
+   "published": "2026-12-22T13:00:35Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": "blackhole",
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
+   "id": "89830571922158b3",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "Could Environmental DNA Help Identify People at Crime Scenes?",
+   "summary": "Scientists are testing whether genetic material in air and dust could provide forensic clues in crimes such as carjacking, robberies and more",
+   "link": "https://www.smithsonianmag.com/innovation/could-environmental-dna-help-identify-people-at-crime-scenes-180990097/",
+   "published": "2026-12-22T12:58:47Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "genome",
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
+   "id": "a9d5510134126553",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+   "summary": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves of ancient carbon and provide critical refuges for marine life as coral reefs decline.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+   "published": "2026-12-22T11:51:55Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": "ocean",
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
+   "id": "a26acab25c0b4ffc",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Scientists discover a hidden weakness in one of the deadliest forms of breast cancer",
+   "summary": "Researchers have uncovered a hidden vulnerability in triple-negative breast cancer that could help prevent dormant cancer cells from developing into deadly secondary tumors. Remarkably, a drug already used to treat other forms of breast cancer showed promising results against this vulnerability in laboratory models.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075355.htm",
+   "published": "2026-12-22T10:19:59Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "cancer",
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
+   "id": "6e8ec02a0dad61b3",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Extended Hera mission will go to unknown asteroid",
+   "summary": "The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year. After an 11-month trip into the inner Asteroid Belt, the spacecraft will perform…",
+   "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
+   "published": "2026-12-22T09:59:14Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
+   "id": "943da24cdaea4cb6",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "10 notable books on conservation and the environment published in 2026",
+   "summary": "Taking action to address the environmental challenges that face humanity requires deep understanding. The authors whose books are highlighted on Mongabay’s 2026 list often start by acknowledging what’s happening around us in rigorous detail — the declines in species across…",
+   "link": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
+   "published": "2026-12-22T09:00:20Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
+   "id": "99a55f53586860eb",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Artemis solar wing controller tested in Europe",
+   "summary": "The technology responsible for moving the European Service Module’s solar arrays that power NASA’s Orion spacecraft was recently tested at ESTEC, ESA’s technical centre in the Netherlands.",
+   "link": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
+   "published": "2026-12-22T08:58:32Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
   {
    "id": "669ac8434be1b2f9",
    "source": "mongabay",
@@ -92,6 +272,21 @@
    "firstSeen": "2026-12-22T07:54:21Z"
   },
   {
+   "id": "1b13cff698da66b5",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Hong Kong’s urban sparrow population plunges to historic low, census finds",
+   "summary": "The urban population of Eurasian tree sparrows in Hong Kong has fallen to a record low, according to data from the Hong Kong Bird Watching Society (HKBWS). The HKBWS census shows that the sparrows (Passer montanus) have declined to approximately 208,000 individuals, representing…",
+   "link": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
+   "published": "2026-12-22T06:42:36Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-22T15:45:25Z"
+  },
+  {
    "id": "6c2d31b95e5064d9",
    "source": "nasa",
    "sourceName": "NASA",
@@ -105,6 +300,21 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-22T07:54:21Z"
+  },
+  {
+   "id": "089e725800a59162",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "This bacteria-powered computer gets more powerful as it grows",
+   "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+   "published": "2026-12-22T03:47:23Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "future",
+   "related": "penicillin",
+   "firstSeen": "2026-12-22T15:45:25Z"
   },
   {
    "id": "14b5009013839a1f",
@@ -585,6 +795,21 @@
    "universe": "history",
    "related": "pompeii",
    "firstSeen": "2026-12-21T18:50:07Z"
+  },
+  {
+   "id": "1a485c7564cc2967",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+   "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+   "published": "2026-12-21T12:31:27Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "memory",
+   "firstSeen": "2026-12-22T15:45:25Z"
   },
   {
    "id": "2b62bc2fec380914",
@@ -1157,21 +1382,6 @@
    "firstSeen": "2026-12-18T21:50:55Z"
   },
   {
-   "id": "1253816052f70867",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
-   "summary": "In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lighthouse sits atop an eroding cliff; huge warehouses with missing roof panels squat at the sea’s edge; embankments collapse; and…",
-   "link": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
-   "published": "2026-12-18T18:11:18Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-18T21:50:55Z"
-  },
-  {
    "id": "e9b47711a1b06073",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -1247,21 +1457,6 @@
    "firstSeen": "2026-12-18T21:50:55Z"
   },
   {
-   "id": "0c5d16367c1d9a30",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
-   "summary": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, where the latest U.N.…",
-   "link": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
-   "published": "2026-12-18T16:41:21Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
    "id": "f2024043651c4fbe",
    "source": "nasa",
    "sourceName": "NASA",
@@ -1273,21 +1468,6 @@
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&h=150&fit=clip",
    "imageCredit": "NASA",
    "universe": "future",
-   "related": null,
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
-   "id": "575c19a732d4aff5",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
-   "summary": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027, when El Niño is…",
-   "link": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
-   "published": "2026-12-18T15:37:13Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
    "related": null,
    "firstSeen": "2026-12-18T17:50:38Z"
   },
@@ -1352,21 +1532,6 @@
    "firstSeen": "2026-12-18T17:50:38Z"
   },
   {
-   "id": "c52aa84088fe1bc3",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Join in All the Reindeer Games With These 15 Glorious Photographs of the Antlered Mammals, Just in Time for Christmas",
-   "summary": "You won’t see Cupid, Prancer, Vixen or Rudolph, but you’ll find many more of the ungulates as they wander their Arctic homelands",
-   "link": "https://www.smithsonianmag.com/science-nature/join-in-all-the-reindeer-games-with-these-15-glorious-photographs-of-the-antlered-mammals-just-in-time-for-christmas-180990080/",
-   "published": "2026-12-18T13:00:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": null,
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
    "id": "e724e6ec5c6f39a5",
    "source": "esa",
    "sourceName": "ESA",
@@ -1409,21 +1574,6 @@
    "imageCredit": null,
    "universe": "cosmos",
    "related": "ingenuity",
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
-   "id": "d0712861d3cdfe73",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "The Ten Best Children's Books of 2026",
-   "summary": "This year’s top titles include a playful peek-through picture book, a wordless work of art and an arduously illustrated fever dream",
-   "link": "https://www.smithsonianmag.com/arts-culture/the-ten-best-childrens-books-of-2026-180990068/",
-   "published": "2026-12-18T12:30:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "arts",
-   "related": null,
    "firstSeen": "2026-12-18T17:50:38Z"
   },
   {
@@ -1532,21 +1682,6 @@
    "firstSeen": "2026-12-18T17:50:38Z"
   },
   {
-   "id": "3e236c799acb1bce",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "For Decades, Modern Wars Prevented Researchers From Learning More About This Bloody, 3,000-Year-Old Babylonian Epic Poem. They’ve Now Recovered 120 Lost Lines and a Plot Twist for the Ages",
-   "summary": "Drawing largely from four clay tablets excavated decades ago in Iraq, researchers used a vast A.I.-assisted database of Babylonian tablets to help piece together missing fragments of the \"Erra Epic.\" About 90 percent of the poem is now legible",
-   "link": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/",
-   "published": "2026-12-17T22:51:51Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "upheavals",
-   "related": null,
-   "firstSeen": "2026-12-18T00:27:14Z"
-  },
-  {
    "id": "80795a4d961b2e4e",
    "source": "nasa-iotd",
    "sourceName": "NASA · Image du jour",
@@ -1577,51 +1712,6 @@
    "firstSeen": "2026-12-17T16:52:49Z"
   },
   {
-   "id": "3863608ce3fb352b",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Fluctuating blood pressure may be more dangerous than previously thought",
-   "summary": "Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels. People with type 2 diabetes and large blood pressure fluctuations faced nearly three times the risk of death compared with those with normal blood sugar and low variability.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
-   "published": "2026-12-17T13:07:29Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-12-17T16:52:49Z"
-  },
-  {
-   "id": "c76a3a5521dc89d5",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
-   "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-   "published": "2026-12-17T12:58:10Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-12-17T16:52:49Z"
-  },
-  {
-   "id": "85559b6fccae2b19",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Your pet may not be the stress reliever you think it is",
-   "summary": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
-   "published": "2026-12-17T12:49:19Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-12-17T16:52:49Z"
-  },
-  {
    "id": "4349a8f51f505cf2",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1637,21 +1727,6 @@
    "firstSeen": "2026-12-17T16:52:49Z"
   },
   {
-   "id": "ae2ead4d76a30dd0",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-   "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-   "published": "2026-12-17T11:43:09Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": "evolution",
-   "firstSeen": "2026-12-17T16:52:49Z"
-  },
-  {
    "id": "198338f2ce49ef31",
    "source": "esa",
    "sourceName": "ESA",
@@ -1664,51 +1739,6 @@
    "imageCredit": null,
    "universe": "cosmos",
    "related": null,
-   "firstSeen": "2026-12-17T16:52:49Z"
-  },
-  {
-   "id": "256b76e9a4fd5be5",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-   "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-   "published": "2026-12-17T08:16:48Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": "bigbang",
-   "firstSeen": "2026-12-17T16:52:49Z"
-  },
-  {
-   "id": "eb90202683fea7fe",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-   "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-   "published": "2026-12-17T05:57:12Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "science",
-   "related": null,
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "b520a24ca34e9ae9",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-   "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-   "published": "2026-12-17T05:50:58Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "penicillin",
    "firstSeen": "2026-12-17T16:52:49Z"
   },
   {
@@ -1845,36 +1875,6 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-10T22:24:23Z"
-  },
-  {
-   "id": "137c2cfeb56c48f7",
-   "source": "nasa-iotd",
-   "sourceName": "NASA · Image du jour",
-   "lang": "en",
-   "title": "A Colorful View from the International Space Station",
-   "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
-   "link": "https://www.nasa.gov/image-detail/iss075e0292191/",
-   "published": "2026-12-09T18:52:00Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-10T05:38:44Z"
-  },
-  {
-   "id": "e97866a7b23b2747",
-   "source": "nasa-iotd",
-   "sourceName": "NASA · Image du jour",
-   "lang": "en",
-   "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
-   "summary": "The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel).",
-   "link": "https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/",
-   "published": "2026-12-09T17:10:00Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "bigbang",
-   "firstSeen": "2026-12-10T05:38:44Z"
   }
  ]
 }
