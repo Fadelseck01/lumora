@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T01:17:32Z",
- "checked": "2026-12-22T01:17:32Z",
+ "updated": "2026-12-22T07:54:21Z",
+ "checked": "2026-12-22T07:54:21Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 7
+   "new": 1
   },
   {
    "id": "nasa-iotd",
@@ -16,7 +16,7 @@
    "home": "https://www.nasa.gov/image-of-the-day/",
    "ok": true,
    "found": 60,
-   "new": 51
+   "new": 50
   },
   {
    "id": "esa",
@@ -24,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 5
+   "new": 6
   },
   {
    "id": "esa-fr",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 4
+   "new": 0
   },
   {
    "id": "mongabay",
@@ -76,6 +76,36 @@
   }
  ],
  "items": [
+  {
+   "id": "669ac8434be1b2f9",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Cashew boom puts sacred forests under pressure",
+   "summary": "As Cambodia’s cashew industry expands rapidly to satisfy a rising global demand, Indigenous Kuy communities say that new plantations are encroaching on forests that contain sacred sites and places of cultural importance. They allege that one of Cambodia’s leading cashew…",
+   "link": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/",
+   "published": "2026-12-22T07:24:19Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-22T07:54:21Z"
+  },
+  {
+   "id": "6c2d31b95e5064d9",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+   "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+   "published": "2026-12-22T05:05:00Z",
+   "image": null,
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-22T07:54:21Z"
+  },
   {
    "id": "14b5009013839a1f",
    "source": "mongabay",
@@ -1247,21 +1277,6 @@
    "firstSeen": "2026-12-18T17:50:38Z"
   },
   {
-   "id": "a2882a89d3af0952",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-   "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore…",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-   "published": "2026-12-18T15:42:24Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048",
-   "imageCredit": "NASA",
-   "universe": "future",
-   "related": "ingenuity",
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
    "id": "575c19a732d4aff5",
    "source": "mongabay",
    "sourceName": "Mongabay",
@@ -1300,21 +1315,6 @@
    "summary": "The terrifying fictional worms are about 14 times longer than the biggest blue whales, the heftiest creatures ever to roam our planet. If the invertebrates were real, they’d probably collapse in on themselves",
    "link": "https://www.smithsonianmag.com/science-nature/the-massive-sandworms-from-dune-arent-real-but-heres-how-some-of-earths-actual-animals-became-giants-180990072/",
    "published": "2026-12-18T15:00:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
-   "id": "f14d58de083ff98f",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
-   "summary": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organization…",
-   "link": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
-   "published": "2026-12-18T14:21:35Z",
    "image": null,
    "imageCredit": null,
    "universe": "living",
