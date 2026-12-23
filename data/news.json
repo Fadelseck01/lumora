@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T01:40:36Z",
- "checked": "2026-12-23T01:40:36Z",
+ "updated": "2026-12-23T08:39:53Z",
+ "checked": "2026-12-23T08:39:53Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 2
+   "new": 1
   },
   {
    "id": "nasa-iotd",
@@ -16,7 +16,7 @@
    "home": "https://www.nasa.gov/image-of-the-day/",
    "ok": true,
    "found": 60,
-   "new": 51
+   "new": 52
   },
   {
    "id": "esa",
@@ -32,7 +32,7 @@
    "home": "https://www.esa.int/Space_in_Member_States/France",
    "ok": true,
    "found": 15,
-   "new": 15
+   "new": 14
   },
   {
    "id": "sciencedaily",
@@ -55,7 +55,7 @@
    "name": "OMS / WHO",
    "home": "https://www.who.int/news",
    "ok": false,
-   "error": "500 Server Error: Internal Server Error for url: https://www.who.int/rss-feeds/news-english.xml"
+   "error": "flux illisible : <unknown>:4:347: not well-formed (invalid token)"
   },
   {
    "id": "smithsonian",
@@ -75,6 +75,81 @@
   }
  ],
  "items": [
+  {
+   "id": "8270e0a4d36fa19a",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "published": "2026-12-23T05:05:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-23T08:39:53Z"
+  },
+  {
+   "id": "4dc686ddb623c314",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
+   "summary": "COLOMBO – In the deep, current-swept straits of eastern Indonesia, protecting an elusive ocean predator begins on the shoreline. For marine conservationist Rafid Shidqi, co-founder and project leader of Thresher Shark Indonesia (TSI), safeguarding the endangered pelagic shark…",
+   "link": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+   "published": "2026-12-23T03:00:21Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": "ocean",
+   "firstSeen": "2026-12-23T08:39:53Z"
+  },
+  {
+   "id": "39b5c6ab6a953dc6",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+   "summary": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation. The Bangla adageBaar baar Ghughu tumi kheye jao dhan, eibar Ghughu tomar bodhibo poran or “You, dove, eat my paddy again and again, now I will…",
+   "link": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+   "published": "2026-12-23T02:41:29Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-23T08:39:53Z"
+  },
+  {
+   "id": "5ba1bb82511d65d0",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "The hazy supply chain behind Chiang Mai’s smoke season",
+   "summary": "CHIANG MAI, Thailand — “Our traditional way of life changed,” said Ahliang, bobbing on a wooden boat as plumes of smoke rose along the lake’s shore. The amoeba-shaped lake swells during the monsoon season and all but disappears during the hot, dry season. But in recent years…",
+   "link": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/",
+   "published": "2026-12-23T02:25:35Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-23T08:39:53Z"
+  },
+  {
+   "id": "575ce76efa3affd6",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Clearing peatlands in West Kalimantan expose loophole in pulp and paper giant APP’s sustainability pledge",
+   "summary": "A supplier to one of the largest pulp and paper companies in the world has been clearing peatlands in Indonesia’s West Kalimantan province at a time when plantation companies operating in the country are under intense scrutiny for their management of ecologically sensitive…",
+   "link": "https://news.mongabay.com/2026/12/clearing-peatlands-in-west-kalimantan-expose-loophole-in-pulp-and-paper-giant-apps-sustainability-pledge/",
+   "published": "2026-12-23T01:50:33Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-23T08:39:53Z"
+  },
   {
    "id": "ba06ce0c088263f5",
    "source": "mongabay",
@@ -841,51 +916,6 @@
    "firstSeen": "2026-12-22T01:17:32Z"
   },
   {
-   "id": "668610f16a84f5db",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Kenyan communities take nuclear power plant concerns to UK-based accountability body",
-   "summary": "In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic…",
-   "link": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
-   "published": "2026-12-21T18:25:45Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "a135dc20953b5ba0",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "A copper mine is still spilling contaminated water into a Chilean river, official says",
-   "summary": "MONTEVIDEO, Uruguay (AP) — The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill…",
-   "link": "https://news.mongabay.com/short-article/2026/12/a-copper-mine-is-still-spilling-contaminated-water-into-a-chilean-river-official-says/",
-   "published": "2026-12-21T17:53:19Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": null,
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "8bb6055ff53cd0c6",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "We now know what the Jurassic era sounded like",
-   "summary": "Scientists used fossilized insects found in China’s Inner Mongolia to recreate the sounds of a Jurassic-era forest.",
-   "link": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
-   "published": "2026-12-21T17:28:06Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
    "id": "c2511438a58151eb",
    "source": "nasa",
    "sourceName": "NASA",
@@ -1124,21 +1154,6 @@
    "universe": "living",
    "related": null,
    "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "63aef6713bb991f0",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
-   "summary": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey the lot around his home in 2025. The 66-year old fisher and farmer, head of the local village association, lives a few minutes’…",
-   "link": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/",
-   "published": "2026-12-21T07:00:44Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-22T01:17:32Z"
   },
   {
    "id": "ac9e7a33566758ca",
@@ -1469,21 +1484,6 @@
    "universe": "arts",
    "related": null,
    "firstSeen": "2026-12-19T01:09:45Z"
-  },
-  {
-   "id": "49192e3bcbb29d97",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-   "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid…",
-   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "published": "2026-12-18T20:21:49Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-18T21:50:55Z"
   },
   {
    "id": "15cadd77d02ddddf",
