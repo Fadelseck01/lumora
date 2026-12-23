@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T21:23:19Z",
- "checked": "2026-12-22T21:23:19Z",
+ "updated": "2026-12-23T01:40:36Z",
+ "checked": "2026-12-23T01:40:36Z",
  "sources": [
   {
    "id": "nasa",
@@ -16,7 +16,7 @@
    "home": "https://www.nasa.gov/image-of-the-day/",
    "ok": true,
    "found": 60,
-   "new": 52
+   "new": 51
   },
   {
    "id": "esa",
@@ -24,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 4
+   "new": 5
   },
   {
    "id": "esa-fr",
@@ -63,7 +63,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 5
+   "new": 0
   },
   {
    "id": "mongabay",
@@ -75,6 +75,51 @@
   }
  ],
  "items": [
+  {
+   "id": "ba06ce0c088263f5",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+   "summary": "LIMA, Peru (AP) — A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children, authorities said Tuesday. The landslide struck in the municipality of San Gabán along the Interoceanic Highway, a winding, often…",
+   "link": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
+   "published": "2026-12-22T22:56:18Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-23T01:40:36Z"
+  },
+  {
+   "id": "892ee1f748388d77",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to…",
+   "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "published": "2026-12-22T22:28:49Z",
+   "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-23T01:40:36Z"
+  },
+  {
+   "id": "7f39814c48d0abb4",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling…",
+   "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "published": "2026-12-22T21:57:06Z",
+   "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-23T01:40:36Z"
+  },
   {
    "id": "3ff48b420f86d28c",
    "source": "mongabay",
@@ -134,6 +179,21 @@
    "universe": "cosmos",
    "related": "ingenuity",
    "firstSeen": "2026-12-22T21:23:19Z"
+  },
+  {
+   "id": "45b69a4fee86945f",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+   "summary": "Following a technical event affecting the launcher’s ground support means, the launch has been postponed to early January 2027. The new launch date will be announced soon.",
+   "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+   "published": "2026-12-22T20:00:00Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-14T16:18:43Z"
   },
   {
    "id": "80da02b3a38ba149",
@@ -721,21 +781,6 @@
    "firstSeen": "2026-12-22T01:17:32Z"
   },
   {
-   "id": "45b69a4fee86945f",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-   "summary": "Due to unfavourable weather conditions, the launch is rescheduled to 23 December at 01:36 CET (22 December at 21:36 local time).",
-   "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-   "published": "2026-12-21T19:45:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-14T16:18:43Z"
-  },
-  {
    "id": "1e68b5d1410043ce",
    "source": "mongabay",
    "sourceName": "Mongabay",
@@ -1094,21 +1139,6 @@
    "universe": "living",
    "related": null,
    "firstSeen": "2026-12-22T01:17:32Z"
-  },
-  {
-   "id": "d83b8dc8452fa1d8",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Thailand’s million-rooftop solar push runs up against cost and other constraints",
-   "summary": "BANGKOK — When Esther Chit installed solar panels at her family’s home in Mae Sot, a Thai city near the border with Myanmar, in 2022, it was nearly beyond their means. The up-front cost was hefty, she recounted. Without a subsidy, purchasing and installing them were expensive…",
-   "link": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/",
-   "published": "2026-12-21T05:43:08Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-21T08:44:03Z"
   },
   {
    "id": "ac9e7a33566758ca",
@@ -1471,21 +1501,6 @@
    "firstSeen": "2026-12-18T21:50:55Z"
   },
   {
-   "id": "51ed0d5ecf9abf42",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Takes Quantum Communications to Skies",
-   "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in…",
-   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-   "published": "2026-12-18T19:22:10Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048",
-   "imageCredit": "NASA",
-   "universe": "science",
-   "related": "quantum",
-   "firstSeen": "2026-12-18T21:50:55Z"
-  },
-  {
    "id": "1f02a1628720d29e",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -1499,21 +1514,6 @@
    "universe": "history",
    "related": null,
    "firstSeen": "2026-12-18T21:50:55Z"
-  },
-  {
-   "id": "721a690e87ab88e0",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Space Station Festivities",
-   "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-   "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-   "published": "2026-12-18T17:10:13Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-18T17:50:38Z"
   },
   {
    "id": "efb79c180f218c23",
@@ -1801,6 +1801,21 @@
    "firstSeen": "2026-12-16T06:27:06Z"
   },
   {
+   "id": "344f3b2ea6f03f4a",
+   "source": "esa-fr",
+   "sourceName": "ESA France",
+   "lang": "fr",
+   "title": "Les États membres de l’ESA prennent un engagement déterminant pour le futur de l’Europe dans le domaine de l’exploration de l’espace",
+   "summary": "Réunis à Rome le 15 décembre, les États membres de l’ESA ont pris plusieurs décisions majeures en vue de doter l’Europe des moyens nécessaires au transport d’astronautes, de renforcer la présence européenne sur la Lune et de préparer, à long terme, l’exploration robotique de…",
+   "link": "https://www.esa.int/fr/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+   "published": "2026-12-15T16:00:00Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-23T01:40:36Z"
+  },
+  {
    "id": "10413ddc3884f4b4",
    "source": "nasa-iotd",
    "sourceName": "NASA · Image du jour",
@@ -1859,21 +1874,6 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-12T05:44:58Z"
-  },
-  {
-   "id": "6a357ba3b31b37bb",
-   "source": "nasa-iotd",
-   "sourceName": "NASA · Image du jour",
-   "lang": "en",
-   "title": "Replica Spacesuit at Embassy of Italy",
-   "summary": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington.",
-   "link": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
-   "published": "2026-12-10T16:13:00Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-10T22:24:23Z"
   }
  ]
 }
