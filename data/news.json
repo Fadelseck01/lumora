@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T16:20:31Z",
- "checked": "2026-12-24T16:20:31Z",
+ "updated": "2026-12-24T21:25:52Z",
+ "checked": "2026-12-24T21:25:52Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "id": "nasa-iotd",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 30
+   "new": 28
   },
   {
    "id": "who",
@@ -76,6 +76,51 @@
   }
  ],
  "items": [
+  {
+   "id": "6fe5f4d82bbc7149",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+   "summary": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south of the Udzungwa Mountains. No other populations of the orchids, estimated to total around…",
+   "link": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+   "published": "2026-12-24T21:12:24Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-24T21:25:52Z"
+  },
+  {
+   "id": "65419aeac524a9c6",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "From shark meat to turtle eggs, stories that helped make a difference",
+   "summary": "It has been a difficult year for much of the news industry. Media outlets have shed staff, cut back on original reporting, and in some cases ceased publishing altogether. The erosion of reporting capacity is particularly worrying for those of us who cover the environment, where…",
+   "link": "https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference/",
+   "published": "2026-12-24T18:03:33Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-24T21:25:52Z"
+  },
+  {
+   "id": "6123bb61a7f00075",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+   "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+   "published": "2026-12-24T17:40:53Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": "ringoffire",
+   "firstSeen": "2026-12-24T21:25:52Z"
+  },
   {
    "id": "ded15602d0751183",
    "source": "mongabay",
@@ -137,6 +182,21 @@
    "firstSeen": "2026-12-24T16:20:31Z"
   },
   {
+   "id": "5c4e5b1fecc906eb",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+   "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+   "published": "2026-12-24T14:22:59Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "penicillin",
+   "firstSeen": "2026-12-24T21:25:52Z"
+  },
+  {
    "id": "76bff684f7de301d",
    "source": "mongabay",
    "sourceName": "Mongabay",
@@ -167,6 +227,36 @@
    "firstSeen": "2026-12-24T16:20:31Z"
   },
   {
+   "id": "f3ffe535757b3d07",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+   "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "published": "2026-12-24T11:11:57Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "future",
+   "related": null,
+   "firstSeen": "2026-12-24T21:25:52Z"
+  },
+  {
+   "id": "cc8142a386f68a72",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Scientists discover a surprisingly human trait in baboons",
+   "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "published": "2026-12-24T10:24:55Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-24T21:25:52Z"
+  },
+  {
    "id": "678f81bc44e48057",
    "source": "nasa",
    "sourceName": "NASA",
@@ -195,6 +285,21 @@
    "universe": "living",
    "related": null,
    "firstSeen": "2026-12-24T08:40:43Z"
+  },
+  {
+   "id": "552ab63d30ccd95f",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+   "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+   "published": "2026-12-24T05:33:48Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "memory",
+   "firstSeen": "2026-12-24T21:25:52Z"
   },
   {
    "id": "6d938dfcbf34f48b",
@@ -707,21 +812,6 @@
    "firstSeen": "2026-12-23T08:39:53Z"
   },
   {
-   "id": "ba06ce0c088263f5",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
-   "summary": "LIMA, Peru (AP) — A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children, authorities said Tuesday. The landslide struck in the municipality of San Gabán along the Interoceanic Highway, a winding, often…",
-   "link": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
-   "published": "2026-12-22T22:56:18Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-23T01:40:36Z"
-  },
-  {
    "id": "892ee1f748388d77",
    "source": "nasa",
    "sourceName": "NASA",
@@ -750,21 +840,6 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-23T01:40:36Z"
-  },
-  {
-   "id": "3ff48b420f86d28c",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns",
-   "summary": "Beyond fighting outbreaks, units build resilient communities in an increasingly flammable rainforest.",
-   "link": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/",
-   "published": "2026-12-22T21:15:13Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-22T21:23:19Z"
   },
   {
    "id": "dcea84c0cc3c3892",
@@ -1577,21 +1652,6 @@
    "firstSeen": "2026-12-21T18:50:07Z"
   },
   {
-   "id": "e54136d5a588ab76",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "AI can predict your risk of death from just one photo of your face",
-   "summary": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill patients who might otherwise go unnoticed while opening new possibilities for studying biological aging.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
-   "published": "2026-12-19T14:42:02Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "ai",
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
    "id": "ada98ff0ad61814f",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1652,21 +1712,6 @@
    "firstSeen": "2026-12-19T06:53:14Z"
   },
   {
-   "id": "f6aa6395ef2782d8",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
-   "summary": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
-   "published": "2026-12-19T02:35:19Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": "ocean",
-   "firstSeen": "2026-12-19T06:53:14Z"
-  },
-  {
    "id": "efb79c180f218c23",
    "source": "nasa-iotd",
    "sourceName": "NASA · Image du jour",
@@ -1678,21 +1723,6 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
    "imageCredit": "NASA",
    "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
-   "id": "b82add0f9a53e1cb",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Scientists reveal the hidden cost of losing weight too quickly",
-   "summary": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet. This loss could affect skeletal muscle and vital organs, potentially compromising strength and physical function.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-   "published": "2026-12-18T13:09:37Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
    "related": null,
    "firstSeen": "2026-12-18T17:50:38Z"
   },
@@ -1710,36 +1740,6 @@
    "universe": "cosmos",
    "related": "bigbang",
    "firstSeen": "2026-12-19T01:09:45Z"
-  },
-  {
-   "id": "bb05b56bdcd6d8ca",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "AI could spot early signs of Alzheimer’s in under a minute",
-   "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-   "published": "2026-12-18T12:53:19Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "memory",
-   "firstSeen": "2026-12-18T17:50:38Z"
-  },
-  {
-   "id": "92ef0a24971d7d32",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Ancient Romans may have loved this mysterious plant into extinction",
-   "summary": "Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resisted cultivation and eventually disappeared, possibly because of excessive demand, environmental changes, and overgrazing. A giant fennel found in modern-day Turkey bears a remarkable resemblance to the lost plant. Could one of antiquity’s most valuable commodities have survived unnoticed for nearly 2,000 years?",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-   "published": "2026-12-18T12:08:57Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": "rome476",
-   "firstSeen": "2026-12-18T17:50:38Z"
   },
   {
    "id": "80795a4d961b2e4e",
