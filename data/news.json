@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T08:40:43Z",
- "checked": "2026-12-24T08:40:43Z",
+ "updated": "2026-12-24T16:20:31Z",
+ "checked": "2026-12-24T16:20:31Z",
  "sources": [
   {
    "id": "nasa",
@@ -76,6 +76,111 @@
   }
  ],
  "items": [
+  {
+   "id": "ded15602d0751183",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Five extreme weather events in 2026 where climate change played a central role",
+   "summary": "Throughout 2026, scientists at the World Weather Attribution collective found that human-induced climate change helped amplify extreme weather events across the globe. Here’s a look back at five major extreme weather events that Mongabay reported on this year, in which climate…",
+   "link": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
+   "published": "2026-12-24T15:14:29Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": null,
+   "firstSeen": "2026-12-24T16:20:31Z"
+  },
+  {
+   "id": "604800cb3fbd54ce",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
+   "summary": "A recent attempt at trafficking hundreds of animals and plants from Sri Lanka’s Sinharaja Forest Reserve highlights a global surge in the unregulated trade in exotic insects and invertebrates, according to wildlife trade expert Chris Shepherd with the U.S.-based Center for…",
+   "link": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/",
+   "published": "2026-12-24T15:10:09Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-24T16:20:31Z"
+  },
+  {
+   "id": "d71c540e49825b3a",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
+   "summary": "Researchers have described a new species of walking mud spider in Thailand for the first time, notable for covering itself in a thick layer of soil camouflage, according to a recent study. “Presumably, they do this throughout their lives, since we found adults and juveniles at…",
+   "link": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
+   "published": "2026-12-24T14:59:44Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-24T16:20:31Z"
+  },
+  {
+   "id": "860c1820a76999d6",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Botanists discover a new tree species and reclassify another in China",
+   "summary": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study. Named Orophea wuana, the plant reaches heights of 3-5 meters (10-16 feet) and has leathery leaves alongside distinct…",
+   "link": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
+   "published": "2026-12-24T14:47:29Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-24T16:20:31Z"
+  },
+  {
+   "id": "76bff684f7de301d",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
+   "summary": "On a crisp May morning, the tranquil waters of the Columbia Wetlands near Brisco, British Columbia, pulse with the fervor of spring fever. Bank and barn swallows skim the water’s surface while sora, Virginia rails and yellow-headed blackbirds busy themselves in the dense…",
+   "link": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
+   "published": "2026-12-24T14:13:48Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": null,
+   "firstSeen": "2026-12-24T16:20:31Z"
+  },
+  {
+   "id": "2d556a593bded620",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Human-made noise changes 80% of species studied, analysis finds",
+   "summary": "Traffic, jets, ship propellers and construction now reach almost every corner of the planet. A new global analysis shows this noise is changing how wild animals grow, behave and survive, with effects that spread from individual animals through entire populations and food webs.…",
+   "link": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
+   "published": "2026-12-24T11:41:40Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-24T16:20:31Z"
+  },
+  {
+   "id": "678f81bc44e48057",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "published": "2026-12-24T10:00:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-24T16:20:31Z"
+  },
   {
    "id": "80bf05ecf10c466f",
    "source": "mongabay",
@@ -535,7 +640,7 @@
    "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief…",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
    "published": "2026-12-23T05:05:00Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&h=1737&fit=clip",
    "imageCredit": "NASA",
    "universe": "cosmos",
    "related": null,
@@ -662,21 +767,6 @@
    "firstSeen": "2026-12-22T21:23:19Z"
   },
   {
-   "id": "abb45cfb54bd065e",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "What’s in a name? For little-known kelp forests, the chance at protection",
-   "summary": "Swati Thiyagarajan and Craig Foster are two of the filmmakers behind the Oscar-winning documentary feature My Octopus Teacher, which won for Best Documentary Feature at the 93rd Academy Awards in 2020. Their organization, the Sea Change Project, has been documenting the…",
-   "link": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
-   "published": "2026-12-22T21:08:05Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": "octopus",
-   "firstSeen": "2026-12-22T21:23:19Z"
-  },
-  {
    "id": "dcea84c0cc3c3892",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -797,21 +887,6 @@
    "firstSeen": "2026-12-23T21:29:06Z"
   },
   {
-   "id": "b116be9160ea7ff8",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
-   "summary": "At least 140 youthful warriors-in-waiting turned up for the seventh edition of the Maasai Olympics, with a resolve to eschew the tradition of killing lions to mark their ascent to manhood — and to instead protect the threatened cats. The conservation tournament was held in…",
-   "link": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
-   "published": "2026-12-22T18:34:59Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-22T21:23:19Z"
-  },
-  {
    "id": "45ef6c60ffeaff38",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -839,21 +914,6 @@
    "imageCredit": null,
    "universe": "living",
    "related": "evolution",
-   "firstSeen": "2026-12-22T21:23:19Z"
-  },
-  {
-   "id": "9282095f6fa48401",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Papua’s ‘noken mothers’ fear loss of customary forests could threaten cultural heritage",
-   "summary": "SOUTH SORONG, Indonesia — Devianti Sesa has long moved freely through the forests of her Nafswa community’s customary territory in the Teminabuan area of Southwest Papua province, in eastern Indonesia. But the 37-year-old worries that could change amid tension between state…",
-   "link": "https://news.mongabay.com/2026/12/papuas-noken-mothers-fear-loss-of-customary-forests-could-threaten-cultural-heritage/",
-   "published": "2026-12-22T16:01:53Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
    "firstSeen": "2026-12-22T21:23:19Z"
   },
   {
@@ -887,21 +947,6 @@
    "firstSeen": "2026-12-22T21:23:19Z"
   },
   {
-   "id": "e3ab6c93355d6000",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
-   "summary": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing. The Pawna River is an upstream tributary of the Mula River, which then joins the Mutha River to form…",
-   "link": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
-   "published": "2026-12-22T15:47:44Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": null,
-   "firstSeen": "2026-12-22T21:23:19Z"
-  },
-  {
    "id": "5b236d5999326827",
    "source": "sciencedaily-health",
    "sourceName": "ScienceDaily",
@@ -914,21 +959,6 @@
    "imageCredit": null,
    "universe": "body",
    "related": "memory",
-   "firstSeen": "2026-12-22T15:45:25Z"
-  },
-  {
-   "id": "2994defe80188ca4",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same",
-   "summary": "HOBART, Australia — October marks the transition from winter to summer across southern Australia. In Tasmania, Australia’s island state, another seasonal marker is observed each year: the return of the migratory swift parrot, the world’s fastest parrot and one of its most…",
-   "link": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
-   "published": "2026-12-22T15:08:59Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
    "firstSeen": "2026-12-22T15:45:25Z"
   },
   {
@@ -1048,21 +1078,6 @@
    "image": null,
    "imageCredit": null,
    "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-22T15:45:25Z"
-  },
-  {
-   "id": "943da24cdaea4cb6",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "10 notable books on conservation and the environment published in 2026",
-   "summary": "Taking action to address the environmental challenges that face humanity requires deep understanding. The authors whose books are highlighted on Mongabay’s 2026 list often start by acknowledging what’s happening around us in rigorous detail — the declines in species across…",
-   "link": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
-   "published": "2026-12-22T09:00:20Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
    "related": null,
    "firstSeen": "2026-12-22T15:45:25Z"
   },
@@ -1289,21 +1304,6 @@
    "imageCredit": null,
    "universe": "cosmos",
    "related": "brain",
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "7d18bd3a050a60f4",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-   "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-   "published": "2026-12-21T15:00:28Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
    "firstSeen": "2026-12-21T18:50:07Z"
   },
   {
