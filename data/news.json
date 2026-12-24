@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T21:29:06Z",
- "checked": "2026-12-23T21:29:06Z",
+ "updated": "2026-12-24T01:46:15Z",
+ "checked": "2026-12-24T01:46:15Z",
  "sources": [
   {
    "id": "nasa",
@@ -14,8 +14,9 @@
    "id": "nasa-iotd",
    "name": "NASA · Image du jour",
    "home": "https://www.nasa.gov/image-of-the-day/",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://www.nasa.gov/feeds/iotd-feed/"
+   "ok": true,
+   "found": 60,
+   "new": 52
   },
   {
    "id": "esa",
@@ -23,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 5
+   "new": 6
   },
   {
    "id": "esa-fr",
@@ -39,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 34
+   "new": 36
   },
   {
    "id": "sciencedaily-health",
@@ -47,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 32
+   "new": 30
   },
   {
    "id": "who",
@@ -62,7 +63,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 3
+   "new": 1
   },
   {
    "id": "mongabay",
@@ -74,6 +75,51 @@
   }
  ],
  "items": [
+  {
+   "id": "dd08fcb4ac732248",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Getting up close and personal with Tasmania’s tallest trees",
+   "summary": "HOBART, Australia — Tasmania, an island roughly the size of Sri Lanka and Australia’s southernmost state, is home to a diverse range of forest systems. In the northwest is the Tarkine, the largest tract of temperate rainforest in Australia. In the east, the eucalypt-dominated…",
+   "link": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
+   "published": "2026-12-24T01:10:14Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-24T01:46:15Z"
+  },
+  {
+   "id": "904a9c6ad9d27c78",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity…",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "published": "2026-12-23T22:42:08Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": "ingenuity",
+   "firstSeen": "2026-12-24T01:46:15Z"
+  },
+  {
+   "id": "7c70004651976bbb",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+   "summary": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate",
+   "link": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+   "published": "2026-12-23T21:24:19Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-24T01:46:15Z"
+  },
   {
    "id": "b4da279c29e61bc0",
    "source": "smithsonian",
@@ -1020,21 +1066,6 @@
    "firstSeen": "2026-12-22T07:54:21Z"
   },
   {
-   "id": "1b13cff698da66b5",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Hong Kong’s urban sparrow population plunges to historic low, census finds",
-   "summary": "The urban population of Eurasian tree sparrows in Hong Kong has fallen to a record low, according to data from the Hong Kong Bird Watching Society (HKBWS). The HKBWS census shows that the sparrows (Passer montanus) have declined to approximately 208,000 individuals, representing…",
-   "link": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
-   "published": "2026-12-22T06:42:36Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-22T15:45:25Z"
-  },
-  {
    "id": "6c2d31b95e5064d9",
    "source": "nasa",
    "sourceName": "NASA",
@@ -1178,21 +1209,6 @@
    "summary": "This year, experts diagnosed the alpha male chimp with a complete heart block, which can cause cardiac arrest. Now, thanks to medical innovations and a groundbreaking procedure, Roger is back to running the show among his family group at a Florida sanctuary",
    "link": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/",
    "published": "2026-12-21T20:11:54Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-22T01:17:32Z"
-  },
-  {
-   "id": "aa6733fbcf06c34c",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "The Top Ten Dinosaur Stories of 2026",
-   "summary": "This year, fossil finds revealed a horned dinosaur, a prehistoric fruit-eater and a strange, clawed hand. Meanwhile, people rallied for museums, and a skeleton fetched a record sum at auction",
-   "link": "https://www.smithsonianmag.com/science-nature/the-top-ten-dinosaur-stories-of-2026-180990088/",
-   "published": "2026-12-21T20:00:00Z",
    "image": null,
    "imageCredit": null,
    "universe": "living",
@@ -1513,21 +1529,6 @@
    "universe": "living",
    "related": null,
    "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "eea94a2c58bfe461",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-   "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-   "published": "2026-12-20T05:05:00Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-20T08:40:55Z"
   },
   {
    "id": "1767c62784696afb",
