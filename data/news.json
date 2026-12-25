@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T21:25:52Z",
- "checked": "2026-12-24T21:25:52Z",
+ "updated": "2026-12-25T01:41:54Z",
+ "checked": "2026-12-25T01:41:54Z",
  "sources": [
   {
    "id": "nasa",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 36
+   "new": 34
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 28
+   "new": 30
   },
   {
    "id": "who",
@@ -76,6 +76,21 @@
   }
  ],
  "items": [
+  {
+   "id": "e2e21cfde8fc9a39",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
+   "summary": "COLOMBO — Across Sri Lanka, fences rarely stop a hungry elephant. Yet the people who patrol those boundaries often know what the elephant will eat next. Treating ranger logs as rigorous ecological evidence provides wildlife agencies with a cheaper way to spot flashpoints before…",
+   "link": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+   "published": "2026-12-24T22:55:12Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-25T01:41:54Z"
+  },
   {
    "id": "6fe5f4d82bbc7149",
    "source": "mongabay",
@@ -667,7 +682,7 @@
    "sourceName": "Smithsonian",
    "lang": "en",
    "title": "What Happened After George Washington Led His Men Across the Delaware River on Christmas Night in 1776?",
-   "summary": "Emanuel Letze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in the balance",
+   "summary": "Emanuel Leutze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in the balance",
    "link": "https://www.smithsonianmag.com/history/what-happened-after-george-washington-led-his-men-across-the-delaware-river-on-christmas-night-in-1776-180989974/",
    "published": "2026-12-23T12:45:00Z",
    "image": null,
@@ -790,21 +805,6 @@
    "summary": "CHIANG MAI, Thailand — “Our traditional way of life changed,” said Ahliang, bobbing on a wooden boat as plumes of smoke rose along the lake’s shore. The amoeba-shaped lake swells during the monsoon season and all but disappears during the hot, dry season. But in recent years…",
    "link": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/",
    "published": "2026-12-23T02:25:35Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-23T08:39:53Z"
-  },
-  {
-   "id": "575ce76efa3affd6",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Clearing peatlands in West Kalimantan expose loophole in pulp and paper giant APP’s sustainability pledge",
-   "summary": "A supplier to one of the largest pulp and paper companies in the world has been clearing peatlands in Indonesia’s West Kalimantan province at a time when plantation companies operating in the country are under intense scrutiny for their management of ecologically sensitive…",
-   "link": "https://news.mongabay.com/2026/12/clearing-peatlands-in-west-kalimantan-expose-loophole-in-pulp-and-paper-giant-apps-sustainability-pledge/",
-   "published": "2026-12-23T01:50:33Z",
    "image": null,
    "imageCredit": null,
    "universe": "living",
