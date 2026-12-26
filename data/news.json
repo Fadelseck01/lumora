@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T16:26:52Z",
- "checked": "2026-12-25T16:26:52Z",
+ "updated": "2026-12-26T07:46:56Z",
+ "checked": "2026-12-26T07:46:56Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 1
   },
   {
    "id": "nasa-iotd",
@@ -76,6 +76,21 @@
   }
  ],
  "items": [
+  {
+   "id": "acfaf643d0903a84",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "published": "2026-12-26T05:05:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-26T07:46:56Z"
+  },
   {
    "id": "8bd18a8d71a5a346",
    "source": "sciencedaily",
@@ -1421,21 +1436,6 @@
    "link": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
    "published": "2026-12-21T19:57:00Z",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-22T01:17:32Z"
-  },
-  {
-   "id": "9c60b82d89200bbb",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-   "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship…",
-   "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-   "published": "2026-12-21T19:56:24Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg?w=2048",
    "imageCredit": "NASA",
    "universe": "cosmos",
    "related": null,
