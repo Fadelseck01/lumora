@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T07:46:56Z",
- "checked": "2026-12-26T07:46:56Z",
+ "updated": "2026-12-26T19:22:18Z",
+ "checked": "2026-12-26T19:22:18Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "id": "nasa-iotd",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 34
+   "new": 36
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 30
+   "new": 31
   },
   {
    "id": "who",
@@ -77,6 +77,96 @@
  ],
  "items": [
   {
+   "id": "2cecd07f7aafc036",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+   "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+   "published": "2026-12-26T17:47:54Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "science",
+   "related": null,
+   "firstSeen": "2026-12-26T19:22:18Z"
+  },
+  {
+   "id": "c17a49148f65acef",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+   "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "published": "2026-12-26T13:54:53Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "cancer",
+   "firstSeen": "2026-12-26T19:22:18Z"
+  },
+  {
+   "id": "9061e6ea954d7261",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Scientists discover a surprising reason why your heart can’t heal itself",
+   "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+   "published": "2026-12-26T12:50:01Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": null,
+   "firstSeen": "2026-12-26T19:22:18Z"
+  },
+  {
+   "id": "dc6c39c720fdd28b",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy",
+   "summary": "A simple $60 blood test can identify lung cancer with remarkable accuracy by detecting the chemical fingerprints that tumors leave in the bloodstream. The technology eliminates the need for costly DNA sequencing and could also help doctors monitor treatment effectiveness.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
+   "published": "2026-12-26T12:06:22Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "cancer",
+   "firstSeen": "2026-12-26T19:22:18Z"
+  },
+  {
+   "id": "023c9c00d358026d",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "James Webb spots a monster black hole from the dawn of time",
+   "summary": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes may have grown at astonishing speeds or started life much larger than expected.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+   "published": "2026-12-26T10:08:27Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": "blackhole",
+   "firstSeen": "2026-12-26T19:22:18Z"
+  },
+  {
+   "id": "6a5bbe46ed5249cd",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Arctic sea ice is hiding far more life than scientists expected",
+   "summary": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean life.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+   "published": "2026-12-26T06:29:17Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": "ocean",
+   "firstSeen": "2026-12-26T19:22:18Z"
+  },
+  {
    "id": "acfaf643d0903a84",
    "source": "nasa",
    "sourceName": "NASA",
@@ -90,6 +180,21 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-26T07:46:56Z"
+  },
+  {
+   "id": "4252d73cfe93dd28",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+   "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+   "published": "2026-12-26T04:28:36Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-26T19:22:18Z"
   },
   {
    "id": "8bd18a8d71a5a346",
@@ -1577,21 +1682,6 @@
    "firstSeen": "2026-12-21T18:50:07Z"
   },
   {
-   "id": "77f6f16cf7b2f83e",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Scientists discover a better way to make materials glow in the dark",
-   "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-   "published": "2026-12-21T04:01:18Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "science",
-   "related": null,
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
    "id": "69df7d966233271d",
    "source": "sciencedaily-health",
    "sourceName": "ScienceDaily",
@@ -1619,96 +1709,6 @@
    "imageCredit": null,
    "universe": "earth",
    "related": null,
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "44adc869786b895d",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
-   "summary": "Scientists have identified a protein released by the brain’s immune cells that helps Parkinson’s disease spread from neuron to neuron. Blocking this protein with antibodies prevented the spread of damage in laboratory experiments, opening a promising path toward slowing disease progression.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
-   "published": "2026-12-20T13:44:02Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "brain",
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "0dcb5e0aaa5c8340",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
-   "summary": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
-   "published": "2026-12-20T13:24:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "1c40985d0542a951",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Scientists discover a hidden weakness in “forever chemicals”",
-   "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-   "published": "2026-12-20T12:30:54Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": null,
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "0be2d80c30eb787b",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Two natural molecules could rival Ozempic with fewer side effects",
-   "summary": "Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs of nausea. The findings could pave the way for more targeted weight-loss drugs with fewer unwanted side effects.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
-   "published": "2026-12-20T12:06:44Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "ada98ff0ad61814f",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
-   "summary": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of cosmic history.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
-   "published": "2026-12-19T14:39:40Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": "darkmatter",
-   "firstSeen": "2026-12-21T18:50:07Z"
-  },
-  {
-   "id": "ce62a9e9afe774fb",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Mars may still be capable of supporting life today, scientists say",
-   "summary": "Mars repeatedly experienced conditions capable of supporting life over billions of years, alternating between warm, wet environments and cold, dry landscapes. Scientists are now exploring whether hidden pockets of habitability could persist today, raising intriguing possibilities for the discovery of Martian life.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
-   "published": "2026-12-19T13:56:59Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": "ingenuity",
    "firstSeen": "2026-12-21T18:50:07Z"
   },
   {
