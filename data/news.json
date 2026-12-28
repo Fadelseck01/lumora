@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T00:53:06Z",
- "checked": "2026-12-28T00:53:06Z",
+ "updated": "2026-12-28T07:57:02Z",
+ "checked": "2026-12-28T07:57:02Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 2
   },
   {
    "id": "nasa-iotd",
@@ -24,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 6
+   "new": 5
   },
   {
    "id": "esa-fr",
@@ -76,6 +76,66 @@
   }
  ],
  "items": [
+  {
+   "id": "464911864b848560",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
+   "summary": "Scalloped hammerhead sharks are one of the ocean’s most recognizable inhabitants, yet exactly where these flat-faced creatures roam has remained mostly a mystery. But a new study has mapped the migration routes of dozens of likely pregnant scalloped hammerhead sharks (Sphyrna…",
+   "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
+   "published": "2026-12-28T07:46:41Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": "ocean",
+   "firstSeen": "2026-12-28T07:57:02Z"
+  },
+  {
+   "id": "1445880b7ef25b93",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+   "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "published": "2026-12-28T05:05:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-28T07:57:02Z"
+  },
+  {
+   "id": "0ef8fb451a04a540",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Counting Down to 2027: Four",
+   "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+   "published": "2026-12-28T05:01:00Z",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg?w=1440&h=1600&fit=clip",
+   "imageCredit": "NASA",
+   "universe": "earth",
+   "related": null,
+   "firstSeen": "2026-12-28T07:57:02Z"
+  },
+  {
+   "id": "68cc82a1eea3e7da",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Fungi show low-cost, eco-friendly potential to boost tigernut yields",
+   "summary": "There’s a type of soil well-known to smallholder farmers in many humid parts of West Africa, like in Nigeria and Cameroon, that really frustrates them. It’s a deep soil that’s accumulated over geological epochs, and that is vexingly incapable of retaining the nutrients needed…",
+   "link": "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/",
+   "published": "2026-12-28T04:37:16Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": "fungi",
+   "firstSeen": "2026-12-28T07:57:02Z"
+  },
   {
    "id": "d66b264cfd4ef5fd",
    "source": "sciencedaily-health",
@@ -782,21 +842,6 @@
    "firstSeen": "2026-12-24T08:40:43Z"
   },
   {
-   "id": "dd08fcb4ac732248",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Getting up close and personal with Tasmania’s tallest trees",
-   "summary": "HOBART, Australia — Tasmania, an island roughly the size of Sri Lanka and Australia’s southernmost state, is home to a diverse range of forest systems. In the northwest is the Tarkine, the largest tract of temperate rainforest in Australia. In the east, the eucalypt-dominated…",
-   "link": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
-   "published": "2026-12-24T01:10:14Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-24T01:46:15Z"
-  },
-  {
    "id": "904a9c6ad9d27c78",
    "source": "nasa",
    "sourceName": "NASA",
@@ -929,21 +974,6 @@
    "imageCredit": "NASA",
    "universe": "cosmos",
    "related": "ingenuity",
-   "firstSeen": "2026-12-23T16:28:35Z"
-  },
-  {
-   "id": "08424238617f1b53",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Young people take on the challenges of protecting the natural world in 2026",
-   "summary": "Mongabay explored several youth conservation initiatives in 2026, highlighting the inspiring ways young people globally are helping conserve nature. Mongabay Kids launches Wild Guardians: A free education initiative to engage children with nature Mongabay Kids has launched Wild…",
-   "link": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
-   "published": "2026-12-23T16:00:33Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
    "firstSeen": "2026-12-23T16:28:35Z"
   },
   {
@@ -1601,36 +1631,6 @@
    "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
    "published": "2026-12-21T21:27:20Z",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-22T01:17:32Z"
-  },
-  {
-   "id": "717fa5069c5de89c",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Looks Ahead to Moon Base Mission Control",
-   "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "published": "2026-12-21T21:05:16Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-22T01:17:32Z"
-  },
-  {
-   "id": "3139b81164b97205",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-   "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-   "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-   "published": "2026-12-21T20:28:21Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
    "imageCredit": "NASA",
    "universe": "cosmos",
    "related": null,
