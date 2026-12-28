@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T16:32:01Z",
- "checked": "2026-12-27T16:32:01Z",
+ "updated": "2026-12-28T00:53:06Z",
+ "checked": "2026-12-28T00:53:06Z",
  "sources": [
   {
    "id": "nasa",
@@ -977,6 +977,21 @@
    "firstSeen": "2026-12-23T16:28:35Z"
   },
   {
+   "id": "fff2a78ede10a674",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Watch live: Italy expands IRIDE constellation",
+   "summary": "The next six satellites in the IRIDE constellation will be launched on board a Vega-C rocket on 28 December at 10:44 CET. Watch live coverage from 10:25 CET.",
+   "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+   "published": "2026-12-23T15:15:00Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-28T00:53:06Z"
+  },
+  {
    "id": "d3ed3dc8df3aa43e",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -1860,21 +1875,6 @@
    "universe": "cosmos",
    "related": "ocean",
    "firstSeen": "2026-12-15T12:58:50Z"
-  },
-  {
-   "id": "cf76073402c0ea9b",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Dimorphos asteroid casts shade on its Didymos parent",
-   "summary": "Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images from the European Space Agency’s Hera mission for planetary defence.",
-   "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
-   "published": "2026-12-14T14:13:53Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-14T16:18:43Z"
   }
  ]
 }
