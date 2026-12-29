@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T17:51:57Z",
- "checked": "2026-12-29T17:51:57Z",
+ "updated": "2026-12-29T23:24:58Z",
+ "checked": "2026-12-29T23:24:58Z",
  "sources": [
   {
    "id": "nasa",
@@ -16,7 +16,7 @@
    "home": "https://www.nasa.gov/image-of-the-day/",
    "ok": true,
    "found": 60,
-   "new": 52
+   "new": 51
   },
   {
    "id": "esa",
@@ -24,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 5
+   "new": 6
   },
   {
    "id": "esa-fr",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 37
+   "new": 34
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 33
+   "new": 34
   },
   {
    "id": "who",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 4
+   "new": 1
   },
   {
    "id": "mongabay",
@@ -72,17 +72,77 @@
    "home": "https://news.mongabay.com",
    "ok": true,
    "found": 32,
-   "new": 13
+   "new": 12
   }
  ],
  "items": [
+  {
+   "id": "31d1028681418b27",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+   "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+   "published": "2026-12-29T23:18:10Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-29T23:24:58Z"
+  },
+  {
+   "id": "563251f0e3fa891e",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum…",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "published": "2026-12-29T21:05:59Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-29T23:24:58Z"
+  },
+  {
+   "id": "8c8c925ad06fcaea",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
+   "summary": "The unusual animal, which lives in China's Sichuan province, is the only white panda known to have survived to adulthood. Scientists aren't sure what caused the striking discoloration, although they suspect it's albinism",
+   "link": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
+   "published": "2026-12-29T20:00:54Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-29T23:24:58Z"
+  },
+  {
+   "id": "6d406494d1839eea",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "The EUDR is set to commence. Here’s what it will do.",
+   "summary": "After two years of delays, the highly anticipated European Union Deforestation Regulation will take effect on Dec. 30, 2026. The legislation is a “game changer” for forest protection, according to Fyfe Strachan, policy lead at the investigative nonprofit Earthsight. She joins…",
+   "link": "https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/",
+   "published": "2026-12-29T17:55:17Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-29T23:24:58Z"
+  },
   {
    "id": "a86f393329e82cd4",
    "source": "mongabay",
    "sourceName": "Mongabay",
    "lang": "en",
    "title": "The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom",
-   "summary": "For much of 2026, conservationists warned that a sweeping political realignment could leave up to 95% of the Amazon under governments favoring mining, agribusiness and deregulation over forest protection. In October, Brazilian voters blunted the so-called worst-case scenario by…",
+   "summary": "Record deforestation drops collide with a rightward regional shift, toxic rivers and a brewing super El Niño.",
    "link": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/",
    "published": "2026-12-29T17:25:59Z",
    "image": null,
@@ -232,7 +292,7 @@
    "sourceName": "Smithsonian",
    "lang": "en",
    "title": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
-   "summary": "Recent storms and high tides have dislodged oil from the S.S. Jacob Luckenbach, a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog",
+   "summary": "Recent storms and high tides have dislodged oil from the S.S. \"Jacob Luckenbach,\" a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog",
    "link": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
    "published": "2026-12-29T14:34:45Z",
    "image": null,
@@ -685,21 +745,6 @@
    "summary": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile viscose rayon, after one of its subsidiaries was found working with suppliers who deforested parts of Indonesia. A Mongabay review…",
    "link": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
    "published": "2026-12-28T13:30:36Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-28T18:52:52Z"
-  },
-  {
-   "id": "5424f2a2c7681055",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Anglo American avoids class action over alleged lead poisoning at Zambian mine",
-   "summary": "A South African court has rejected a bid to bring a class action lawsuit against mining giant Anglo American over allegations that its operations in Zambia led to widespread lead poisoning in nearby communities. Anglo American’s South African arm, AASA, was a shareholder in the…",
-   "link": "https://news.mongabay.com/short-article/2026/12/anglo-american-avoids-class-action-over-alleged-lead-poisoning-at-zambian-mine/",
-   "published": "2026-12-28T13:20:28Z",
    "image": null,
    "imageCredit": null,
    "universe": "living",
@@ -1592,21 +1637,6 @@
    "firstSeen": "2026-12-23T01:40:36Z"
   },
   {
-   "id": "7f39814c48d0abb4",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling…",
-   "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "published": "2026-12-22T21:57:06Z",
-   "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-23T01:40:36Z"
-  },
-  {
    "id": "dcea84c0cc3c3892",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -1650,36 +1680,6 @@
    "universe": "history",
    "related": null,
    "firstSeen": "2026-12-22T21:23:19Z"
-  },
-  {
-   "id": "332ec61876d01ad7",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "As He Ascended to the Presidency, John F. Kennedy Carried This Crocodile Hermès Briefcase Everywhere. His 'Constant Companion' Could Fetch Over $2 Million at Auction",
-   "summary": "The briefcase is thought to have been bought for Kennedy in the 1930s by his father, who served as ambassador to the United Kingdom. For decades, it held the young politician's speeches, memos and confidential documents",
-   "link": "https://www.smithsonianmag.com/smart-news/as-he-ascended-to-the-presidency-john-f-kennedy-carried-this-crocodile-hermes-briefcase-everywhere-his-constant-companion-could-fetch-over-2-million-at-auction-180990101/",
-   "published": "2026-12-22T19:18:36Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "history",
-   "related": null,
-   "firstSeen": "2026-12-22T21:23:19Z"
-  },
-  {
-   "id": "fce454b5ac9cf0af",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-   "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-   "published": "2026-12-22T19:08:51Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": "blackhole",
-   "firstSeen": "2026-12-23T21:29:06Z"
   },
   {
    "id": "4e0405e7b4787de1",
