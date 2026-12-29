@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T18:52:52Z",
- "checked": "2026-12-28T18:52:52Z",
+ "updated": "2026-12-29T02:18:05Z",
+ "checked": "2026-12-29T02:18:05Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 2
+   "new": 1
   },
   {
    "id": "nasa-iotd",
@@ -24,7 +24,7 @@
    "home": "https://www.esa.int",
    "ok": true,
    "found": 15,
-   "new": 6
+   "new": 5
   },
   {
    "id": "esa-fr",
@@ -32,7 +32,7 @@
    "home": "https://www.esa.int/Space_in_Member_States/France",
    "ok": true,
    "found": 15,
-   "new": 14
+   "new": 15
   },
   {
    "id": "sciencedaily",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 3
+   "new": 0
   },
   {
    "id": "mongabay",
@@ -76,6 +76,51 @@
   }
  ],
  "items": [
+  {
+   "id": "ed9fc03d2aa9d6a7",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Mongabay’s 10 most-read stories of 2026",
+   "summary": "I think the impact paragraph is a valuable addition. It puts the readership figures in perspective without diminishing their significance. I’d make only a few edits, particularly to the final sentence of the new paragraph, which is its strongest point. Mongabay’s 10 most-read…",
+   "link": "https://news.mongabay.com/2026/12/mongabays-10-most-read-stories-of-2026/",
+   "published": "2026-12-29T01:46:21Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-29T02:18:05Z"
+  },
+  {
+   "id": "908e78fe7a8f81df",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+   "summary": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in…",
+   "link": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+   "published": "2026-12-29T01:41:18Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-29T02:18:05Z"
+  },
+  {
+   "id": "7a31939b71a37070",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space…",
+   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "published": "2026-12-28T20:58:44Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-29T02:18:05Z"
+  },
   {
    "id": "2b09a374e3b4c6cf",
    "source": "sciencedaily-health",
@@ -291,7 +336,7 @@
    "source": "smithsonian",
    "sourceName": "Smithsonian",
    "lang": "en",
-   "title": "A New Exhibition Explores How Two Colorado Kids Created a Global Pop Culture Phenomenon With \"South Park\"",
+   "title": "A New Exhibition Explores How Two Colorado Kids Created a Global Pop Culture Phenomenon With ‘South Park’",
    "summary": "The long-running Comedy Central series, created by Trey Parker and Matt Stone, is the focus of a new exhibition at the Colorado History Museum in Denver, which also examines the duo's other creative endeavors",
    "link": "https://www.smithsonianmag.com/smart-news/a-new-exhibition-explores-how-two-colorado-kids-created-a-global-pop-culture-phenomenon-with-south-park-180990115/",
    "published": "2026-12-28T12:30:00Z",
@@ -345,6 +390,21 @@
    "universe": "body",
    "related": "cancer",
    "firstSeen": "2026-12-28T18:52:52Z"
+  },
+  {
+   "id": "712b6d539a4a0cb3",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Conservation storytelling: lessons from the field",
+   "summary": "What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenting the people, places and challenges shaping conservation across Southeast Asia. Her work has taken her across Malaysia…",
+   "link": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
+   "published": "2026-12-28T10:20:19Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-29T02:18:05Z"
   },
   {
    "id": "ee7c27b3d6a397b9",
@@ -887,36 +947,6 @@
    "firstSeen": "2026-12-25T01:41:54Z"
   },
   {
-   "id": "6fe5f4d82bbc7149",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
-   "summary": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south of the Udzungwa Mountains. No other populations of the orchids, estimated to total around…",
-   "link": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
-   "published": "2026-12-24T21:12:24Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-24T21:25:52Z"
-  },
-  {
-   "id": "65419aeac524a9c6",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "From shark meat to turtle eggs, stories that helped make a difference",
-   "summary": "It has been a difficult year for much of the news industry. Media outlets have shed staff, cut back on original reporting, and in some cases ceased publishing altogether. The erosion of reporting capacity is particularly worrying for those of us who cover the environment, where…",
-   "link": "https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference/",
-   "published": "2026-12-24T18:03:33Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-24T21:25:52Z"
-  },
-  {
    "id": "6123bb61a7f00075",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -930,21 +960,6 @@
    "universe": "earth",
    "related": "ringoffire",
    "firstSeen": "2026-12-24T21:25:52Z"
-  },
-  {
-   "id": "ded15602d0751183",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Five extreme weather events in 2026 where climate change played a central role",
-   "summary": "Throughout 2026, scientists at the World Weather Attribution collective found that human-induced climate change helped amplify extreme weather events across the globe. Here’s a look back at five major extreme weather events that Mongabay reported on this year, in which climate…",
-   "link": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
-   "published": "2026-12-24T15:14:29Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": null,
-   "firstSeen": "2026-12-24T16:20:31Z"
   },
   {
    "id": "5c4e5b1fecc906eb",
@@ -1695,21 +1710,6 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-22T07:54:21Z"
-  },
-  {
-   "id": "9c6d38979381a9bf",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of…",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-   "published": "2026-12-21T23:43:48Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "ingenuity",
-   "firstSeen": "2026-12-22T01:17:32Z"
   },
   {
    "id": "ae7a0e5b817a9bb2",
