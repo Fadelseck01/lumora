@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T23:24:58Z",
- "checked": "2026-12-29T23:24:58Z",
+ "updated": "2026-12-30T03:41:33Z",
+ "checked": "2026-12-30T03:41:33Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "id": "nasa-iotd",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "id": "mongabay",
@@ -76,6 +76,21 @@
   }
  ],
  "items": [
+  {
+   "id": "46b3f6ab008e023d",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns",
+   "summary": "For now, ice, whale song, and the curious clicks and buzzes of narwhals dominate the underwater soundscape of Foxe Basin and Hudson Strait, south of Baffin Island in the Canadian territory of Nunavut. But that could change if a mine expansion goes ahead, said Sam Davin, senior…",
+   "link": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
+   "published": "2026-12-30T01:01:23Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-30T03:41:33Z"
+  },
   {
    "id": "31d1028681418b27",
    "source": "sciencedaily",
@@ -730,21 +745,6 @@
    "summary": "In the Indian Himalayas, some women farmers are cultivating rare and threatened medicinal herbs to restore high-elevation species that are declining in the wild, reports contributor Swati Thapa for Mongabay. In the northern state of Uttarakhand, herbs like kutki (Picrorhiza…",
    "link": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
    "published": "2026-12-28T13:51:10Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-28T18:52:52Z"
-  },
-  {
-   "id": "8365dbce00f25dc1",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
-   "summary": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile viscose rayon, after one of its subsidiaries was found working with suppliers who deforested parts of Indonesia. A Mongabay review…",
-   "link": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
-   "published": "2026-12-28T13:30:36Z",
    "image": null,
    "imageCredit": null,
    "universe": "living",
