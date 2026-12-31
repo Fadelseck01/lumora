@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T19:23:38Z",
- "checked": "2026-12-30T19:23:38Z",
+ "updated": "2026-12-31T00:37:25Z",
+ "checked": "2026-12-31T00:37:25Z",
  "sources": [
   {
    "id": "nasa",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 33
+   "new": 32
   },
   {
    "id": "who",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 6
+   "new": 2
   },
   {
    "id": "mongabay",
@@ -76,6 +76,96 @@
   }
  ],
  "items": [
+  {
+   "id": "c4e10faf7f991053",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
+   "summary": "The Mongabay Newscast hit a milestone this year by producing 50 interviews. Many episodes resonated with listeners, but downloads alone don’t tell the whole story of how an episode lands. Listener retention was particularly high on many episodes, some of which weren’t the most…",
+   "link": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
+   "published": "2026-12-30T21:56:33Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-31T00:37:25Z"
+  },
+  {
+   "id": "9f21ca7350903ac4",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+   "summary": "The crewed spacecraft was the first to carry humans around the moon, and on its way back to our planet, a camera affixed to it snapped a series of photos showing a flash of light over western China. The timing coincides with a nuclear weapons test conducted by the Chinese…",
+   "link": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
+   "published": "2026-12-30T20:58:49Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-31T00:37:25Z"
+  },
+  {
+   "id": "b8d27856899a173d",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "What birds teach us about Colombia’s dry forest recovery after fire",
+   "summary": "In the tropical dry forest of Honda, department of Tolima, central Colombia, bird songs echo along the trail. If they are not around, vegetation remains silent. Thick-trunked trees shelter mammals such as margays and deer in some areas; in others, fires have left behind hollow…",
+   "link": "https://news.mongabay.com/2026/12/what-birds-teach-us-about-colombias-dry-forest-recovery-after-fire/",
+   "published": "2026-12-30T20:46:45Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-31T00:37:25Z"
+  },
+  {
+   "id": "d136d3510a059f7e",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "2026 NASA Engineering & Safety Center Honor Awards",
+   "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC…",
+   "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "published": "2026-12-30T20:20:27Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg?w=2048",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-31T00:37:25Z"
+  },
+  {
+   "id": "108d66c68d832242",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill",
+   "summary": "After decades as a closed storage space for salvaged artifacts, the Grottoni del Campidoglio now welcomes small guided groups into seven subterranean chambers beneath Villa Caffarelli’s garden",
+   "link": "https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/",
+   "published": "2026-12-30T19:45:10Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-31T00:37:25Z"
+  },
+  {
+   "id": "495b3cf369601f2a",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing…",
+   "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "published": "2026-12-30T19:21:39Z",
+   "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-31T00:37:25Z"
+  },
   {
    "id": "8b187759e9aa652c",
    "source": "nasa",
@@ -366,7 +456,7 @@
    "source": "mongabay",
    "sourceName": "Mongabay",
    "lang": "en",
-   "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+   "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
    "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du…",
    "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
    "published": "2026-12-30T06:10:50Z",
@@ -767,21 +857,6 @@
    "firstSeen": "2026-12-29T17:51:57Z"
   },
   {
-   "id": "decffba6f80cbae3",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Cambodia’s fishing cats are in critical condition but ‘not all hope is lost’",
-   "summary": "There may be just a few dozen fishing cats left in Cambodia, according to a study recently published in the journal Oryx. Researchers carried out camera trap surveys out across three sites in Cambodia between 2021 to 2023. Combining their results with data collected during…",
-   "link": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/",
-   "published": "2026-12-29T13:08:51Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-29T17:51:57Z"
-  },
-  {
    "id": "0318bf76880e88da",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -809,21 +884,6 @@
    "imageCredit": null,
    "universe": "earth",
    "related": "ringoffire",
-   "firstSeen": "2026-12-29T17:51:57Z"
-  },
-  {
-   "id": "87446d46a31465cc",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Brazil’s offshore wind push raises concerns for traditional fishing communities",
-   "summary": "AREIA BRANCA, Brazil — Dozens of wind turbines nearly surround traditional fishing communities on the outskirts of Areia Branca, a coastal town in Brazil’s Rio Grande do Norte state. That encirclement could become complete if offshore wind farms move forward: Three large…",
-   "link": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
-   "published": "2026-12-29T12:06:25Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
    "firstSeen": "2026-12-29T17:51:57Z"
   },
   {
@@ -1487,21 +1547,6 @@
    "firstSeen": "2026-12-24T08:40:43Z"
   },
   {
-   "id": "904a9c6ad9d27c78",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity…",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-   "published": "2026-12-23T22:42:08Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "ingenuity",
-   "firstSeen": "2026-12-24T01:46:15Z"
-  },
-  {
    "id": "7c70004651976bbb",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -1562,21 +1607,6 @@
    "firstSeen": "2026-12-23T21:29:06Z"
   },
   {
-   "id": "3697408abb7ce8fb",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission…",
-   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "published": "2026-12-23T17:00:09Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": "ingenuity",
-   "firstSeen": "2026-12-23T21:29:06Z"
-  },
-  {
    "id": "19545c2c08e2bd54",
    "source": "smithsonian",
    "sourceName": "Smithsonian",
@@ -1622,21 +1652,6 @@
    "firstSeen": "2026-12-28T00:53:06Z"
   },
   {
-   "id": "d3ed3dc8df3aa43e",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds",
-   "summary": "An unconventional study conducted at a three-day summer music festival in the Netherlands offers fresh clues about mosquito attraction",
-   "link": "https://www.smithsonianmag.com/smart-news/party-hard-get-bitten-mosquitoes-seem-to-favor-festivalgoers-who-let-loose-by-drinking-beer-smoking-weed-and-sharing-beds-180990104/",
-   "published": "2026-12-23T15:00:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "peoples",
-   "related": null,
-   "firstSeen": "2026-12-23T16:28:35Z"
-  },
-  {
    "id": "3986acc428cb4f7d",
    "source": "esa",
    "sourceName": "ESA",
@@ -1648,21 +1663,6 @@
    "image": null,
    "imageCredit": null,
    "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-23T16:28:35Z"
-  },
-  {
-   "id": "3a9e03d69e58906c",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You See It, Catch Up on the Cultural History of Werewolves",
-   "summary": "From Greek mythology to real-life werewolf trials, stories about the legendary creature are rife with violence, madness and fascination",
-   "link": "https://www.smithsonianmag.com/history/robert-eggers-werwulf-is-the-filmmakers-darkest-horror-movie-yet-before-you-see-it-catch-up-on-the-cultural-history-of-werewolves-180990077/",
-   "published": "2026-12-23T13:30:00Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "myths",
    "related": null,
    "firstSeen": "2026-12-23T16:28:35Z"
   },
