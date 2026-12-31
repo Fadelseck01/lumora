@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T07:51:42Z",
- "checked": "2026-12-31T07:51:42Z",
+ "updated": "2026-12-31T16:16:05Z",
+ "checked": "2026-12-31T16:16:05Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 2
+   "new": 1
   },
   {
    "id": "nasa-iotd",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 2
   },
   {
    "id": "mongabay",
@@ -76,6 +76,141 @@
   }
  ],
  "items": [
+  {
+   "id": "0b22e61f3ea9d0e7",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "Meet Max, the Fluffy White Puppy Who Recently Joined the Pope's Household",
+   "summary": "The Vatican emphasized that the 6-month-old chow chow is not the Pope's personal pet and is being cared for by the entire papal team",
+   "link": "https://www.smithsonianmag.com/smart-news/meet-max-the-fluffy-white-puppy-who-recently-joined-the-popes-household-180990130/",
+   "published": "2026-12-31T16:08:15Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "history",
+   "related": null,
+   "firstSeen": "2026-12-31T16:16:05Z"
+  },
+  {
+   "id": "9075c9ecbb5d78b3",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
+   "summary": "KATHMANDU — Human-wildlife conflict has become a day-to-day reality for many in Nepal as the country confronts challenges posed by mass migration, natural disasters, and a changing climate. Throughout 2026, reports rolled in of conflicts involving a wide range of wildlife: from…",
+   "link": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+   "published": "2026-12-31T15:54:23Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-31T16:16:05Z"
+  },
+  {
+   "id": "d72804a9044e6415",
+   "source": "smithsonian",
+   "sourceName": "Smithsonian",
+   "lang": "en",
+   "title": "A 200-Year-Old Crucifix Painting Was Found Hidden Behind a Portrait of Spanish Conquistador Hernán Cortés",
+   "summary": "Conservators made the discovery while preparing for the reopening of the Gilcrease Museum in Tulsa, Oklahoma",
+   "link": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
+   "published": "2026-12-31T15:40:01Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "arts",
+   "related": null,
+   "firstSeen": "2026-12-31T16:16:05Z"
+  },
+  {
+   "id": "5b424e8697cd170e",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "lang": "en",
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s…",
+   "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "published": "2026-12-31T15:38:20Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-31T16:16:05Z"
+  },
+  {
+   "id": "5c270a80ecea831a",
+   "source": "nasa-iotd",
+   "sourceName": "NASA · Image du jour",
+   "lang": "en",
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida.",
+   "link": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+   "published": "2026-12-31T15:38:00Z",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg",
+   "imageCredit": "NASA",
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-31T16:16:05Z"
+  },
+  {
+   "id": "212773e58bf6cefd",
+   "source": "esa",
+   "sourceName": "ESA",
+   "lang": "en",
+   "title": "Hera’s underlit view of rocky asteroids",
+   "summary": "This latest image from the European Space Agency’s Hera mission for planetary defence flips the standard view of its target Didymos and Dimorphos asteroids: underlighting from the Sun exaggerates every bump and wrinkle – like someone shining up a flashlight from under their face.",
+   "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+   "published": "2026-12-31T13:54:01Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "cosmos",
+   "related": null,
+   "firstSeen": "2026-12-31T16:16:05Z"
+  },
+  {
+   "id": "aae03bab2128a5b8",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
+   "summary": "Around the world, the “project finance for permanence” model has begun to catch on in support of conservation projects. The PFP model, as it’s known, aims to pull together long-term public and private funding to support community- and Indigenous-led conservation, instead of…",
+   "link": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+   "published": "2026-12-31T12:28:31Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-31T16:16:05Z"
+  },
+  {
+   "id": "824fc9722fbfb6f6",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Climate change puts migratory animals, ecosystems and local economies at risk",
+   "summary": "Every winter, the oyamel fir forests of Central Mexico undergo a surreal transformation. Brilliant orange monarch butterflies fly south and envelop the trunks of towering trees, creating an illusion of living leaves. Scientists observed eight such migratory colonies in the…",
+   "link": "https://news.mongabay.com/2026/12/climate-change-puts-migratory-animals-ecosystems-and-local-economies-at-risk/",
+   "published": "2026-12-31T11:23:42Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2026-12-31T16:16:05Z"
+  },
+  {
+   "id": "859d826e3f874b90",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Nigerian billionaire Dangote’s ambitious refinery plan in Kenya faces land rights test",
+   "summary": "LAMU, Kenya — Every November, the Lamu Cultural Festival celebrates Swahili culture and heritage on this island off Kenya’s northeastern coast. This time around, there’s one word that’s on everyone’s lips: “Dangote.” It refers to Aliko Dangote, Africa’s richest man. The Nigerian…",
+   "link": "https://news.mongabay.com/2026/12/nigerian-billionaire-dangotes-ambitious-refinery-plan-in-kenya-faces-land-rights-test/",
+   "published": "2026-12-31T09:23:05Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "peoples",
+   "related": null,
+   "firstSeen": "2026-12-31T16:16:05Z"
+  },
   {
    "id": "8fca5c9542832ad2",
    "source": "mongabay",
@@ -629,66 +764,6 @@
    "imageCredit": null,
    "universe": "earth",
    "related": null,
-   "firstSeen": "2026-12-30T11:44:23Z"
-  },
-  {
-   "id": "dec64bda7dba54cc",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Unique, ancient reef off Canada’s coast threatened by fishing, climate change",
-   "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about deep-sea nurseries holding millions of skate eggs and how a collaborative project is uncovering the secrets of the deep. When glass sponge reefs were discovered…",
-   "link": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change/",
-   "published": "2026-12-30T06:10:41Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": null,
-   "firstSeen": "2026-12-30T11:44:23Z"
-  },
-  {
-   "id": "637958e989fa61ba",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
-   "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and deep-sea nurseries holding millions of skate eggs. VICTORIA, Canada — You never know what you’ll…",
-   "link": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
-   "published": "2026-12-30T06:10:31Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": null,
-   "firstSeen": "2026-12-30T11:44:23Z"
-  },
-  {
-   "id": "fd8844233ad99f3b",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
-   "summary": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained…",
-   "link": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
-   "published": "2026-12-30T06:00:07Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "peoples",
-   "related": null,
-   "firstSeen": "2026-12-30T11:44:23Z"
-  },
-  {
-   "id": "6a56aff7a862a0d0",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
-   "summary": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical biodiversity target. By the end of…",
-   "link": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
-   "published": "2026-12-30T05:32:17Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": "ocean",
    "firstSeen": "2026-12-30T11:44:23Z"
   },
   {
@@ -1517,21 +1592,6 @@
    "firstSeen": "2026-12-25T16:26:52Z"
   },
   {
-   "id": "c10c02235771463e",
-   "source": "nasa",
-   "sourceName": "NASA",
-   "lang": "en",
-   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-   "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-   "published": "2026-12-25T05:05:00Z",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-25T08:52:23Z"
-  },
-  {
    "id": "6123bb61a7f00075",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1577,21 +1637,6 @@
    "firstSeen": "2026-12-23T21:29:06Z"
   },
   {
-   "id": "3c00aa057d1cf5f5",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
-   "summary": "Mucha gifted his series of paintings to the city of Prague on the condition that they be displayed in a purpose-built exhibition hall. After legal disputes, a plan is taking shape, but an opening remains years away",
-   "link": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
-   "published": "2026-12-23T19:00:11Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "arts",
-   "related": null,
-   "firstSeen": "2026-12-23T21:29:06Z"
-  },
-  {
    "id": "56a29d05764b7815",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1604,21 +1649,6 @@
    "imageCredit": null,
    "universe": "science",
    "related": null,
-   "firstSeen": "2026-12-23T21:29:06Z"
-  },
-  {
-   "id": "19545c2c08e2bd54",
-   "source": "smithsonian",
-   "sourceName": "Smithsonian",
-   "lang": "en",
-   "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
-   "summary": "For centuries, astronomers have proposed various explanations for the Christmas Star, including comets, exploding stars and planetary alignments. Now, a physicist is casting doubt on all of them",
-   "link": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
-   "published": "2026-12-23T16:19:39Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": "oort",
    "firstSeen": "2026-12-23T21:29:06Z"
   },
   {
@@ -1845,36 +1875,6 @@
    "universe": "cosmos",
    "related": null,
    "firstSeen": "2026-12-17T16:52:49Z"
-  },
-  {
-   "id": "198338f2ce49ef31",
-   "source": "esa",
-   "sourceName": "ESA",
-   "lang": "en",
-   "title": "Hera closes in on worldlet in motion",
-   "summary": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos.",
-   "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
-   "published": "2026-12-17T10:47:07Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-17T16:52:49Z"
-  },
-  {
-   "id": "462101fd6d40ae39",
-   "source": "nasa-iotd",
-   "sourceName": "NASA · Image du jour",
-   "lang": "en",
-   "title": "OSIRIS-APEX Sees Earth from a Distance",
-   "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface.",
-   "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
-   "published": "2026-12-16T16:56:00Z",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
-   "imageCredit": "NASA",
-   "universe": "cosmos",
-   "related": null,
-   "firstSeen": "2026-12-16T17:30:46Z"
   }
  ]
 }
