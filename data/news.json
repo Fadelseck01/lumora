@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T10:53:47Z",
- "checked": "2027-01-01T10:53:47Z",
+ "updated": "2027-01-01T18:48:10Z",
+ "checked": "2027-01-01T18:48:10Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 3
+   "new": 0
   },
   {
    "id": "nasa-iotd",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 32
+   "new": 34
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 34
+   "new": 33
   },
   {
    "id": "who",
@@ -76,6 +76,96 @@
   }
  ],
  "items": [
+  {
+   "id": "e6fab06f5a063a5a",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "A natural compound in green tea may help build muscle and fight fat",
+   "summary": "Scientists have discovered that a powerful compound in green tea may activate a hidden gut-brain signaling pathway that regulates metabolism, appetite, and muscle growth. Animal experiments suggest this mechanism could help control blood sugar, limit weight gain, and even mimic certain benefits of exercise.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
+   "published": "2027-01-01T15:05:26Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2027-01-01T18:48:10Z"
+  },
+  {
+   "id": "dee8233512e6c1cc",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Avoiding these three risk factors could mean living 13 more years without dementia",
+   "summary": "People who avoided three major risk factors in midlife (high blood pressure, diabetes, and smoking) lived nearly 13 years longer without dementia than those with all three. The findings suggest that protecting cardiovascular health could be an important strategy for extending the number of years people live with their memory and thinking abilities intact.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+   "published": "2027-01-01T14:34:43Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "memory",
+   "firstSeen": "2027-01-01T18:48:10Z"
+  },
+  {
+   "id": "4f8a60e641870bc4",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "Why the world’s best coffee could taste worse in the future",
+   "summary": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans. However, certain Ethiopian coffee varieties appear surprisingly resilient, offering hope for growers and coffee lovers alike.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+   "published": "2027-01-01T14:09:49Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "earth",
+   "related": null,
+   "firstSeen": "2027-01-01T18:48:10Z"
+  },
+  {
+   "id": "67a1fd49f875ceee",
+   "source": "sciencedaily",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "CERN may have just uncovered the hidden structure of empty space",
+   "summary": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential signature of elusive processes known as QCD instantons. If confirmed, the discovery would demonstrate that seemingly empty space possesses a complex underlying structure capable of influencing particle collisions.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+   "published": "2027-01-01T13:46:05Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "science",
+   "related": null,
+   "firstSeen": "2027-01-01T18:48:10Z"
+  },
+  {
+   "id": "ee544ee98e61d0f2",
+   "source": "sciencedaily-health",
+   "sourceName": "ScienceDaily",
+   "lang": "en",
+   "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+   "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+   "published": "2027-01-01T12:53:41Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "body",
+   "related": "brain",
+   "firstSeen": "2027-01-01T18:48:10Z"
+  },
+  {
+   "id": "5cb0e98379ac61d3",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Black Sea sturgeon win protection for spawning grounds in Georgia river",
+   "summary": "Georgia has established a new nature reserve to protect a spawning and nursery hotspot for critically endangered sturgeon species in the nation’s Rioni River. The Rioni Managed Reserve, a 554-hectare (1,369-acre) area in western Georgia’s Samtredia municipality, came into force…",
+   "link": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+   "published": "2027-01-01T11:36:03Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2027-01-01T18:48:10Z"
+  },
   {
    "id": "fe25548d5d623b08",
    "source": "mongabay",
@@ -660,21 +750,6 @@
    "universe": "body",
    "related": "genome",
    "firstSeen": "2026-12-31T22:06:07Z"
-  },
-  {
-   "id": "74183ce8915db650",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
-   "summary": "TAIPEI — Off Taiwan’s west coast, spotting a white dolphin has become something of a miracle. The reason is the number. First identified in 2002, the Taiwanese white dolphin (Sousa chinensis taiwanensis) is a subspecies of the Indo-Pacific humpback dolphin (Sousa chinensis). At…",
-   "link": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
-   "published": "2026-12-31T03:00:21Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-31T07:51:42Z"
   },
   {
    "id": "9f21ca7350903ac4",
@@ -1532,36 +1607,6 @@
    "firstSeen": "2026-12-27T16:32:01Z"
   },
   {
-   "id": "e16c4b036426ef41",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Blocking just one protein supercharges the immune system against cancer",
-   "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
-   "published": "2026-12-27T01:41:20Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "cancer",
-   "firstSeen": "2026-12-27T16:32:01Z"
-  },
-  {
-   "id": "85adabc87153c01e",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Autism’s many genetic causes may share a surprising biological connection",
-   "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
-   "published": "2026-12-27T00:46:06Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "brain",
-   "firstSeen": "2026-12-27T16:32:01Z"
-  },
-  {
    "id": "2cecd07f7aafc036",
    "source": "sciencedaily",
    "sourceName": "ScienceDaily",
@@ -1574,21 +1619,6 @@
    "imageCredit": null,
    "universe": "science",
    "related": null,
-   "firstSeen": "2026-12-26T19:22:18Z"
-  },
-  {
-   "id": "c17a49148f65acef",
-   "source": "sciencedaily-health",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
-   "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-   "published": "2026-12-26T13:54:53Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "body",
-   "related": "cancer",
    "firstSeen": "2026-12-26T19:22:18Z"
   },
   {
@@ -1620,36 +1650,6 @@
    "universe": "living",
    "related": "ocean",
    "firstSeen": "2026-12-26T19:22:18Z"
-  },
-  {
-   "id": "4252d73cfe93dd28",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
-   "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-   "published": "2026-12-26T04:28:36Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-26T19:22:18Z"
-  },
-  {
-   "id": "8bd18a8d71a5a346",
-   "source": "sciencedaily",
-   "sourceName": "ScienceDaily",
-   "lang": "en",
-   "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-   "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-   "published": "2026-12-25T15:33:18Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": "ocean",
-   "firstSeen": "2026-12-25T16:26:52Z"
   },
   {
    "id": "7c70004651976bbb",
