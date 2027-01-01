@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T22:06:07Z",
- "checked": "2026-12-31T22:06:07Z",
+ "updated": "2027-01-01T02:40:29Z",
+ "checked": "2027-01-01T02:40:29Z",
  "sources": [
   {
    "id": "nasa",
@@ -8,7 +8,7 @@
    "home": "https://www.nasa.gov",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "id": "nasa-iotd",
@@ -40,7 +40,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 36
+   "new": 32
   },
   {
    "id": "sciencedaily-health",
@@ -48,7 +48,7 @@
    "home": "https://www.sciencedaily.com",
    "ok": true,
    "found": 60,
-   "new": 32
+   "new": 34
   },
   {
    "id": "who",
@@ -64,7 +64,7 @@
    "home": "https://www.smithsonianmag.com",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "id": "mongabay",
@@ -76,6 +76,51 @@
   }
  ],
  "items": [
+  {
+   "id": "ecfaca5d3eb77cdd",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "In the Comoros, reforestation takes root when farmers pick the trees",
+   "summary": "On the steep slopes above Ngandzale, a village on the island of Anjouan in the Comoros, heavy rains used to carry away Ahmed Attoumane’s soil. Now tree roots hold it in place. “I gained more land because erosion had been carrying the soil away,” Attoumane told Mongabay in a…",
+   "link": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+   "published": "2027-01-01T01:56:32Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2027-01-01T02:40:29Z"
+  },
+  {
+   "id": "43dc99b2df976e0f",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Indonesia’s new packaging waste rules could boost reuse, but recycling remains the priority",
+   "summary": "JAKARTA — Indonesia is preparing a new regulation that would require companies to take greater responsibility for collecting and managing packaging waste after consumers use their products. It will also offer incentives for businesses that adopt reusable packaging systems. The…",
+   "link": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/",
+   "published": "2027-01-01T01:37:52Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2027-01-01T02:40:29Z"
+  },
+  {
+   "id": "93e41e2df088cbb2",
+   "source": "mongabay",
+   "sourceName": "Mongabay",
+   "lang": "en",
+   "title": "Mongabay’s most-read Australia stories of 2026",
+   "summary": "Australia has long been on Mongabay’s radar. In early 2026, we expanded our coverage of the country, focusing on Australia’s unique wildlife, ecosystems and the threats they face, as well as highlighting conservation efforts led by First Nations peoples, scientists, civil…",
+   "link": "https://news.mongabay.com/2027/01/mongabays-most-read-australia-stories-of-2026/",
+   "published": "2027-01-01T00:30:06Z",
+   "image": null,
+   "imageCredit": null,
+   "universe": "living",
+   "related": null,
+   "firstSeen": "2027-01-01T02:40:29Z"
+  },
   {
    "id": "954e1476ffb26f6d",
    "source": "smithsonian",
@@ -868,51 +913,6 @@
    "image": null,
    "imageCredit": null,
    "universe": "living",
-   "related": null,
-   "firstSeen": "2026-12-30T11:44:23Z"
-  },
-  {
-   "id": "da43b57931bcae40",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Polluted soils release arsenic into water at old mine site on Indigenous lands in Canada’s north",
-   "summary": "More than two decades after Giant Mine, a former gold mine in Canada’s Northwest Territories, ceased operations, contaminated soils near the territory’s capital Yellowknife continue to release toxic arsenic into surrounding waterways through rainfall and snowmelt, according to…",
-   "link": "https://news.mongabay.com/2026/12/polluted-soils-release-arsenic-into-water-at-old-mine-site-on-northern-canadas-indigenous-lands/",
-   "published": "2026-12-30T07:00:18Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": null,
-   "firstSeen": "2026-12-30T11:44:23Z"
-  },
-  {
-   "id": "1bd96ae24383531c",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Why ‘storm’ is Japan’s kanji of the year",
-   "summary": "A combination of warmer ocean temperatures and a super El Niño made for a typhoon season characterized by some monster storms. Thirty-two typhoons wreaked havoc across Asia, causing more than $10 billion in damage and leaving more than 340 dead.",
-   "link": "https://news.mongabay.com/short-article/2026/12/why-storm-is-japans-kanji-of-the-year/",
-   "published": "2026-12-30T06:10:55Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
-   "related": "ocean",
-   "firstSeen": "2026-12-30T11:44:23Z"
-  },
-  {
-   "id": "b42d877e3ac3ac90",
-   "source": "mongabay",
-   "sourceName": "Mongabay",
-   "lang": "en",
-   "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
-   "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du…",
-   "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
-   "published": "2026-12-30T06:10:50Z",
-   "image": null,
-   "imageCredit": null,
-   "universe": "earth",
    "related": null,
    "firstSeen": "2026-12-30T11:44:23Z"
   },
